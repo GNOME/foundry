@@ -3,14 +3,15 @@
 # This file is distributed under the same license as the foundry package.
 # Hugo Carvalho <hugokarvalho@hotmail.com>, 2026.
 #
+# SPDX-FileCopyrightText: 2026 Cátia Silva <catias89@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: foundry main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/foundry/issues\n"
 "POT-Creation-Date: 2026-08-14 12:51+0000\n"
-"PO-Revision-Date: 2026-11-27 14:40+0000\n"
+"PO-Revision-Date: 2026-11-29 00:42+0000\n"
 "Last-Translator: Hugo Carvalho <hugokarvalho@hotmail.com>\n"
-"Language-Team: Portuguese <pt@li.org>\n"
+"Language-Team: Portuguese <li@pt.corg>\n"
 "Language: pt\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -20,11 +21,11 @@ msgstr ""
 
 #: libfoundry-adw/foundry-search-dialog.ui:34
 msgid "Search for anything"
-msgstr "Procure por qualquer coisa"
+msgstr "Procure qualquer coisa"
 
 #: libfoundry-adw/foundry-search-dialog.ui:87
 msgid "Type to Search"
-msgstr "Digite para pesquisar"
+msgstr "Introduza para Pesquisar"
 
 #: libfoundry-adw/foundry-search-dialog.ui:88
 msgid "Prefix your query with one of the following to filter results"
@@ -50,7 +51,7 @@ msgstr "Ações"
 
 #: libfoundry-adw/foundry-search-dialog.ui:307
 msgid "No Results Found"
-msgstr "Nenhum resultado encontrado"
+msgstr "Nenhum Resultado Encontrado"
 
 #: libfoundry-adw/foundry-search-dialog.ui:308
 msgid "Try a difference search"
@@ -58,7 +59,7 @@ msgstr "Tente uma pesquisa diferente"
 
 #: libfoundry-adw/foundry-workspace.ui:51
 msgid "Show Panels"
-msgstr "Mostrar painéis"
+msgstr "Mostrar Painéis"
 
 #: libfoundry-adw/foundry-workspace.ui:79
 msgid "Information"
@@ -76,11 +77,11 @@ msgstr "Outro"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:44
 msgid "Keyboard Shortcuts"
-msgstr "Teclas de atalho"
+msgstr "Atalhos de Teclado"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:52
 msgid "Text Editor"
-msgstr "Editor de texto"
+msgstr "Editor de Texto"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:61
 msgid "Terminal"
@@ -88,26 +89,26 @@ msgstr "Terminal"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:69
 msgid "Programming Languages"
-msgstr "Linguagens de programação"
+msgstr "Linguagens de Programação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:94
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:569
 msgid "Fonts & Styling"
-msgstr "Tipos de letra e estilos"
+msgstr "Tipos de Letra e Estilos"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:108
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:575
 msgid "Use Custom Font"
-msgstr "Use tipo de letra personalizada"
+msgstr "Usar Tipo de Letra Personalizado"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:119
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:585
 msgid "Custom Font"
-msgstr "Tipo de letra personalizada"
+msgstr "Tipo de Letra Personalizado"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:132
 msgid "Indentation & Formatting"
-msgstr "Recuo e formatação"
+msgstr "Recuo e Formatação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:141
 msgid "Formatting"
@@ -115,43 +116,43 @@ msgstr "Formatação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:146
 msgid "Trailing Newline"
-msgstr "Quebra de linha final"
+msgstr "Quebra de Linha Final"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:147
 msgid "Ensure files end with a new line"
-msgstr "Certifique-se de que os ficheiros terminem com uma nova linha"
+msgstr "Certifique-se de que os ficheiros terminam com uma nova linha"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:160
 msgid "Indentation"
-msgstr "Identação"
+msgstr "Recuo"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:165
 msgid "Auto Indent"
-msgstr "Identação automática"
+msgstr "Recuo Automático"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:166
 msgid "Automatically indent while you type"
-msgstr "Identação automática enquanto digita"
+msgstr "Recuo automático durante a escrita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:177
 msgid "Indent Selections on Tab"
-msgstr "Identar seleções com Tab"
+msgstr "Recuar Seleções com Tab"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:178
 msgid "Indent selections when tab is pressed"
-msgstr "A seleção é identada quando a tecla Tab é pressionada"
+msgstr "A seleção é recuada quando a tecla Tab é pressionada"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:195
 msgid "Insert Spaces Instead of Tabs"
-msgstr "Inserir espaços em vez de tabulação"
+msgstr "Inserir Espaços em Vez de Tabulação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:196
 msgid "Insert spaces instead of tabs when tab is pressed"
-msgstr "Ao pressionar a tecla Tab, insira espaços em vez de tabulações"
+msgstr "Ao pressionar a tecla Tab, inserir espaços em vez de tabulações"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:207
 msgid "Tab Width"
-msgstr "Largura da tabulação"
+msgstr "Largura da Tabulação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:208
 msgid "The width of a tab in characters"
@@ -159,19 +160,19 @@ msgstr "A largura de uma tabulação em caracteres"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:219
 msgid "Override Indent Width"
-msgstr "Alterar largura da identação"
+msgstr "Alterar Largura do Recuo"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:220
 msgid "Specify an indentation width separate from the tab width"
-msgstr "Especifique uma largura de identação separada da largura da tabulação."
+msgstr "Especifique uma largura de recuo separada da largura da tabulação"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:231
 msgid "Indent Width"
-msgstr "Largura da identação"
+msgstr "Largura do Recuo"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:232
 msgid "The width to indent in characters"
-msgstr "A largura da identação em caracteres"
+msgstr "A largura do recuo em caracteres"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:244
 msgid "Margin"
@@ -179,15 +180,15 @@ msgstr "Margem"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:250
 msgid "Show Right Margin"
-msgstr "Mostrar margem direita"
+msgstr "Mostrar Margem Direita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:251
 msgid "Draw an indicator showing the right margin position"
-msgstr "Desenha um indicador mostrando a posição da margem direita"
+msgstr "Desenha um indicador indicativo da posição da margem direita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:262
 msgid "Right Margin Position"
-msgstr "Posição da margem direita"
+msgstr "Posição da Margem Direita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:263
 msgid "The offset in characters where the right margin should be drawn"
@@ -200,23 +201,23 @@ msgstr "Conclusão"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:287
 msgid "Complete while Typing"
-msgstr "Completar enquanto digita"
+msgstr "Completar durante a escrita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:288
 msgid "Automatically complete words and syntax while typing"
-msgstr "Completar automaticamente palavras e sintaxe enquanto digita"
+msgstr "Completar automaticamente palavras e sintaxe durante a escrita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:304
 msgid "Select First Proposal"
-msgstr "Selecione a primeira proposta"
+msgstr "Selecionar a Primeira Proposta"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:305
 msgid "Automatically select the first completion proposal"
-msgstr "Seleciona automaticamente a primeira proposta de conclusão"
+msgstr "Selecionar automaticamente a primeira proposta de conclusão"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:316
 msgid "Maximum Completion Proposals"
-msgstr "Máximo das propostas de conclusão"
+msgstr "Máximo das Propostas de Conclusão"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:317
 msgid "The maximum number of completion rows that will be displayed at once"
@@ -225,25 +226,25 @@ msgstr ""
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:329
 msgid "Smart Keybindings"
-msgstr "Atalhos de teclado inteligentes"
+msgstr "Atalhos de Teclado Inteligentes"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:335
 msgid "Smart Backspace"
-msgstr "Backspace inteligente"
+msgstr "Backspace Inteligente"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:336
 msgid "Remove additional spaces when using backspace to align with tabs"
 msgstr ""
-"Remove espaços adicionais ao usar a tecla Backspace para alinhar com as "
+"Remover espaços adicionais ao usar a tecla Backspace para alinhar com as "
 "tabulações"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:347
 msgid "Smart Home End"
-msgstr "Home End inteligente"
+msgstr "Home End Inteligente"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:348
 msgid "Move to content instead of line ends when pressing Home/End"
-msgstr "Mova o cursor para as extremidades das linhas ao pressionar Home/End"
+msgstr "Mover o cursor para as extremidades das linhas ao pressionar Home/End"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:360
 msgid "Braces"
@@ -251,23 +252,23 @@ msgstr "Chavetas"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:366
 msgid "Insert Matching Brace"
-msgstr "Inserir chaveta correspondente"
+msgstr "Inserir Chaveta Correspondente"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:367
 msgid "Insert matching braces when typing an opening brace"
-msgstr "Insira chavetas correspondentes ao digitar uma chaveta de abertura"
+msgstr "Inserir chavetas correspondentes ao introduzir uma chaveta de abertura"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:378
 msgid "Overwrite Matching Brace"
-msgstr "Sobrescrever chaveta correspondente"
+msgstr "Sobrepor Chaveta Correspondente"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:379
 msgid "Overwrite matching braces when typing"
-msgstr "Sobrescreve chaves correspondentes ao digitar"
+msgstr "Sobrescrever chavetas correspondentes durante a escrita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:396
 msgid "Wrap Text"
-msgstr "Quebrar texto"
+msgstr "Quebrar Texto"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:409
 msgid "Lines"
@@ -275,11 +276,11 @@ msgstr "Linhas"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:414
 msgid "Line Height"
-msgstr "Altura da linha"
+msgstr "Altura da Linha"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:431
 msgid "Show Line Numbers"
-msgstr "Mostrar números das linhas"
+msgstr "Mostrar Números das Linhas"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:432
 msgid "Show line numbers next to each line"
@@ -287,15 +288,15 @@ msgstr "Exibir os números das linhas ao lado de cada linha"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:449
 msgid "Show Line Changes"
-msgstr "Mostrar alterações de linha"
+msgstr "Mostrar Alterações de Linha"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:450
 msgid "Describe how a line was changed next to each line"
-msgstr "Descreva como uma linha foi alterada ao lado de cada linha"
+msgstr "Descrever como uma linha foi alterada ao lado de cada linha"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:461
 msgid "Show Change Overview"
-msgstr "Mostrar visão geral das alterações"
+msgstr "Mostrar Visão Geral das Alterações"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:462
 msgid "Show an overview of changes to the entire document"
@@ -307,27 +308,27 @@ msgstr "Destaque"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:480
 msgid "Highlight Current Line"
-msgstr "Destacar linha atual"
+msgstr "Destacar Linha Atual"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:481
 msgid "Make the current line stand out with highlights"
-msgstr "Faça a linha atual ficar com destaque"
+msgstr "Destacar a linha atual"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:492
 msgid "Highlight Matching Brackets"
-msgstr "Destaque os parênteses correspondentes"
+msgstr "Destacar os Parêntesis Correspondentes"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:493
 msgid ""
 "Use cursor position to highlight matching brackets, braces, parenthesis, and "
 "more"
 msgstr ""
-"Use a posição do cursor para destacar parênteses retos, chaves, chavetas, "
-"parênteses e outros sinais correspondentes"
+"Usar a posição do cursor para destacar parêntesis retos, chaves, chavetas, "
+"parêntesis e outros sinais correspondentes"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:510
 msgid "Highlight Diagnostics"
-msgstr "Destaque os diagnósticos"
+msgstr "Destacar os Diagnósticos"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:511
 msgid "Show diagnostics in the text editor"
@@ -339,19 +340,19 @@ msgstr "Comportamento"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:536
 msgid "Check Spelling"
-msgstr "Verificar ortografia"
+msgstr "Verificar Ortografia"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:537
 msgid "Automatically check spelling as you type"
-msgstr "Verifica automaticamente a ortografia enquanto digita"
+msgstr "Verifica automaticamente a ortografia durante a escrita"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:554
 msgid "Use Snippets"
-msgstr "Usar trechos"
+msgstr "Usar Trechos"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:555
 msgid "Automatically expand snippets when pressing tab"
-msgstr "Expande automaticamente os trechos ao pressionar a tecla Tab"
+msgstr "Expandir automaticamente os trechos ao pressionar a tecla Tab"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:602
 msgid "Allow Bold"
@@ -363,31 +364,32 @@ msgstr "Permite o uso de negrito em sequências de escape"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:613
 msgid "Allow Hyperlinks"
-msgstr "Permitir hiperligações"
+msgstr "Permitir Hiperligações"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:614
 msgid "Allow the use of hyperlinks escape sequences"
-msgstr "Permite o uso de sequências de escape de Hyperlinks"
+msgstr "Permite o uso de sequências de escape de hiperligações"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:625
 msgid "Scrolling"
-msgstr "Rolagem"
+msgstr "Deslocamento"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:631
 msgid "Scroll On Output"
-msgstr "Rolar na saída"
+msgstr "Deslocar na saída"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:632
 msgid "Automatically scroll when applications within the terminal output text"
-msgstr "Rola automaticamente quando aplicações dentro do terminal exibem texto"
+msgstr ""
+"Deslocar automaticamente quando as aplicações dentro do terminal exibem texto"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:642
 msgid "Scroll On Keyboard Input"
-msgstr "Rolar na entrada do teclado"
+msgstr "Deslocar na Entrada do Teclado"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:643
 msgid "Automatically scroll when typing to insert text"
-msgstr "Rola automaticamente quando digitar para inserir texto"
+msgstr "Deslocar automaticamente quando introduzir texto"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:654
 msgid "History"
@@ -395,22 +397,23 @@ msgstr "Histórico"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:660
 msgid "Limit Scrollback"
-msgstr "Limitar rolagem"
+msgstr "Limitar Deslocamento"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:661
 msgid ""
 "Limit the number of lines that are stored in memory for terminal scrollback"
 msgstr ""
-"Limita o número de linhas armazenadas na memória para rolagem do terminal"
+"Limita o número de linhas armazenadas na memória para deslocamento do "
+"terminal"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:671
 msgid "Maximum Lines in Scrollback"
-msgstr "Número máximo de linhas na rolagem"
+msgstr "Número Máximo de Linhas no Deslocamento"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:672
 msgid "The maximum number of lines stored in history when limiting scrollback"
 msgstr ""
-"O número máximo de linhas armazenadas no histórico ao limitar a rolagem"
+"O número máximo de linhas armazenadas no histórico ao limitar o deslocamento"
 
 #: libfoundry/build/foundry-build-manager.c:594
 msgid "Project does not contain an active build configuration"
@@ -430,7 +433,8 @@ msgstr "O projeto não contém um SDK ativo"
 msgid "Removing %s\n"
 msgstr "A remover %s\n"
 
-#. translators: %s is replaced with the name of the linked project, such as "GTK" or "GLib"
+#. translators: %s is replaced with the name of the linked project, such as
+#. "GTK" or "GLib"
 #: libfoundry/build/foundry-linked-pipeline-stage.c:348
 #, c-format
 msgid "Build %s"
@@ -438,12 +442,11 @@ msgstr "Compilar %s"
 
 #: libfoundry/ci/foundry-ci-provider.c:297
 msgid "Run CI jobs"
-msgstr "Executar trabalhos de integração contínua"
+msgstr "Executar tarefas de Integração Contínua"
 
 #: libfoundry/ci/foundry-ci-provider.c:298
-#, fuzzy
 msgid "Run CI pipeline"
-msgstr "Executar a pipeline de integração contínua"
+msgstr "Executar a pipeline de Integração Contínua"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:142
 #, c-format
@@ -452,61 +455,54 @@ msgstr "Falha ao adquirir o inibidor de suspensão: %s\n"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:355
 msgid "Build the project"
-msgstr "Compilar o projeto"
+msgstr "Compilar o Projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:357
-#, fuzzy
 #| msgid "Build the current pipeline"
 msgid "Build the pipeline"
-msgstr "Compilar o pipeline"
+msgstr "Compilar a Pipeline"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:360
-#, fuzzy
 #| msgid "Build the project"
 msgid "Rebuild the project"
-msgstr "Recompilar o projeto"
+msgstr "Recompilar o Projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:362
-#, fuzzy
 #| msgid "Rebuild the current pipeline"
 msgid "Rebuild the pipeline"
-msgstr "Recompilar o pipeline"
+msgstr "Recompilar a Pipeline"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:365
-#, fuzzy
 msgid "Clean build outputs"
-msgstr "Limpar saída de compilação"
+msgstr "Limpar Saída de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:367
-#, fuzzy
 msgid "Clean pipeline outputs"
-msgstr "Limpar saída do pipeline"
+msgstr "Limpar Saída da Pipeline"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:370
-#, fuzzy
 msgid "Purge pipeline state"
-msgstr "Apagar o estado da pipeline"
+msgstr "Apagar Estado da Pipeline"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:373
 #: libfoundry/cli/foundry-cli-builtin-build.c:375
 msgid "Install the project"
-msgstr "Instalar o projeto"
+msgstr "Instalar o Projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:378
 #: libfoundry/cli/foundry-cli-builtin-build.c:380
 msgid "Export project artifacts"
-msgstr "Exportar artefatos do projeto"
+msgstr "Exportar Artefactos do Projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:383
-#, fuzzy
 #| msgid "Invalidate the build pipeline"
 msgid "Configure the build pipeline"
-msgstr "Configurar o pipeline de compilação"
+msgstr "Configurar a Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:392
 #: libfoundry/cli/foundry-cli-command-tree.c:787
 msgid "Show help"
-msgstr "Exibir ajuda"
+msgstr "Mostrar a Ajuda"
 
 #: libfoundry/cli/foundry-cli-builtin-build.c:393
 msgid "Inhibit system suspend while building"
@@ -549,25 +545,23 @@ msgstr "Imagem"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:354
 msgid "Bound concurrent jobs"
-msgstr "Limitar tarefas simultâneas"
+msgstr "Limitar Tarefas em Simultâneo"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:354
-#| msgid "No"
 msgid "N"
 msgstr "N"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:355
 msgid "Use only cached includes"
-msgstr "Utilizar apenas ficheiros de inclusão armazenados em cache"
+msgstr "Usar apenas ficheiros incluídos em cache"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:356
 msgid "Stop after the first failure"
 msgstr "Parar após a primeira falha"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:357
-#, fuzzy
 msgid "Store outputs below DIR"
-msgstr "Armazenar saídas dentro do DIR"
+msgstr "Armazenar Saídas dentro do DIR"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:357
 #: libfoundry/cli/foundry-cli-builtin-clone.c:113
@@ -577,18 +571,16 @@ msgid "DIR"
 msgstr "DIR"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:358
-#, fuzzy
 msgid "Preserve diagnostic state"
-msgstr "Preservar estado diagnóstico"
+msgstr "Preservar Estado do Diagnóstico"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:359
 msgid "Preserve job workspaces"
-msgstr "Preservar áreas da tarefa"
+msgstr "Preservar Áreas da Tarefa"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:372
-#, fuzzy
 msgid "Remove cached CI outputs"
-msgstr "Remover saídas de integração contínua em cache"
+msgstr "Remover Saídas de Integração Contínua em cache"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:379
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:108
@@ -621,7 +613,7 @@ msgstr "Remover saídas de integração contínua em cache"
 #: libfoundry/cli/foundry-cli-builtin-vcs-list.c:87
 #: libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
 msgid "Output format (text, json)"
-msgstr "Formato de saída (texto, json)"
+msgstr "Formato de Saída (texto, json)"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:379
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:108
@@ -654,29 +646,25 @@ msgstr "Formato de saída (texto, json)"
 #: libfoundry/cli/foundry-cli-builtin-vcs-list.c:87
 #: libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
 msgid "FORMAT"
-msgstr "FORMAT"
+msgstr "FORMATO"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:384
-#, fuzzy
 msgid "List local CI jobs"
-msgstr "Listar tarefas locais de integração contínua"
+msgstr "Listar Tarefas Locais de Integração Contínua"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:393
 msgid "Run local CI jobs"
-msgstr "Executar tarefa local de integração contínua"
+msgstr "Executar Tarefa Local de Integração Contínua"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:394
-#, fuzzy
 msgid "[JOB…]"
 msgstr "[TAREFA…]"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:402
-#, fuzzy
 msgid "Open a shell for a CI job"
-msgstr "Abrir um shell para uma tarefa de integração contínua"
+msgstr "Abrir um shell para uma Tarefa de Integração Contínua"
 
 #: libfoundry/cli/foundry-cli-builtin-ci.c:403
-#, fuzzy
 msgid "JOB"
 msgstr "TAREFA"
 
@@ -687,14 +675,13 @@ msgstr "O diretório a ser inicializado, o padrão está ativo"
 
 #: libfoundry/cli/foundry-cli-builtin-clone.c:114
 msgid "Specify a branch name to clone"
-msgstr "Especifique um nome de branch para clonar"
+msgstr "Especifique o nome de uma ramificação para clonar"
 
 #: libfoundry/cli/foundry-cli-builtin-clone.c:114
 msgid "Branch"
-msgstr "Branch"
+msgstr "Ramificação"
 
 #: libfoundry/cli/foundry-cli-builtin-clone.c:124
-#, fuzzy
 #| msgid "URI - Clone a Git repository"
 msgid "Clone a Git repository"
 msgstr "Clonar um repositório Git"
@@ -713,7 +700,7 @@ msgstr "Ativo"
 
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:63
 msgid "Can Default"
-msgstr "Pode ser o padrão"
+msgstr "Pode Ser o Padrão"
 
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:64
 #: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:49
@@ -723,7 +710,7 @@ msgstr "Prioridade"
 
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:65
 msgid "Build System"
-msgstr "Sistema de compilação"
+msgstr "Sistema de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:66
 #: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:54
@@ -742,7 +729,6 @@ msgid "Name"
 msgstr "Nome"
 
 #: libfoundry/cli/foundry-cli-builtin-config-list.c:115
-#, fuzzy
 #| msgid "List available configurations"
 msgid "List available build configurations"
 msgstr "Listar configurações de compilação disponíveis"
@@ -753,13 +739,11 @@ msgstr ""
 "Definir configuração como padrão para todos os contribuidores do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-config-switch.c:141
-#, fuzzy
 #| msgid "Change the active configuration"
 msgid "Switch the current build configuration"
 msgstr "Alterar a configuração de compilação ativa"
 
 #: libfoundry/cli/foundry-cli-builtin-config-switch.c:142
-#, fuzzy
 msgid "CONFIG_ID"
 msgstr "ID_DA_CONFIGURAÇÃO"
 
@@ -817,14 +801,12 @@ msgstr "Implantar a aplicação no dispositivo ativo"
 
 #: libfoundry/cli/foundry-cli-builtin-devenv.c:131
 #: libfoundry/cli/foundry-cli-builtin-shell.c:157
-#, fuzzy
 #| msgid "- Start shell in build environment"
 msgid "Start a shell in the build environment"
 msgstr "Iniciar shell no ambiente de compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-devenv.c:132
 #: libfoundry/cli/foundry-cli-builtin-run.c:138
-#, fuzzy
 msgid "[-- COMMAND…]"
 msgstr "[-- COMANDO…]"
 
@@ -844,7 +826,8 @@ msgstr "Listar dispositivos disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-device-switch.c:133
 msgid "Set device as default for all project contributors"
-msgstr "Define dispositivo como padrão para todos os contribuidores do projeto"
+msgstr ""
+"Definir dispositivo como padrão para todos os contribuidores do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-device-switch.c:141
 msgid "Switch the current device"
@@ -866,7 +849,7 @@ msgstr "Linha"
 
 #: libfoundry/cli/foundry-cli-builtin-diagnose.c:65
 msgid "Line Offset"
-msgstr "Deslocamento da linha"
+msgstr "Deslocamento da Linha"
 
 #: libfoundry/cli/foundry-cli-builtin-diagnose.c:66
 msgid "Severity"
@@ -882,7 +865,7 @@ msgstr "Mensagem"
 
 #: libfoundry/cli/foundry-cli-builtin-diagnose.c:139
 msgid "Diagnose files"
-msgstr "Diagnosticar ficheiros"
+msgstr "Diagnosticar Ficheiros"
 
 #: libfoundry/cli/foundry-cli-builtin-diagnose.c:140
 msgid "FILE…"
@@ -890,11 +873,11 @@ msgstr "FICHEIRO…"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:154
 msgid "Installing Documentation"
-msgstr "A instalar a documentação"
+msgstr "A Instalar a Documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:194
 msgid "Install a documentation bundle"
-msgstr "Instalar um pacote de documentação"
+msgstr "Instalar um Pacote de Documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:52
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:57
@@ -926,15 +909,15 @@ msgstr "Descrição"
 #: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:55
 #: libfoundry/cli/foundry-cli-builtin-sdk-list.c:64
 msgid "End of Life"
-msgstr "Fim de suporte"
+msgstr "Fim de Suporte"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:100
 msgid "List documentation bundles"
-msgstr "Listar pacotes de documentação"
+msgstr "Listar Pacotes de Documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
 msgid "Function to search for"
-msgstr "Função a ser pesquisada"
+msgstr "Função a Pesquisar"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
 msgid "FUNCTION"
@@ -942,7 +925,7 @@ msgstr "FUNÇÃO"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
 msgid "Property to search for"
-msgstr "Propriedade a ser pesquisada"
+msgstr "Propriedade a Pesquisar"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
 msgid "PROPERTY"
@@ -950,7 +933,7 @@ msgstr "PROPRIEDADE"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
 msgid "Type to search for"
-msgstr "Tipo para pesquisar"
+msgstr "Tipo a Pesquisar"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
 msgid "TYPE"
@@ -958,7 +941,7 @@ msgstr "TIPO"
 
 #: libfoundry/cli/foundry-cli-builtin-doc-query.c:136
 msgid "Query documentation"
-msgstr "Consultar documentação"
+msgstr "Consultar Documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-enter.c:57
 #: libfoundry/cli/foundry-cli-builtin-enter.c:67
@@ -992,7 +975,7 @@ msgstr "Iniciar um shell dentro de um projeto Foundry"
 
 #: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:160
 msgid "Print parent symbols as a tree"
-msgstr "Imprimir símbolos acima como uma árvore"
+msgstr "Imprimir símbolos ascendentes como uma árvore"
 
 #: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:168
 msgid "Find a symbol at a position in a file"
@@ -1018,35 +1001,34 @@ msgstr "Listar apenas problemas fechados"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:126
 msgid "List all issues (open and closed)"
-msgstr "Listar todos os problemas (abertos e fechados)"
+msgstr "Listar todos os problemas (abertos e encerrados)"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
 msgid "Keywords to search for"
-msgstr "Palavras-chave a pesquisar"
+msgstr "Palavras-chave a Pesquisar"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
 msgid "KEYWORDS"
-msgstr "KEYWORDS"
+msgstr "PALAVRAS-CHAVE"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:134
-#, fuzzy
 #| msgid "List issues found on forge"
 msgid "List issues from the current forge"
-msgstr "Listar problemas encontrados no forge atual"
+msgstr "Listar problemas encontrados no Forge atual"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-list.c:88
 msgid "List available forges"
-msgstr "Listar forges disponíveis"
+msgstr "Listar Forges disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:129
 msgid "List only closed merge requests"
-msgstr "Listar apenas pedidos de submissão encerrados"
+msgstr "Listar apenas pedidos de integração encerrados"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:130
 msgid "List all merge requests (open and closed)"
-msgstr "Listar todas as solicitações de submisão (abertas e fechadas)"
+msgstr "Listar todos pedidos de integração (abertos e encerrados)"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:131
 msgid "List only merged merge requests"
@@ -1054,7 +1036,7 @@ msgstr "Listar apenas pedidos de integração submetidos"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:139
 msgid "List merge requests from the current forge"
-msgstr "Listar solicitações de mesclar encontradas no forge atual"
+msgstr "Listar pedidos de integração encontrados no Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-project.c:50
 #: libfoundry/cli/foundry-cli-builtin-forge-user.c:53
@@ -1063,29 +1045,27 @@ msgstr "URL"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-project.c:51
 msgid "Issues URL"
-msgstr "URL de problemas"
+msgstr "URL de Problemas"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-project.c:53
 #: libfoundry/cli/foundry-cli-builtin-forge-user.c:56
 msgid "Avatar URL"
-msgstr "URL do avatar"
+msgstr "URL do Avatar"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-project.c:104
 msgid "Show the current forge project"
-msgstr "Mostrar informações sobre o projeto forge atual"
+msgstr "Apresentar o projeto Forge atual"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-switch.c:106
 msgid "Clear the forge setting"
 msgstr "Limpar a definição do Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-switch.c:114
-#, fuzzy
 #| msgid "Switch the current target device"
 msgid "Switch the current forge"
-msgstr "Alternar o forge atual"
+msgstr "Alternar o Forge atual"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-switch.c:115
-#, fuzzy
 msgid "[FORGE]"
 msgstr "[FORGE]"
 
@@ -1095,7 +1075,7 @@ msgstr "Bio"
 
 #: libfoundry/cli/foundry-cli-builtin-forge-user.c:107
 msgid "Show the current forge user"
-msgstr "Mostrar o utilizador atual do forge"
+msgstr "Mostrar o utilizador atual do Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:64
 msgid "Uri"
@@ -1115,31 +1095,31 @@ msgstr "Texto"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:69
 msgid "Before Context"
-msgstr "Antes do contexto"
+msgstr "Antes do Contexto"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:70
 msgid "After Context"
-msgstr "Após o contexto"
+msgstr "Após o Contexto"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:221
 msgid "Search recursively"
-msgstr "Pesquisa recursiva"
+msgstr "Pesquisa Recursiva"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:222
 msgid "Case insensitive search"
-msgstr "Pesquisa sem distinção entre maiúsculas e minúsculas"
+msgstr "Pesquisa sem Distinção entre Maiúsculas e Minúsculas"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:223
 msgid "Use regular expressions"
-msgstr "Usar expressões regulares"
+msgstr "Usar Expressões Regulares"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:224
 msgid "Match whole words"
-msgstr "Corresponder a palavras inteiras"
+msgstr "Corresponder a Palavras Inteiras"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:225
 msgid "Maximum number of matches"
-msgstr "Número máximo de correspondências"
+msgstr "Número Máximo de Correspondências"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:225
 msgid "COUNT"
@@ -1147,7 +1127,7 @@ msgstr "CONTAGEM"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:226
 msgid "Number of context lines"
-msgstr "Número de linhas de contexto"
+msgstr "Número de Linhas de Contexto"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:226
 msgid "LINES"
@@ -1155,7 +1135,7 @@ msgstr "LINHAS"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:227
 msgid "Required file patterns (shell globs)"
-msgstr "Padrões de ficheiro obrigatórios (shell globs)"
+msgstr "Padrões de Ficheiro Obrigatórios (shell globs)"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:227
 #: libfoundry/cli/foundry-cli-builtin-grep.c:228
@@ -1164,11 +1144,11 @@ msgstr "PADRÃO"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:228
 msgid "Excluded file patterns (shell globs)"
-msgstr "Padrões de ficheiro excluídos (shell globs)"
+msgstr "Padrões de Ficheiro Excluídos (shell globs)"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:229
 msgid "Replace matches with the given text"
-msgstr "Substituir correspondências pelo texto fornecido"
+msgstr "Substituir Correspondências pelo Texto Fornecido"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:229
 msgid "TEXT"
@@ -1176,16 +1156,15 @@ msgstr "TEXTO"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:237
 msgid "Search for text patterns in files"
-msgstr "Procurar padrões de texto em ficheiros"
+msgstr "Procurar Padrões de Texto em Ficheiros"
 
 #: libfoundry/cli/foundry-cli-builtin-grep.c:238
-#, fuzzy
 msgid "PATTERN [TARGET…]"
 msgstr "PADRÃO [ALVO…]"
 
 #: libfoundry/cli/foundry-cli-builtin-guess-language.c:114
 msgid "Guess a file's language"
-msgstr "Adivinhar o idioma de um ficheiro"
+msgstr "Adivinhar o Idioma de um Ficheiro"
 
 #: libfoundry/cli/foundry-cli-builtin-init.c:54
 #, c-format
@@ -1214,9 +1193,8 @@ msgid "Complete a prompt using a language model"
 msgstr "Completar um prompt utilizando um modelo de linguagem"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-complete.c:120
-#, fuzzy
 msgid "MODEL PROMPT"
-msgstr "MODELO DE PROMPT"
+msgstr "MODELO DE LINHA DE COMANDOS"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:50
 msgid "Digest"
@@ -1224,51 +1202,47 @@ msgstr "Resumo"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:94
 msgid "List available language models"
-msgstr "Listar modelos de linguagem disponíveis"
+msgstr "Listar Modelos de Linguagem Disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:53
 msgid "Content Type"
-msgstr "Tipo de conteúdo"
+msgstr "Tipo de Conteúdo"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:99
 msgid "List available resources"
-msgstr "Listar recursos disponíveis"
+msgstr "Listar Recursos Disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:97
 msgid "List available tool integrations"
-msgstr "Listar integrações de ferramentas disponíveis"
+msgstr "Listar Integrações de Ferramentas Disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-list.c:48
 msgid "Languages"
 msgstr "Idiomas"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-list.c:91
-#, fuzzy
 #| msgid "List available language server plugins"
 msgid "List available language servers"
-msgstr "Listar servidores de linguagem disponíveis"
+msgstr "Listar Servidores de Linguagem Disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-prefer.c:132
-#, fuzzy
 #| msgid "List available language server plugins"
 msgid "Prefer a language server plugin"
-msgstr "Preferir um plugin de servidor de linguagem"
+msgstr "Preferir um Suplemento de Servidor de Linguagem"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-prefer.c:133
 msgid "PLUGIN LANGUAGE"
-msgstr "IDIOMA DO PLUGIN"
+msgstr "IDIOMA DO SUPLEMENTO"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-run.c:196
-#, fuzzy
 #| msgid "LANGUAGE - Run a language server"
 msgid "Run a language server"
-msgstr "Executar um servidor de linguagem"
+msgstr "Executar um Servidor de Linguagem"
 
 #: libfoundry/cli/foundry-cli-builtin-lsp-run.c:197
-#, fuzzy
 #| msgid "PLUGIN LANGUAGE"
 msgid "LANGUAGE"
-msgstr "IDIOMA"
+msgstr "LINGUAGEM"
 
 #: libfoundry/cli/foundry-cli-builtin-mcp.c:61
 msgid "Failed to get stdin/stdout file descriptors"
@@ -1280,17 +1254,16 @@ msgstr "Falha ao criar o servidor MCP"
 
 #: libfoundry/cli/foundry-cli-builtin-mcp.c:122
 msgid "Run MCP server"
-msgstr "Executar servidor MCP"
+msgstr "Executar Servidor MCP"
 
 #: libfoundry/cli/foundry-cli-builtin-mdoc.c:113
 msgid "Find GIR documentation in Markdown"
-msgstr "Localizar documentação GIR em Markdown"
+msgstr "Localizar Documentação GIR em Markdown"
 
 #: libfoundry/cli/foundry-cli-builtin-mdoc.c:114
-#, fuzzy
 #| msgid "KEYWORDS"
 msgid "KEYWORD"
-msgstr "PALAVRAS CHAVE"
+msgstr "PALAVRA-CHAVE"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:62
 msgid "Directory"
@@ -1298,11 +1271,11 @@ msgstr "Diretório"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:63
 msgid "Flags"
-msgstr "Sinalizações"
+msgstr "Etiquetas"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:117
 msgid "Show the command used to compile a file"
-msgstr "Apresenta o comando para compilar o ficheiro"
+msgstr "Mostra o comando para compilar o ficheiro"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:48
 msgid "Phase"
@@ -1314,19 +1287,19 @@ msgstr "Concluído"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:93
 msgid "Show information about the build pipeline"
-msgstr "Mostrar informações sobre o pipeline de compilação"
+msgstr "Mostrar Informações sobre a Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-invalidate.c:73
 msgid "Invalidate the build pipeline"
-msgstr "Invalidar o pipeline de compilação"
+msgstr "Invalidar a Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-link.c:219
 msgid "Link a workspace to the build pipeline"
-msgstr "Ligar uma área de trabalho ao pipeline de compilação"
+msgstr "Vincular um Espaço de Trabalho à Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-link.c:220
 msgid "PHASE PROJECT_DIRECTORY LINKED_PHASE"
-msgstr "FASE PROJETO_DIRETÓRIO FASE_LIGADA"
+msgstr "FASE PROJETO_DIRETÓRIO FASE_VINCULADA"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:97
 msgid "List known build targets"
@@ -1334,63 +1307,56 @@ msgstr "Listar alvos de compilação conhecidos"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-unlink.c:242
 msgid "Unlink a workspace from the build pipeline"
-msgstr "Desligar uma área de trabalho do pipeline de compilação"
+msgstr "Desvincular um Espaço de Trabalho da Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-unlink.c:243
-#, fuzzy
 msgid "PHASE PROJECT_DIRECTORY"
-msgstr "FASE DIRETÓRIO_PROJETO"
+msgstr "FASE DIRETÓRIO_DO_PROJETO"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-which.c:97
 msgid "Find a program in the build pipeline"
-msgstr "Localizar um programa no pipeline de compilação"
+msgstr "Localizar um Programa na Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-pipeline-which.c:98
-#, fuzzy
 msgid "PROGRAM"
 msgstr "PROGRAMA"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:135
 msgid "Set the path to the .foundry dir"
-msgstr "Defina o caminho para o .diretório foundry"
+msgstr "Defina o caminho para o diretório .foundry"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:137
 msgid "Use the shared user context"
-msgstr "Utilizar o contexto de utilizador partilhado"
+msgstr "Usar o Contexto Partilhado do Utilizador"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:139
-#, fuzzy
 msgid "Show version information"
 msgstr "Mostrar informações da versão"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:243
 msgid "Inspect and manage the build pipeline"
-msgstr "Inspecionar e gerir a pipeline de compilação"
+msgstr "Inspecionar e gerir a Pipeline de Compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:247
 msgid "List and run continuous integration jobs"
-msgstr "Listar e executarr tarefas de integração contínua"
+msgstr "Listar e executar Tarefas de Integração Contínua"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:251
-#, fuzzy
 #| msgid "List available configurations"
 msgid "List and select build configurations"
-msgstr "Listar e selecionar configurações de compilação"
+msgstr "Listar e selecionar definições de compilação"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:255
-#, fuzzy
 #| msgid "Build Project Dependencies"
 msgid "List and update project dependencies"
 msgstr "Listar e atualizar dependências do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:259
-#, fuzzy
 #| msgid "List available devices"
 msgid "List and select target devices"
 msgstr "Listar e selecionar dispositivos de destino"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:263
-#, fuzzy
 #| msgid "Install a specific SDK"
 msgid "List, install, and inspect SDKs"
 msgstr "Listar, instalar e inspecionar SDKs"
@@ -1409,30 +1375,26 @@ msgstr "Listar e executar testes do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:280
 msgid "Search and manage documentation"
-msgstr "Pesquisar e gerir documentação"
+msgstr "Procurar e gerir documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:284
-#, fuzzy
 #| msgid "List available documentation bundles"
 msgid "List and install documentation bundles"
 msgstr "Listar e instalar pacotes de documentação"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:290
-#, fuzzy
 msgid "Inspect and configure forge integrations"
-msgstr "Inspecionar e configurar integrações com o forge"
+msgstr "Inspecionar e configurar integrações com o Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:294
-#, fuzzy
 msgid "Inspect forge issues"
-msgstr "Inspecionar problemas com o forge"
+msgstr "Inspecionar problemas com o Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:298
 msgid "Inspect forge merge requests"
-msgstr "Inspecionar pedidos de fusão do forge"
+msgstr "Inspecionar pedidos de integração do Forge"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:304
-#, fuzzy
 #| msgid "List available language models"
 msgid "Inspect and use language models"
 msgstr "Inspecionar e usar modelos de linguagem"
@@ -1442,14 +1404,13 @@ msgid "List, configure, and run language servers"
 msgstr "Listar, configurar e executar servidores de linguagem"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:316
-#, fuzzy
 #| msgid "List available project templates"
 msgid "List and expand project templates"
 msgstr "Listar e expandir modelos de projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:322
 msgid "Inspect and configure version control"
-msgstr "Inspecionar e configurar controlo de versão"
+msgstr "Inspecionar e configurar controlo de versões"
 
 #: libfoundry/cli/foundry-cli-builtin-run.c:89
 msgid "No default run command specified in configuration"
@@ -1461,10 +1422,9 @@ msgstr "Executar a aplicação"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-install.c:113
 msgid "Installing SDK"
-msgstr "A instalar o SDK"
+msgstr "A Instalar o SDK"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-install.c:155
-#, fuzzy
 #| msgid "Installing SDK"
 msgid "Install an SDK"
 msgstr "Instalar um SDK"
@@ -1472,7 +1432,6 @@ msgstr "Instalar um SDK"
 #: libfoundry/cli/foundry-cli-builtin-sdk-install.c:156
 #: libfoundry/cli/foundry-cli-builtin-sdk-shell.c:176
 #: libfoundry/cli/foundry-cli-builtin-sdk-switch.c:135
-#, fuzzy
 msgid "SDK_ID"
 msgstr "ID_DO_SDK"
 
@@ -1489,53 +1448,46 @@ msgid "List available SDKs"
 msgstr "Listar SDKs disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-shell.c:175
-#, fuzzy
 #| msgid "SDK - Start a shell in SDK"
 msgid "Start a shell in an SDK"
 msgstr "Iniciar um shell no SDK"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-switch.c:134
-#, fuzzy
 #| msgid "SDK_ID - Switch current SDK"
 msgid "Switch the current SDK"
 msgstr "Alternar o SDK atual"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-which.c:144
-#, fuzzy
 msgid "Find a program in an SDK"
 msgstr "Encontrar um programa no SDK"
 
 #: libfoundry/cli/foundry-cli-builtin-sdk-which.c:145
-#, fuzzy
 msgid "SDK_ID PROGRAM"
 msgstr "ID_DO_SDK PROGRAMA"
 
 #: libfoundry/cli/foundry-cli-builtin-search.c:115
 msgid "Query search providers"
-msgstr "Consulte provedores de pesquisa"
+msgstr "Consultar fornecedores de pesquisa"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-check-expires-at.c:121
-#, fuzzy
 #| msgid "HOSTNAME SERVICE - Check when API key expires"
 msgid "Show when an API key expires"
-msgstr "Mostrar quando a chave da API expira"
+msgstr "Mostrar quando a chave de uma API expira"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-check-expires-at.c:122
 #: libfoundry/cli/foundry-cli-builtin-secret-get-api-key.c:146
 #: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:153
-#, fuzzy
 msgid "HOSTNAME SERVICE"
-msgstr "SERVIÇO NOME_DO_HOST"
+msgstr "HOSTNAME SERVIÇO"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-get-api-key.c:145
-#, fuzzy
 #| msgid "HOSTNAME SERVICE - Retrieve API key for service"
 msgid "Retrieve an API key for a service"
-msgstr "Recuperar a chave da API para o serviço"
+msgstr "Recuperar a chave de uma API para o serviço"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:143
 msgid "Set expiration date in YYYY-MM-DD format"
-msgstr "Definir data de expiração no formato DD-MM-YYYY"
+msgstr "Definir data de expiração no formato YYYY-MM-DD"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:143
 msgid "DATE"
@@ -1543,41 +1495,35 @@ msgstr "DATA"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:152
 msgid "Rotate an API key for a service"
-msgstr "Alternar uma chave API de um serviço"
+msgstr "Rodar a chave de uma API para um serviço"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-set-api-key.c:179
-#, fuzzy
 #| msgid "HOSTNAME SERVICE - Retrieve API key for service"
 msgid "Store an API key for a service"
-msgstr "Armazenar a chave da API para o serviço"
+msgstr "Armazenar a chave de uma API para um serviço"
 
 #: libfoundry/cli/foundry-cli-builtin-secret-set-api-key.c:180
-#, fuzzy
 #| msgid "HOSTNAME SERVICE API_KEY - Store API key for service"
 msgid "HOSTNAME SERVICE [API_KEY]"
-msgstr "HOSTNAME SERVICE API_KEY"
+msgstr "HOSTNAME SERVIÇO [API_KEY]"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-get.c:242
-#, fuzzy
 #| msgid "Clear the forge setting"
 msgid "Get a setting"
 msgstr "Obter uma configuração"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-get.c:243
-#, fuzzy
 msgid "SCHEMA KEY"
-msgstr "CHAVE SCHEMA"
+msgstr "CHAVE DO SCHEMA"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-set.c:283
-#, fuzzy
 #| msgid "Clear the forge setting"
 msgid "Set a setting"
 msgstr "Definir uma configuração"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-set.c:284
-#, fuzzy
 msgid "SCHEMA KEY VALUE"
-msgstr "VALOR DA CHAVE SCHEMA"
+msgstr "ESQUEMA CHAVE VALOR"
 
 #: libfoundry/cli/foundry-cli-builtin-shell.c:150
 msgid "Enter environment for running applications"
@@ -1597,10 +1543,9 @@ msgstr "Imprimir nomes de tipos de objeto ao lado dos nomes dos símbolos"
 
 #: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:190
 msgid "List symbols in a file as a tree"
-msgstr "Listar símbolos em um ficheiro como uma árvore"
+msgstr "Listar símbolos num ficheiro como uma árvore"
 
 #: libfoundry/cli/foundry-cli-builtin-template-create.c:161
-#, fuzzy
 #| msgid "List available project templates"
 msgid "Expand a project template"
 msgstr "Expandir um modelo de projeto"
@@ -1611,7 +1556,7 @@ msgstr "ID_DO_TEMPLATE|FICHEIRO_DO_TEMPLATE"
 
 #: libfoundry/cli/foundry-cli-builtin-template-list.c:51
 msgid "Tags"
-msgstr "Tags"
+msgstr "Etiquetas"
 
 #: libfoundry/cli/foundry-cli-builtin-template-list.c:96
 msgid "List available project templates"
@@ -1630,13 +1575,12 @@ msgid "Run a project test"
 msgstr "Executar um teste do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-test-run.c:129
-#, fuzzy
 msgid "TEST_NAME"
 msgstr "NOME_DO_TESTE"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-blame.c:166
 msgid "Show commit attribution for a file"
-msgstr "Mostrar a atribuição do commit de um ficheiro"
+msgstr "Mostrar a atribuição de um commit a um ficheiro"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-fetch.c:154
 msgid "Fetch changes from a remote"
@@ -1668,22 +1612,21 @@ msgid "List remotes known to the VCS"
 msgstr "Listar repositórios remotos conhecidos pelo VCS"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:101
-#, fuzzy
 #| msgid "List remotes known to the VCS"
 msgid "List tags known to the VCS"
-msgstr "Listar tags conhecidas pelo VCS"
+msgstr "Listar etiquetas conhecidas pelo VCS"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-list.c:50
 msgid "Branch Name"
-msgstr "Nome da ramificação"
+msgstr "Nome da Ramificação"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-list.c:94
 msgid "List available version control systems"
-msgstr "Listar versões disponíveis sistemas de controle"
+msgstr "Listar sistemas de controlo de versões disponíveis"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-log.c:125
 msgid "Show history for a file"
-msgstr "Obter histórico de um ficheiro"
+msgstr "Mostrar histórico de um ficheiro"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:133
 msgid "Set VCS as default for all project contributors"
@@ -1691,15 +1634,13 @@ msgstr "Definir VCS como padrão para todos os contribuidores do projeto"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:141
 msgid "Switch the current version control system"
-msgstr "Alterar o sistema de controo de versão atual"
+msgstr "Alterar o sistema de controlo de versões atual"
 
 #: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:142
-#, fuzzy
 msgid "VCS_ID"
 msgstr "ID_DO_VCS"
 
 #: libfoundry/cli/foundry-cli-command-tree.c:740
-#, fuzzy
 msgid "VALUE"
 msgstr "VALOR"
 
@@ -1718,12 +1659,12 @@ msgid "No such command"
 msgstr "Comando inexistente"
 
 #: libfoundry/cli/foundry-cli-command-tree.c:903
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown option %s for “%s”"
 msgstr "Opção desconhecida %s para “%s”"
 
 #: libfoundry/cli/foundry-cli-command-tree.c:910
-#, fuzzy, c-format
+#, c-format
 msgid "Unknown command “%s” for “%s”"
 msgstr "Comando desconhecido “%s” para “%s”"
 
@@ -1738,7 +1679,6 @@ msgid "OPTIONS"
 msgstr "OPÇÕES"
 
 #: libfoundry/cli/foundry-cli-command-tree.c:924
-#, fuzzy
 msgid "COMMAND"
 msgstr "COMANDO"
 
@@ -1774,7 +1714,7 @@ msgstr "A compilar projeto"
 #: libfoundry/git/foundry-git-callbacks.c:140
 #: libfoundry/git/foundry-git-callbacks.c:162
 msgid "Username"
-msgstr "Nome de utilizador"
+msgstr "Nome de Utilizador"
 
 #: libfoundry/git/foundry-git-callbacks.c:164
 msgid "Password"
@@ -1791,7 +1731,7 @@ msgstr "Objetos %u/%u recebidos (%s bytes)"
 
 #: libfoundry/git/foundry-git-cloner.c:326
 msgid "Invalid branch name"
-msgstr "Nome de branch inválido"
+msgstr "Nome da ramificação inválido"
 
 #: libfoundry/git/foundry-git-cloner.c:332
 msgid "Directory must be set"
@@ -1807,7 +1747,7 @@ msgstr "Git"
 
 #: libfoundry/licenses/foundry-license.c:260
 msgid "No License"
-msgstr "Sem licença"
+msgstr "Sem Licença"
 
 #: libfoundry/licenses/foundry-license.c:264
 msgid "GPL 2.0 or later"
@@ -1839,16 +1779,16 @@ msgstr "Servidor LSP “%s” iniciado como processo %s"
 
 #: libfoundry/run/foundry-run-tool.c:253
 msgid "Forcing exit of tool"
-msgstr "Forçando o encerramento da ferramenta"
+msgstr "A forçar o encerramento da ferramenta"
 
 #: libfoundry/run/foundry-run-tool.c:277
 #, c-format
 msgid "Sending signal %d to tool"
-msgstr "Enviando sinal %d para a ferramenta"
+msgstr "A enviar sinal %d para a ferramenta"
 
 #: libfoundry/search/foundry-menu-search-provider.c:40
 msgid "Menu Actions"
-msgstr "Menu de ações"
+msgstr "Menu de Ações"
 
 #: libfoundry/templates/foundry-internal-template.c:432
 msgid "License"
@@ -1856,7 +1796,7 @@ msgstr "Licença"
 
 #: libfoundry/vcs/foundry-no-vcs.c:49
 msgid "No Version Control"
-msgstr "Sem controlo de versão"
+msgstr "Sem Controlo de Versões"
 
 #: plugins/cmake/plugin-cmake-build-addin.c:152
 msgid "Configure CMake Project"
@@ -1872,7 +1812,7 @@ msgstr "Instalar Projeto CMake"
 
 #: plugins/cmake/plugin-cmake-prepare-stage.c:104
 msgid "Prepare Build Environment"
-msgstr "Preparar ambiente de compilação"
+msgstr "Preparar Ambiente de Compilação"
 
 #: plugins/codespell/plugin-codespell-diagnostic-tool.c:141
 #, c-format
@@ -1888,13 +1828,13 @@ msgstr "Codex"
 #: plugins/devhelp/plugin-devhelp-keyword.c:526
 #, c-format
 msgid "View in %s"
-msgstr "Visualizar em %s"
+msgstr "Ver em %s"
 
 #. Note to the user we're importing this book
 #: plugins/devhelp/plugin-devhelp-importer.c:700
 #, c-format
 msgid "Importing %s…"
-msgstr "A importar %s…"
+msgstr "A Importar %s…"
 
 #: plugins/devhelp/plugin-devhelp-navigatable.c:655
 msgid "Library"
@@ -1922,7 +1862,7 @@ msgstr "Um PTY para proxy bidirecional para o dispositivo"
 
 #: plugins/deviced/foundry-deviced.c:56
 msgid "Number of seconds to wait for the deviced peer to appear"
-msgstr "Número de segundos para aguardar o dispositivo par a aparecer"
+msgstr "Número de segundos a aguardar até que o dispositivo par apareça"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:97
 msgid "Running flatpak build-init"
@@ -1930,23 +1870,23 @@ msgstr "A executar build-init do Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:167
 msgid "Removing stale flatpak staging directory"
-msgstr "A remover diretório de staging do Flatpak obsoleto"
+msgstr "A remover diretório de staging do Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:305
 msgid "Initialize from Flatpak Manifest"
-msgstr "Inicializar a partir do Manifesto do Flatpak"
+msgstr "Inicializar a Partir do Manifesto do Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-bundle-stage.c:271
 msgid "Create Flatpak Bundle"
-msgstr "Criar pacote flatpak"
+msgstr "Criar Pacote Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-commit-stage.c:234
 msgid "Apply Finishing Details"
-msgstr "Aplicar detalhes de finalização"
+msgstr "Aplicar Detalhes de Finalização"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-dependencies-stage.c:273
 msgid "Build Project Dependencies"
-msgstr "Compilar dependências do projeto"
+msgstr "Compilar Dependências do Projeto"
 
 #. translators: User means the users personal flatpak installation
 #: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:68
@@ -1966,11 +1906,11 @@ msgstr "Documentação do GNOME %s SDK"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-download-stage.c:273
 msgid "Download Flatpak Dependencies"
-msgstr "Descarregar dependências do flatpak"
+msgstr "Descarregar Dependências do Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-export-stage.c:257
 msgid "Export to Flatpak Repository"
-msgstr "Exportar para o repositório flatpak"
+msgstr "Exportar para o Repositório Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-post-install-stage.c:225
 msgid "Post-Install Commands"
@@ -1978,19 +1918,19 @@ msgstr "Comandos de pós-instalação"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:72
 msgid "Creating Flatpak staging directories"
-msgstr "Criando diretórios de staging do flatpak"
+msgstr "A criar diretórios de staging do Flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:193
 msgid "Prepare Staging Directories"
-msgstr "Preparar diretórios staging"
+msgstr "Preparar Diretórios de Staging"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-sdk-install.c:158
 msgid "Installing"
-msgstr "A instalar"
+msgstr "A Instalar"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-simple-stage.c:210
 msgid "Build Project"
-msgstr "Compilar projeto"
+msgstr "Compilar Projeto"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:51
 msgid "Application"
@@ -1998,23 +1938,24 @@ msgstr "Aplicação"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:61
 msgid "Starting & Stopping"
-msgstr "Iniciar e parar"
+msgstr "Iniciar e Parar"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:67
 msgid "Install Before Running"
-msgstr "Instalar antes de executar"
+msgstr "Instalar Antes de Executar"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:68
 msgid ""
 "Installs the application before running. This is necessary for most projects "
 "unless custom run commands are used."
 msgstr ""
-"Instala a aplicação antes de executar. Isso é necessário para a maioria dos "
-"projetos a menos que comandos de execução personalizados sejam usados."
+"Instala a aplicação antes de executar. Isto é é necessário para a maioria "
+"dos projetos a menos que sejam utilizados comandos de execução "
+"personalizados."
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:85
 msgid "Stop Signal"
-msgstr "Sinal de paragem"
+msgstr "Sinal de Paragem"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:86
 msgid ""
@@ -2030,7 +1971,7 @@ msgstr "Registo"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:104
 msgid "Verbose Logging"
-msgstr "Registo detalhado"
+msgstr "Registo Detalhado"
 
 #: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:105
 msgid "Request verbose logging in the application environment"
@@ -2042,7 +1983,7 @@ msgstr "Sem SDK"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:40
 msgid "Plugins"
-msgstr "Plugins"
+msgstr "Suplementos"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:54
 msgid "Agents"
@@ -2050,7 +1991,7 @@ msgstr "Agentes"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:57
 msgid "Continuous Integration"
-msgstr "Integração contínua"
+msgstr "Integração Contínua"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:60
 msgid "Diagnostics"
@@ -2058,7 +1999,7 @@ msgstr "Diagnósticos"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:63
 msgid "Language Servers"
-msgstr "Servidores de linguagem"
+msgstr "Servidores de Linguagem"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:66
 msgid "Search"
@@ -2066,7 +2007,7 @@ msgstr "Pesquisar"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:69
 msgid "Build Systems"
-msgstr "Sistemas de compilação"
+msgstr "Sistemas de Compilação"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:72
 msgid "SDKs"
@@ -2078,11 +2019,11 @@ msgstr "Modelos"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:81
 msgid "Language Models"
-msgstr "Modelos de linguagem"
+msgstr "Modelos de Linguagem"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:84
 msgid "Version Control"
-msgstr "Controlo de versão"
+msgstr "Controlo de Versões"
 
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:87
 msgid "Devices"
@@ -2090,27 +2031,27 @@ msgstr "Dispositivos"
 
 #: plugins/file-search/plugin-file-search-result.c:54
 msgid "Open file or folder"
-msgstr "Abrir ficheiro ou pasta"
+msgstr "Abrir ficheiro ou diretório"
 
 #: plugins/just/plugin-just-build-addin.c:59
 msgid "Build Just Project"
-msgstr "Compilar apenas projeto"
+msgstr "Compilar Apenas Projeto"
 
 #: plugins/meson/plugin-meson-build-addin.c:68
 msgid "Configure Meson Project"
-msgstr "Configurar projeto meson"
+msgstr "Configurar Projeto Meson"
 
 #: plugins/meson/plugin-meson-build-addin.c:78
 msgid "Build Meson Project"
-msgstr "Compilar projeto meson"
+msgstr "Compilar Projeto Meson"
 
 #: plugins/meson/plugin-meson-build-addin.c:88
 msgid "Install Meson Project"
-msgstr "Instalar projeto meson"
+msgstr "Instalar Projeto Meson"
 
 #: plugins/meson/plugin-meson-build-addin.c:98
 msgid "Extract Project Information"
-msgstr "Extrair informações do projeto"
+msgstr "Extrair Informações do Projeto"
 
 #. translators: format is "CPU emulation". Only translate "emulation"
 #: plugins/qemu/plugin-qemu-device-provider.c:42
@@ -2119,7 +2060,7 @@ msgstr "Emulação aarch64"
 
 #: plugins/qemu/plugin-qemu-device-provider.c:43
 msgid "Arm Emulation"
-msgstr "Emulação arm"
+msgstr "Emulação Arm"
 
 #: plugins/qemu/plugin-qemu-device-provider.c:44
 msgid "riscv64 Emulation"
@@ -2133,7 +2074,7 @@ msgstr "Emulação x64_64"
 #: plugins/qemu/plugin-qemu-device-provider.c:136
 #, c-format
 msgid "My Computer (%s)"
-msgstr "Meu Computador (%s)"
+msgstr "O Meu Computador (%s)"
 
 #: plugins/sarif/plugin-sarif-build-addin.c:106
 msgid "Clear existing diagnostics"
