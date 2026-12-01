@@ -45,6 +45,7 @@ struct _FoundryTweakTree
   GMutex   mutex;
   GArray  *registrations;
   guint    last_seq;
+  guint    registrations_sorted : 1;
 };
 
 G_DEFINE_FINAL_TYPE (FoundryTweakTree, foundry_tweak_tree, G_TYPE_OBJECT)
@@ -134,7 +135,7 @@ foundry_tweak_tree_register (FoundryTweakTree       *self,
     reg.infos[i] = foundry_tweak_info_expand (&infos[i], environment);
 
   g_array_append_val (self->registrations, reg);
-  g_array_sort (self->registrations, sort_by_path);
+  self->registrations_sorted = FALSE;
 
   return reg.registration;
 }
@@ -197,6 +198,12 @@ foundry_tweak_tree_list_fiber (FoundryTweakTree *self,
   g_assert (path != NULL);
 
   locker = g_mutex_locker_new (&self->mutex);
+
+  if (!self->registrations_sorted)
+    {
+      g_array_sort (self->registrations, sort_by_path);
+      self->registrations_sorted = TRUE;
+    }
 
   real_path = foundry_tweak_path_new (path);
   store = g_list_store_new (G_TYPE_OBJECT);
