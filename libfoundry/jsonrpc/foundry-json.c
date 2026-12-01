@@ -86,6 +86,25 @@ foundry_json_parser_load_from_stream_cb (GObject      *object,
     dex_promise_resolve_boolean (promise, TRUE);
 }
 
+static DexFuture *
+foundry_json_parser_load_from_stream_fiber (JsonParser   *parser,
+                                            GInputStream *stream)
+{
+  g_autoptr(DexPromise) promise = dex_promise_new_cancellable ();
+  g_autoptr(GError) error = NULL;
+
+  json_parser_load_from_stream_async (parser,
+                                      stream,
+                                      dex_promise_get_cancellable (promise),
+                                      foundry_json_parser_load_from_stream_cb,
+                                      dex_ref (promise));
+
+  if (!dex_await (dex_ref (promise), &error))
+    return dex_future_new_for_error (g_steal_pointer (&error));
+
+  return dex_future_new_true ();
+}
+
 /**
  * foundry_json_parser_load_from_stream:
  * @parser: a [class@Json.Parser]
@@ -100,20 +119,15 @@ DexFuture *
 foundry_json_parser_load_from_stream (JsonParser   *parser,
                                       GInputStream *stream)
 {
-  DexPromise *promise;
-
   dex_return_error_if_fail (JSON_IS_PARSER (parser));
   dex_return_error_if_fail (G_IS_INPUT_STREAM (stream));
 
-  promise = dex_promise_new_cancellable ();
-
-  json_parser_load_from_stream_async (parser,
-                                      stream,
-                                      dex_promise_get_cancellable (promise),
-                                      foundry_json_parser_load_from_stream_cb,
-                                      dex_ref (promise));
-
-  return DEX_FUTURE (promise);
+  return dex_scheduler_spawnv (dex_thread_pool_scheduler_get_default (),
+                               0,
+                               G_CALLBACK (foundry_json_parser_load_from_stream_fiber),
+                               2,
+                               JSON_TYPE_PARSER, parser,
+                               G_TYPE_INPUT_STREAM, stream);
 }
 
 const char *
