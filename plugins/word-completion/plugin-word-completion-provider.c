@@ -21,6 +21,7 @@
 #include "config.h"
 
 #include <gtk/gtk.h>
+#include <gtksourceview/gtksource.h>
 
 #include "plugin-word-completion-proposal.h"
 #include "plugin-word-completion-provider.h"
@@ -34,6 +35,27 @@ struct _PluginWordCompletionProvider
 G_DEFINE_FINAL_TYPE (PluginWordCompletionProvider, plugin_word_completion_provider, FOUNDRY_TYPE_COMPLETION_PROVIDER)
 
 static GtkExpression *expression;
+static GListStore *empty_model;
+
+static gboolean
+plugin_word_completion_provider_in_comment (FoundryCompletionRequest *request,
+                                            FoundryTextBuffer        *buffer)
+{
+  FoundryTextIter end;
+  GtkTextIter iter;
+
+  g_assert (FOUNDRY_IS_COMPLETION_REQUEST (request));
+  g_assert (FOUNDRY_IS_TEXT_BUFFER (buffer));
+
+  if (!GTK_SOURCE_IS_BUFFER (buffer))
+    return FALSE;
+
+  foundry_completion_request_get_bounds (request, NULL, &end);
+  gtk_text_buffer_get_iter_at_offset (GTK_TEXT_BUFFER (buffer), &iter,
+                                      foundry_text_iter_get_offset (&end));
+
+  return gtk_source_buffer_iter_has_context_class (GTK_SOURCE_BUFFER (buffer), &iter, "comment");
+}
 
 static DexFuture *
 plugin_word_completion_provider_complete (FoundryCompletionProvider *provider,
@@ -55,8 +77,13 @@ plugin_word_completion_provider_complete (FoundryCompletionProvider *provider,
   g_assert (FOUNDRY_IS_COMPLETION_REQUEST (request));
 
   document = foundry_completion_provider_dup_document (provider);
-  file = foundry_text_document_dup_file (document);
   buffer = foundry_text_document_dup_buffer (document);
+
+  if (foundry_completion_request_get_activation (request) == FOUNDRY_COMPLETION_ACTIVATION_INTERACTIVE &&
+      plugin_word_completion_provider_in_comment (request, buffer))
+    return dex_future_new_take_object (g_object_ref (empty_model));
+
+  file = foundry_text_document_dup_file (document);
   bytes = foundry_text_buffer_dup_contents (buffer);
   word = foundry_completion_request_dup_word (request);
   language_id = foundry_completion_request_dup_language_id (request);
@@ -88,7 +115,22 @@ plugin_word_completion_provider_refilter (FoundryCompletionProvider *provider,
 
   g_assert (PLUGIN_IS_WORD_COMPLETION_PROVIDER (provider));
   g_assert (FOUNDRY_IS_COMPLETION_REQUEST (request));
-  g_assert (GTK_IS_FILTER_LIST_MODEL (model));
+  g_assert (G_IS_LIST_MODEL (model));
+
+  if (foundry_completion_request_get_activation (request) == FOUNDRY_COMPLETION_ACTIVATION_INTERACTIVE)
+    {
+      g_autoptr(FoundryTextDocument) document = NULL;
+      g_autoptr(FoundryTextBuffer) buffer = NULL;
+
+      document = foundry_completion_provider_dup_document (provider);
+      buffer = foundry_text_document_dup_buffer (document);
+
+      if (plugin_word_completion_provider_in_comment (request, buffer))
+        return dex_future_new_take_object (g_object_ref (empty_model));
+    }
+
+  if (!GTK_IS_FILTER_LIST_MODEL (model))
+    return plugin_word_completion_provider_complete (provider, request);
 
   filter = gtk_filter_list_model_get_filter (GTK_FILTER_LIST_MODEL (model));
   word = foundry_completion_request_dup_word (request);
@@ -109,6 +151,7 @@ plugin_word_completion_provider_class_init (PluginWordCompletionProviderClass *k
   completion_provider_class->refilter = plugin_word_completion_provider_refilter;
 
   expression = gtk_property_expression_new (PLUGIN_TYPE_WORD_COMPLETION_PROPOSAL, NULL, "word");
+  empty_model = g_list_store_new (FOUNDRY_TYPE_COMPLETION_PROPOSAL);
 }
 
 static void
