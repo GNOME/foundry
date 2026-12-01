@@ -246,6 +246,32 @@ foundry_search_dialog_row_activate_cb (FoundrySearchDialog *self,
 }
 
 static void
+foundry_search_dialog_entry_activate_cb (FoundrySearchDialog *self,
+                                         GtkText             *text)
+{
+  GListModel *model;
+  guint position;
+
+  g_assert (FOUNDRY_IS_SEARCH_DIALOG (self));
+  g_assert (GTK_IS_TEXT (text));
+
+  if (g_strcmp0 (gtk_stack_get_visible_child_name (self->stack), "results") != 0 ||
+      self->update_source != 0 ||
+      self->results_stamp != self->stamp)
+    return;
+
+  model = G_LIST_MODEL (self->selection);
+  if (g_list_model_get_n_items (model) == 0)
+    return;
+
+  position = gtk_single_selection_get_selected (self->selection);
+  if (position == GTK_INVALID_LIST_POSITION)
+    position = 0;
+
+  foundry_search_dialog_row_activate_cb (self, position, self->list_view);
+}
+
+static void
 foundry_search_dialog_search_changed_cb (FoundrySearchDialog *self,
                                          GtkEditable         *editable)
 {
@@ -335,6 +361,7 @@ foundry_search_dialog_class_init (FoundrySearchDialogClass *klass)
   gtk_widget_class_bind_template_child (widget_class, FoundrySearchDialog, list_view);
   gtk_widget_class_bind_template_child (widget_class, FoundrySearchDialog, text);
   gtk_widget_class_bind_template_callback (widget_class, foundry_search_dialog_row_activate_cb);
+  gtk_widget_class_bind_template_callback (widget_class, foundry_search_dialog_entry_activate_cb);
   gtk_widget_class_bind_template_callback (widget_class, foundry_search_dialog_search_changed_cb);
 
   properties[PROP_CONTEXT] =
