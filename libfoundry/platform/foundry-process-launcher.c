@@ -1371,6 +1371,7 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
   const char * const *argv;
   const char *cwd;
   guint length;
+  gboolean stdin_is_tty;
 
   g_return_val_if_fail (FOUNDRY_IS_PROCESS_LAUNCHER (self), NULL);
   g_return_val_if_fail (self->ended == FALSE, NULL);
@@ -1420,6 +1421,13 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
 
   g_subprocess_launcher_set_cwd (launcher, cwd);
 
+  if (flags & G_SUBPROCESS_FLAGS_STDIN_INHERIT)
+    stdin_is_tty = isatty (STDIN_FILENO);
+  else if (flags & G_SUBPROCESS_FLAGS_STDIN_PIPE)
+    stdin_is_tty = FALSE;
+  else
+    stdin_is_tty = foundry_unix_fd_map_stdin_isatty (self->root.unix_fd_map);
+
   length = foundry_unix_fd_map_get_length (self->root.unix_fd_map);
 
   for (guint i = 0; i < length; i++)
@@ -1450,7 +1458,7 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
 
   g_subprocess_launcher_set_flags (launcher, flags);
 
-  if (self->setup_tty)
+  if (self->setup_tty && stdin_is_tty)
     g_subprocess_launcher_set_child_setup (launcher, setup_tty, NULL, NULL);
 
 #ifdef FOUNDRY_ENABLE_TRACE
