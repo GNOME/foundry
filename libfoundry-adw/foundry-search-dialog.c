@@ -39,6 +39,7 @@ struct _FoundrySearchDialog
 
   guint               update_source;
   guint               stamp;
+  guint               results_stamp;
 };
 
 enum {
@@ -75,6 +76,7 @@ foundry_search_dialog_update_fiber (FoundrySearchDialog  *self,
     return dex_future_new_true ();
 
   gtk_single_selection_set_model (self->selection, results);
+  self->results_stamp = stamp;
 
   /* If we already have results, great! */
   if (g_list_model_get_n_items (G_LIST_MODEL (results)) > 0)
@@ -103,7 +105,8 @@ foundry_search_dialog_update_fiber (FoundrySearchDialog  *self,
       return dex_future_new_true ();
     }
 
-  gtk_stack_set_visible_child_name (self->stack, "empty");
+  if (self->stamp == stamp)
+    gtk_stack_set_visible_child_name (self->stack, "empty");
 
   return dex_future_new_true ();
 }
@@ -131,10 +134,36 @@ foundry_search_dialog_do_update (gpointer data)
   else
     {
       g_autoptr(FoundrySearchManager) search_manager = foundry_context_dup_search_manager (self->context);
-      g_autoptr(FoundrySearchRequest) request = foundry_search_request_new (self->context, self->search_text);
+      g_autofree char *prefixed_query = NULL;
+      const char *query = self->search_text;
+      const char *category = NULL;
+      g_autoptr(FoundrySearchRequest) request = NULL;
       DexFuture *future;
 
-      /* TODO: Use the first character to set the categories */
+      switch (*query)
+        {
+        case '~': category = FOUNDRY_SEARCH_CATEGORY_FILES; break;
+        case '?': category = FOUNDRY_SEARCH_CATEGORY_DOCUMENTATION; break;
+        case '>': category = FOUNDRY_SEARCH_CATEGORY_ACTIONS; break;
+        default: break;
+        }
+
+      if (category != NULL)
+        {
+          prefixed_query = g_strdup (query + 1);
+          query = g_strstrip (prefixed_query);
+        }
+
+      if (*query == 0)
+        {
+          gtk_single_selection_set_model (self->selection, NULL);
+          gtk_stack_set_visible_child_name (self->stack, "info");
+          return G_SOURCE_REMOVE;
+        }
+
+      request = foundry_search_request_new (self->context, query);
+      if (category != NULL)
+        foundry_search_request_set_categories (request, FOUNDRY_STRV_INIT (category));
 
       future = FOUNDRY_SCHEDULER_SPAWN (NULL, 0,
                                         foundry_search_dialog_update_fiber,
@@ -173,6 +202,7 @@ foundry_search_dialog_set_search_text (FoundrySearchDialog *self,
 
   if (g_set_str (&self->search_text, search_text))
     {
+      self->results_stamp = 0;
       foundry_search_dialog_queue_update (self);
       g_object_notify_by_pspec (G_OBJECT (self), properties[PROP_SEARCH_TEXT]);
     }
