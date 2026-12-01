@@ -116,6 +116,9 @@ foundry_menu_search_provider_search (FoundrySearchProvider *provider,
   g_assert (FOUNDRY_IS_MENU_SEARCH_PROVIDER (provider));
   g_assert (FOUNDRY_IS_SEARCH_REQUEST (request));
 
+  if (!foundry_search_request_has_category (request, FOUNDRY_SEARCH_CATEGORY_ACTIONS))
+    return foundry_future_new_not_supported ();
+
   search_text = foundry_search_request_dup_search_text (request);
 
   if (priv->menu_models == NULL ||
