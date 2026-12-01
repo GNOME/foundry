@@ -43,6 +43,26 @@ static int host_version_minor;
 static int host_version_micro;
 
 static gboolean
+is_generated_build_file (GFile *project_dir,
+                         GFile *file)
+{
+  g_autofree char *relative_path = NULL;
+  const char *separator;
+  gsize length;
+
+  relative_path = g_file_get_relative_path (project_dir, file);
+
+  if (relative_path == NULL ||
+      (separator = strchr (relative_path, G_DIR_SEPARATOR)) == NULL)
+    return FALSE;
+
+  length = separator - relative_path;
+
+  return (length == strlen ("build") && strncmp (relative_path, "build", length) == 0) ||
+         (length >= strlen ("_build") && strncmp (relative_path, "_build", strlen ("_build")) == 0);
+}
+
+static gboolean
 parse_flatpak_version_string (const char *output,
                               int        *out_major,
                               int        *out_minor,
@@ -168,6 +188,9 @@ plugin_flatpak_config_provider_load_fiber (gpointer user_data)
       g_autoptr(GError) manifest_error = NULL;
       GFile *match = g_ptr_array_index (matching, i);
 
+      if (is_generated_build_file (project_dir, match))
+        continue;
+
       loader = foundry_flatpak_manifest_loader_new (match);
 
       if (!(manifest = dex_await_object (foundry_flatpak_manifest_loader_load (loader), &manifest_error)))
@@ -219,7 +242,7 @@ plugin_flatpak_config_provider_class_init (PluginFlatpakConfigProviderClass *kla
    * filename suffix. We try to encode some basic rules of the application
    * id to reduce the chances we get something that cannot match.
    */
-  filename_regex = g_regex_new ("([A-Za-z][A-Za-z0-9\\-_]*)(\\.([A-Za-z][A-Za-z0-9\\-_]*))+\\.(json|yml|yaml)",
+  filename_regex = g_regex_new ("^([A-Za-z][A-Za-z0-9\\-_]*)(\\.([A-Za-z][A-Za-z0-9\\-_]*))+\\.(json|yml|yaml)$",
                                 G_REGEX_OPTIMIZE,
                                 G_REGEX_MATCH_DEFAULT,
                                 &error);
