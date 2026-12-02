@@ -33,22 +33,23 @@ struct _PluginJhbuildSdkProvider
 G_DEFINE_FINAL_TYPE (PluginJhbuildSdkProvider, plugin_jhbuild_sdk_provider, FOUNDRY_TYPE_SDK_PROVIDER)
 
 static DexFuture *
-query_envvar (const char *envvar)
+query_environment (const char *jhbuild_path)
 {
   g_autoptr(FoundryProcessLauncher) launcher = NULL;
   g_autoptr(GSubprocess) subprocess = NULL;
   g_autoptr(GError) error = NULL;
 
-  g_assert (envvar != NULL);
+  g_assert (jhbuild_path != NULL);
 
   launcher = foundry_process_launcher_new ();
 
   foundry_process_launcher_push_host (launcher);
-  foundry_process_launcher_append_argv (launcher, "jhbuild");
+  foundry_process_launcher_append_argv (launcher, jhbuild_path);
   foundry_process_launcher_append_argv (launcher, "run");
   foundry_process_launcher_append_argv (launcher, "sh");
   foundry_process_launcher_append_argv (launcher, "-c");
-  foundry_process_launcher_append_formatted (launcher, "echo -n $%s", envvar);
+  foundry_process_launcher_append_argv (launcher,
+                                        "printf '%s\\n%s' \"$JHBUILD_PREFIX\" \"$JHBUILD_LIBDIR\"");
 
   if (!(subprocess = foundry_process_launcher_spawn_with_flags (launcher, G_SUBPROCESS_FLAGS_STDOUT_PIPE, &error)))
     return dex_future_new_for_error (g_steal_pointer (&error));
@@ -65,32 +66,47 @@ plugin_jhbuild_sdk_provider_load_fiber (gpointer data)
   g_autoptr(FoundryContext) context = NULL;
   g_autoptr(FoundrySdk) sdk = NULL;
   g_autoptr(GError) error = NULL;
+  g_autofree char *jhbuild_path = NULL;
+  g_autofree char *environment = NULL;
   g_autofree char *prefix = NULL;
   g_autofree char *libdir = NULL;
+  g_auto(GStrv) values = NULL;
 
   g_assert (PLUGIN_IS_JHBUILD_SDK_PROVIDER (self));
 
   if (!(context = foundry_contextual_dup_context (FOUNDRY_CONTEXTUAL (self))))
     return dex_future_new_true ();
 
-  launcher = foundry_process_launcher_new ();
-  foundry_process_launcher_push_host (launcher);
-  foundry_process_launcher_append_argv (launcher, "which");
-  foundry_process_launcher_append_argv (launcher, "jhbuild");
-  foundry_process_launcher_take_fd (launcher, -1, STDIN_FILENO);
-  foundry_process_launcher_take_fd (launcher, -1, STDOUT_FILENO);
-  foundry_process_launcher_take_fd (launcher, -1, STDERR_FILENO);
+  jhbuild_path = g_build_filename (g_get_home_dir (), ".local", "bin", "jhbuild", NULL);
 
-  if (!(subprocess = foundry_process_launcher_spawn (launcher, &error)))
-    return dex_future_new_for_error (g_steal_pointer (&error));
+  if (!dex_await_boolean (dex_file_test (jhbuild_path, G_FILE_TEST_IS_REGULAR), NULL) ||
+      !dex_await_boolean (dex_file_test (jhbuild_path, G_FILE_TEST_IS_EXECUTABLE), NULL))
+    {
+      launcher = foundry_process_launcher_new ();
+      foundry_process_launcher_push_host (launcher);
+      foundry_process_launcher_append_argv (launcher, "which");
+      foundry_process_launcher_append_argv (launcher, "jhbuild");
+      foundry_process_launcher_take_fd (launcher, -1, STDIN_FILENO);
+      foundry_process_launcher_take_fd (launcher, -1, STDOUT_FILENO);
+      foundry_process_launcher_take_fd (launcher, -1, STDERR_FILENO);
 
-  if (!dex_await (dex_subprocess_wait_check (subprocess), &error))
-    return dex_future_new_for_error (g_steal_pointer (&error));
+      if (!(subprocess = foundry_process_launcher_spawn (launcher, &error)))
+        return dex_future_new_for_error (g_steal_pointer (&error));
 
-  prefix = dex_await_string (query_envvar ("JHBUILD_PREFIX"), NULL);
-  libdir = dex_await_string (query_envvar ("JHBUILD_LIBDIR"), NULL);
+      if (!dex_await (dex_subprocess_wait_check (subprocess), &error))
+        return dex_future_new_for_error (g_steal_pointer (&error));
+
+      g_set_str (&jhbuild_path, "jhbuild");
+    }
+
+  if ((environment = dex_await_string (query_environment (jhbuild_path), NULL)))
+    {
+      values = g_strsplit (environment, "\n", 2);
+      prefix = g_strdup (values[0]);
+      libdir = g_strdup (values[1]);
+    }
+
   sdk = plugin_jhbuild_sdk_new (context, prefix, libdir);
-
   foundry_sdk_provider_sdk_added (FOUNDRY_SDK_PROVIDER (self), sdk);
 
   return dex_future_new_true ();
