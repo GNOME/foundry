@@ -143,7 +143,15 @@ _foundry_terminal_palette_new (const char  *title,
       g_snprintf (key, sizeof key, "Color%u", i);
 
       if (!get_color (key_file, group, key, &self->colors[i]))
-        return FALSE;
+        {
+          g_set_error (error,
+                       G_IO_ERROR,
+                       G_IO_ERROR_INVALID_DATA,
+                       "Missing or invalid %s in [%s]",
+                       key,
+                       group);
+          return NULL;
+        }
     }
 
   return g_steal_pointer (&self);

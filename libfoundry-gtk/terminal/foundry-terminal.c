@@ -22,6 +22,7 @@
 
 #include "foundry-terminal.h"
 #include "foundry-terminal-palette-private.h"
+#include "foundry-terminal-palette-set-private.h"
 #include "foundry-terminal-palette-set.h"
 
 typedef struct
@@ -39,6 +40,7 @@ G_DEFINE_TYPE_WITH_PRIVATE (FoundryTerminal, foundry_terminal, VTE_TYPE_TERMINAL
 
 static GParamSpec *properties[N_PROPS];
 static GSettings *terminal_settings;
+G_LOCK_DEFINE_STATIC (palette_sets_future);
 
 static void
 foundry_terminal_update_scrollback (FoundryTerminal *self)
@@ -363,7 +365,7 @@ foundry_terminal_list_palettes_fiber (gpointer user_data)
           g_autoptr(FoundryTerminalPaletteSet) set = NULL;
           g_autoptr(GError) error = NULL;
 
-          if (!(set = dex_await_object (foundry_terminal_palette_set_new (bytes), &error)))
+          if (!(set = _foundry_terminal_palette_set_new_from_bytes (bytes, &error)))
             g_warning ("Failed to parse `%s`: %s", path, error->message);
           else
             g_list_store_append (store, set);
@@ -385,7 +387,9 @@ DexFuture *
 foundry_terminal_list_palette_sets (void)
 {
   static DexFuture *future;
+  DexFuture *ret;
 
+  G_LOCK (palette_sets_future);
   if (future == NULL)
     {
       future = dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
@@ -394,7 +398,10 @@ foundry_terminal_list_palette_sets (void)
       dex_future_disown (dex_ref (future));
     }
 
-  return dex_ref (future);
+  ret = dex_ref (future);
+  G_UNLOCK (palette_sets_future);
+
+  return ret;
 }
 
 static DexFuture *

@@ -21,6 +21,7 @@
 #include "config.h"
 
 #include "foundry-terminal-palette-private.h"
+#include "foundry-terminal-palette-set-private.h"
 #include "foundry-terminal-palette-set.h"
 
 struct _FoundryTerminalPaletteSet
@@ -114,14 +115,13 @@ foundry_terminal_palette_set_init (FoundryTerminalPaletteSet *self)
 {
 }
 
-static DexFuture *
-foundry_terminal_palette_set_new_fiber (gpointer data)
+FoundryTerminalPaletteSet *
+_foundry_terminal_palette_set_new_from_bytes (GBytes  *bytes,
+                                              GError **error)
 {
   g_autoptr(FoundryTerminalPaletteSet) self = NULL;
   g_autoptr(GHashTable) hash = NULL;
   g_autoptr(GKeyFile) key_file = NULL;
-  g_autoptr(GError) error = NULL;
-  GBytes *bytes = data;
   g_auto(GStrv) groups = NULL;
   g_autofree char *title = NULL;
 
@@ -129,8 +129,8 @@ foundry_terminal_palette_set_new_fiber (gpointer data)
 
   key_file = g_key_file_new ();
 
-  if (!g_key_file_load_from_bytes (key_file, bytes, 0, &error))
-    return dex_future_new_for_error (g_steal_pointer (&error));
+  if (!g_key_file_load_from_bytes (key_file, bytes, 0, error))
+    return NULL;
 
   hash = g_hash_table_new_full (g_str_hash, g_str_equal, g_free, g_object_unref);
   groups = g_key_file_get_groups (key_file, NULL);
@@ -143,8 +143,8 @@ foundry_terminal_palette_set_new_fiber (gpointer data)
       if (g_str_equal (groups[i], "Palette"))
         continue;
 
-      if (!(palette = _foundry_terminal_palette_new (title, key_file, groups[i], &error)))
-        return dex_future_new_for_error (g_steal_pointer (&error));
+      if (!(palette = _foundry_terminal_palette_new (title, key_file, groups[i], error)))
+        return NULL;
 
       g_hash_table_replace (hash,
                             g_utf8_strdown (groups[i], -1),
@@ -156,10 +156,8 @@ foundry_terminal_palette_set_new_fiber (gpointer data)
       g_autoptr(FoundryTerminalPalette) palette = NULL;
 
       /* Try to parse the palette from the main "Palette" group */
-      if (!(palette = _foundry_terminal_palette_new (title, key_file, "Palette", &error)))
-        return dex_future_new_reject (G_IO_ERROR,
-                                      G_IO_ERROR_INVALID_DATA,
-                                      "No palettes defined");
+      if (!(palette = _foundry_terminal_palette_new (title, key_file, "Palette", error)))
+        return NULL;
 
       g_hash_table_replace (hash,
                             g_strdup ("any"),
@@ -170,7 +168,19 @@ foundry_terminal_palette_set_new_fiber (gpointer data)
   self->palettes = g_steal_pointer (&hash);
   self->title = g_steal_pointer (&title);
 
-  return dex_future_new_take_object (g_steal_pointer (&self));
+  return g_steal_pointer (&self);
+}
+
+static DexFuture *
+foundry_terminal_palette_set_new_fiber (gpointer data)
+{
+  g_autoptr(GError) error = NULL;
+  FoundryTerminalPaletteSet *self;
+
+  if (!(self = _foundry_terminal_palette_set_new_from_bytes (data, &error)))
+    return dex_future_new_for_error (g_steal_pointer (&error));
+
+  return dex_future_new_take_object (self);
 }
 
 /**
