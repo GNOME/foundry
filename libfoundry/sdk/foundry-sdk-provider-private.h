@@ -24,7 +24,7 @@
 
 G_BEGIN_DECLS
 
-DexFuture *foundry_sdk_provider_load   (FoundrySdkProvider *self) G_GNUC_WARN_UNUSED_RESULT;
-DexFuture *foundry_sdk_provider_unload (FoundrySdkProvider *self) G_GNUC_WARN_UNUSED_RESULT;
+DexFuture *_foundry_sdk_provider_load   (FoundrySdkProvider *self) G_GNUC_WARN_UNUSED_RESULT;
+DexFuture *_foundry_sdk_provider_unload (FoundrySdkProvider *self) G_GNUC_WARN_UNUSED_RESULT;
 
 G_END_DECLS

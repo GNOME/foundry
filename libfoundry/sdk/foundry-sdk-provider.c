@@ -22,6 +22,7 @@
 
 #include <glib/gi18n-lib.h>
 
+#include "foundry-service.h"
 #include "foundry-sdk-provider-private.h"
 #include "foundry-sdk-private.h"
 #include "foundry-util.h"
@@ -36,6 +37,9 @@
 typedef struct
 {
   GPtrArray *sdks;
+  DexPromise *ready;
+  guint has_loaded : 1;
+  guint has_unloaded : 1;
 } FoundrySdkProviderPrivate;
 
 static void list_model_iface_init (GListModelInterface *iface);
@@ -76,6 +80,7 @@ foundry_sdk_provider_finalize (GObject *object)
   FoundrySdkProviderPrivate *priv = foundry_sdk_provider_get_instance_private (self);
 
   g_clear_pointer (&priv->sdks, g_ptr_array_unref);
+  dex_clear (&priv->ready);
 
   G_OBJECT_CLASS (foundry_sdk_provider_parent_class)->finalize (object);
 }
@@ -97,6 +102,7 @@ foundry_sdk_provider_init (FoundrySdkProvider *self)
   FoundrySdkProviderPrivate *priv = foundry_sdk_provider_get_instance_private (self);
 
   priv->sdks = g_ptr_array_new_with_free_func (g_object_unref);
+  priv->ready = dex_promise_new ();
 }
 
 void
@@ -181,18 +187,107 @@ list_model_iface_init (GListModelInterface *iface)
   iface->get_item = foundry_sdk_provider_get_item;
 }
 
+/**
+ * foundry_sdk_provider_when_ready:
+ * @self: a [class@Foundry.SdkProvider]
+ *
+ * Returns a future that completes when the provider has loaded, or rejects
+ * if loading fails or the provider is unloaded.
+ *
+ * Returns: (transfer full): a [class@Dex.Future]
+ *
+ * Since: 1.3
+ */
 DexFuture *
-foundry_sdk_provider_load (FoundrySdkProvider *self)
+foundry_sdk_provider_when_ready (FoundrySdkProvider *self)
 {
-  g_return_val_if_fail (FOUNDRY_IS_SDK_PROVIDER (self), NULL);
+  FoundrySdkProviderPrivate *priv;
 
-  return FOUNDRY_SDK_PROVIDER_GET_CLASS (self)->load (self);
+  dex_return_error_if_fail (FOUNDRY_IS_SDK_PROVIDER (self));
+
+  priv = foundry_sdk_provider_get_instance_private (self);
+
+  if (priv->has_unloaded)
+    return dex_future_new_reject (FOUNDRY_SERVICE_ERROR,
+                                  FOUNDRY_SERVICE_ERROR_ALREADY_STOPPED,
+                                  "SDK provider has already been unloaded");
+
+  return dex_ref (priv->ready);
+}
+
+static DexFuture *
+foundry_sdk_provider_propagate_load (DexFuture *from,
+                                    gpointer   user_data)
+{
+  DexPromise *ready = user_data;
+  g_autoptr(GError) error = NULL;
+  const GValue *value;
+
+  g_assert (DEX_IS_FUTURE (from));
+  g_assert (DEX_IS_PROMISE (ready));
+
+  if (!dex_future_is_pending (DEX_FUTURE (ready)))
+    return NULL;
+
+  if ((value = dex_future_get_value (from, &error)))
+    dex_promise_resolve (ready, value);
+  else
+    dex_promise_reject (ready, g_steal_pointer (&error));
+
+  return NULL;
 }
 
 DexFuture *
-foundry_sdk_provider_unload (FoundrySdkProvider *self)
+_foundry_sdk_provider_load (FoundrySdkProvider *self)
 {
-  g_return_val_if_fail (FOUNDRY_IS_SDK_PROVIDER (self), NULL);
+  FoundrySdkProviderPrivate *priv;
+  DexFuture *future;
+
+  dex_return_error_if_fail (FOUNDRY_IS_SDK_PROVIDER (self));
+
+  priv = foundry_sdk_provider_get_instance_private (self);
+
+  if (priv->has_unloaded)
+    return dex_future_new_reject (FOUNDRY_SERVICE_ERROR,
+                                  FOUNDRY_SERVICE_ERROR_ALREADY_STOPPED,
+                                  "SDK provider has already been unloaded");
+
+  if (priv->has_loaded)
+    return dex_future_new_reject (FOUNDRY_SERVICE_ERROR,
+                                  FOUNDRY_SERVICE_ERROR_ALREADY_STARTED,
+                                  "SDK provider has already been loaded");
+
+  priv->has_loaded = TRUE;
+
+  future = FOUNDRY_SDK_PROVIDER_GET_CLASS (self)->load (self);
+
+  return dex_future_finally (future,
+                             foundry_sdk_provider_propagate_load,
+                             dex_ref (priv->ready),
+                             dex_unref);
+}
+
+DexFuture *
+_foundry_sdk_provider_unload (FoundrySdkProvider *self)
+{
+  FoundrySdkProviderPrivate *priv;
+
+  dex_return_error_if_fail (FOUNDRY_IS_SDK_PROVIDER (self));
+
+  priv = foundry_sdk_provider_get_instance_private (self);
+
+  if (priv->has_unloaded)
+    return dex_future_new_reject (FOUNDRY_SERVICE_ERROR,
+                                  FOUNDRY_SERVICE_ERROR_ALREADY_STOPPED,
+                                  "SDK provider has already been unloaded");
+
+  priv->has_unloaded = TRUE;
+
+  if (dex_future_is_pending (DEX_FUTURE (priv->ready)))
+    dex_promise_reject (priv->ready,
+                        g_error_new (FOUNDRY_SERVICE_ERROR,
+                                     FOUNDRY_SERVICE_ERROR_ALREADY_STOPPED,
+                                     "SDK provider has already been unloaded"));
 
   return FOUNDRY_SDK_PROVIDER_GET_CLASS (self)->unload (self);
 }

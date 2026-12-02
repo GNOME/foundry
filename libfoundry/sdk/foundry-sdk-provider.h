@@ -57,5 +57,7 @@ void       foundry_sdk_provider_merge       (FoundrySdkProvider *self,
 FOUNDRY_AVAILABLE_IN_ALL
 DexFuture *foundry_sdk_provider_find_by_id  (FoundrySdkProvider *self,
                                              const char         *sdk_id) G_GNUC_WARN_UNUSED_RESULT;
+FOUNDRY_AVAILABLE_IN_1_3
+DexFuture *foundry_sdk_provider_when_ready  (FoundrySdkProvider *self) G_GNUC_WARN_UNUSED_RESULT;
 
 G_END_DECLS
