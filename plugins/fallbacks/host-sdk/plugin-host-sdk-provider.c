@@ -91,9 +91,9 @@ plugin_host_sdk_provider_load (FoundrySdkProvider *provider)
   g_assert (PLUGIN_IS_HOST_SDK_PROVIDER (self));
 
   FOUNDRY_RETURN (dex_scheduler_spawn (dex_scheduler_get_default (), 0,
-                                        plugin_host_sdk_provider_load_fiber,
-                                        g_object_ref (self),
-                                        g_object_unref));
+                                       plugin_host_sdk_provider_load_fiber,
+                                       g_object_ref (self),
+                                       g_object_unref));
 }
 
 static DexFuture *

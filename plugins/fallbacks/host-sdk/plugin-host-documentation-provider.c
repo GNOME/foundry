@@ -36,6 +36,7 @@ plugin_host_documentation_provider_load_fiber (gpointer user_data)
 {
   PluginHostDocumentationProvider *self = user_data;
   g_autoptr(FoundrySdkManager) sdk_manager = NULL;
+  g_autoptr(FoundrySdkProvider) sdk_provider = NULL;
   g_autoptr(FoundryContext) context = NULL;
   g_autoptr(FoundrySdk) sdk = NULL;
 
@@ -43,8 +44,9 @@ plugin_host_documentation_provider_load_fiber (gpointer user_data)
 
   if ((context = foundry_contextual_dup_context (FOUNDRY_CONTEXTUAL (self))) &&
       (sdk_manager = foundry_context_dup_sdk_manager (context)) &&
-      dex_await (foundry_service_when_ready (FOUNDRY_SERVICE (sdk_manager)), NULL) &&
-      (sdk = dex_await_object (foundry_sdk_manager_find_by_id (sdk_manager, "host"), NULL)) &&
+      (sdk_provider = foundry_sdk_manager_find_by_module_name (sdk_manager, "host-sdk")) &&
+      dex_await (foundry_sdk_provider_when_ready (sdk_provider), NULL) &&
+      (sdk = dex_await_object (foundry_sdk_provider_find_by_id (sdk_provider, "host"), NULL)) &&
       PLUGIN_IS_HOST_SDK (sdk))
     {
       g_autofree char *os_name = foundry_get_os_info (G_OS_INFO_KEY_NAME);
