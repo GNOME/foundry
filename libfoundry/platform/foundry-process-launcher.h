@@ -24,7 +24,7 @@
 # error "Only <foundry.h> can be included directly."
 #endif
 
-#include <gio/gio.h>
+#include <libdex.h>
 
 #include "foundry-unix-fd-map.h"
 
@@ -158,6 +158,9 @@ GIOStream              *foundry_process_launcher_create_stdio_stream     (Foundr
 FOUNDRY_AVAILABLE_IN_ALL
 GSubprocess            *foundry_process_launcher_spawn                   (FoundryProcessLauncher         *self,
                                                                           GError                        **error);
+FOUNDRY_AVAILABLE_IN_1_3
+DexFuture              *foundry_process_launcher_spawn_threaded          (FoundryProcessLauncher         *self,
+                                                                          GSubprocessFlags                flags);
 FOUNDRY_AVAILABLE_IN_ALL
 GSubprocess            *foundry_process_launcher_spawn_with_flags        (FoundryProcessLauncher         *self,
                                                                           GSubprocessFlags                flags,

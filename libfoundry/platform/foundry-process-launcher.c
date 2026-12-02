@@ -39,6 +39,7 @@
 #include "foundry-path.h"
 #include "foundry-process-launcher.h"
 #include "foundry-shell.h"
+#include "foundry-trace-private.h"
 #include "foundry-util-private.h"
 
 /**
@@ -1352,29 +1353,24 @@ environ_parse (const char  *pair,
   return FALSE;
 }
 
-/**
- * foundry_process_launcher_spawn_with_flags:
- * @self: a #FoundryProcessLauncher
- *
- * Like foundry_process_launcher_spawn() but allows specifying the
- * flags for the GSubprocess which may override other settings.
- *
- * Returns: (transfer full): a #GSubprocess or %NULL upon error.
- */
-GSubprocess *
-foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
-                                           GSubprocessFlags         flags,
-                                           GError                 **error)
+static GSubprocessLauncher *
+foundry_process_launcher_prepare_spawn (FoundryProcessLauncher  *self,
+                                        GSubprocessFlags         flags,
+                                        GError                 **error)
 {
   g_autoptr(GSubprocessLauncher) launcher = NULL;
   const char * const *env;
+#ifdef FOUNDRY_ENABLE_TRACE
   const char * const *argv;
+#endif
   const char *cwd;
   guint length;
   gboolean stdin_is_tty;
 
-  g_return_val_if_fail (FOUNDRY_IS_PROCESS_LAUNCHER (self), NULL);
-  g_return_val_if_fail (self->ended == FALSE, NULL);
+  g_assert (FOUNDRY_IS_PROCESS_LAUNCHER (self));
+  g_assert (self->ended == FALSE);
+
+  FOUNDRY_TRACE_SCOPE ("process.launcher.prepare", NULL);
 
   self->ended = TRUE;
 
@@ -1385,10 +1381,9 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
       g_queue_unlink (&self->layers, &layer->qlink);
 
       if (!foundry_process_launcher_callback_layer (self, layer, error))
-        return FALSE;
+        return NULL;
     }
 
-  argv = foundry_process_launcher_get_argv (self);
   env = foundry_process_launcher_get_environ (self);
   cwd = foundry_process_launcher_get_cwd (self);
 
@@ -1462,6 +1457,7 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
     g_subprocess_launcher_set_child_setup (launcher, setup_tty, NULL, NULL);
 
 #ifdef FOUNDRY_ENABLE_TRACE
+  argv = foundry_process_launcher_get_argv (self);
   for (guint i = 0; argv[i]; i++)
     {
       g_autofree char *arg_esc = g_strescape (argv[i], NULL);
@@ -1469,7 +1465,115 @@ foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
     }
 #endif
 
-  return g_subprocess_launcher_spawnv (launcher, argv, error);
+  return g_steal_pointer (&launcher);
+}
+
+/**
+ * foundry_process_launcher_spawn_with_flags:
+ * @self: a #FoundryProcessLauncher
+ * @flags: flags for the subprocess
+ * @error: return location for an error
+ *
+ * Like foundry_process_launcher_spawn() but allows specifying the
+ * flags for the GSubprocess which may override other settings.
+ *
+ * Returns: (transfer full): a #GSubprocess or %NULL upon error.
+ */
+GSubprocess *
+foundry_process_launcher_spawn_with_flags (FoundryProcessLauncher  *self,
+                                           GSubprocessFlags         flags,
+                                           GError                 **error)
+{
+  g_autoptr(GSubprocessLauncher) launcher = NULL;
+
+  g_return_val_if_fail (FOUNDRY_IS_PROCESS_LAUNCHER (self), NULL);
+  g_return_val_if_fail (self->ended == FALSE, NULL);
+
+  if (!(launcher = foundry_process_launcher_prepare_spawn (self, flags, error)))
+    return NULL;
+
+  FOUNDRY_TRACE_SCOPE ("process.launcher.spawn", NULL);
+
+  return g_subprocess_launcher_spawnv (launcher, foundry_process_launcher_get_argv (self), error);
+}
+
+DEX_DEFINE_CLOSURE_TYPE (Spawn, spawn,
+                         DEX_DEFINE_CLOSURE_OBJECT (GSubprocessLauncher, launcher),
+                         DEX_DEFINE_CLOSURE_POINTER (char **, argv, g_strfreev))
+
+static DexFuture *
+foundry_process_launcher_spawn_thread (gpointer data)
+{
+  Spawn *state = data;
+  g_autoptr(GSubprocess) subprocess = NULL;
+  g_autoptr(GError) error = NULL;
+
+  g_assert (state != NULL);
+  g_assert (G_IS_SUBPROCESS_LAUNCHER (state->launcher));
+  g_assert (state->argv != NULL);
+
+  FOUNDRY_TRACE_SCOPE ("process.launcher.spawn", NULL);
+
+  if (!(subprocess = g_subprocess_launcher_spawnv (state->launcher, (const char * const *)state->argv, &error)))
+    return dex_future_new_for_error (g_steal_pointer (&error));
+
+  return dex_future_new_take_object (g_steal_pointer (&subprocess));
+}
+
+/**
+ * foundry_process_launcher_spawn_threaded:
+ * @self: a [class@Foundry.ProcessLauncher]
+ * @flags: flags for the subprocess
+ *
+ * Spawns the run command on a dedicated native worker thread shared by all
+ * launchers.
+ *
+ * Layer handlers and their destroy notifiers run synchronously on the calling
+ * thread before this function returns. The prepared command is then spawned
+ * on a worker retained for the lifetime of the calling process, so children may use
+ * `PR_SET_PDEATHSIG` without being affected by the spawning thread exiting early.
+ *
+ * The launcher can only be used to spawn once. The future owns the resources
+ * needed to spawn, so @self may be released after this function returns.
+ * Discarding the future does not cancel spawning or terminate the subprocess.
+ *
+ * Returns: (transfer full): a [class@Dex.Future] that resolves to a
+ *   [class@Gio.Subprocess] when spawning succeeds, or rejects with an error
+ *
+ * Since: 1.3
+ */
+DexFuture *
+foundry_process_launcher_spawn_threaded (FoundryProcessLauncher *self,
+                                         GSubprocessFlags        flags)
+{
+  static DexThreadPool *spawn_pool;
+  g_autoptr(GSubprocessLauncher) launcher = NULL;
+  g_autoptr(GError) error = NULL;
+  Spawn *state;
+
+  dex_return_error_if_fail (FOUNDRY_IS_PROCESS_LAUNCHER (self));
+  dex_return_error_if_fail (self->ended == FALSE);
+
+  if (!(launcher = foundry_process_launcher_prepare_spawn (self, flags, &error)))
+    return dex_future_new_for_error (g_steal_pointer (&error));
+
+  /*
+   * Retain the pool for the lifetime of the process so its worker stays alive
+   * for children using PR_SET_PDEATHSIG. One worker serializes spawning without
+   * blocking the fiber schedulers.
+   */
+  if (g_once_init_enter (&spawn_pool))
+    g_once_init_leave (&spawn_pool, dex_thread_pool_new (1));
+
+  state = spawn_new ();
+  state->launcher = g_steal_pointer (&launcher);
+  state->argv = g_strdupv ((char **)foundry_process_launcher_get_argv (self));
+
+  return dex_thread_pool_submit (spawn_pool,
+                                 "[foundry-process-spawn]",
+                                 foundry_process_launcher_spawn_thread,
+                                 state,
+                                 (GDestroyNotify)spawn_free);
 }
 
 /**
