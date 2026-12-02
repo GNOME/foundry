@@ -78,7 +78,7 @@ plugin_meson_introspection_stage_run_fiber (gpointer user_data)
   if (!(io_stream = foundry_process_launcher_create_stdio_stream (launcher, &error)))
     return dex_future_new_for_error (g_steal_pointer (&error));
 
-  if (!(subprocess = foundry_process_launcher_spawn (launcher, &error)))
+  if (!(subprocess = dex_await_object (foundry_process_launcher_spawn_threaded (launcher, 0), &error)))
     return dex_future_new_for_error (g_steal_pointer (&error));
 
   dex_future_disown (dex_subprocess_wait_check (subprocess));
