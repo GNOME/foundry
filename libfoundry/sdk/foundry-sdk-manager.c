@@ -78,7 +78,7 @@ foundry_sdk_manager_provider_added (PeasExtensionSet *set,
 
   g_debug ("Adding FoundrySdkProvider of type %s", G_OBJECT_TYPE_NAME (addin));
 
-  dex_future_disown (foundry_sdk_provider_load (FOUNDRY_SDK_PROVIDER (addin)));
+  dex_future_disown (_foundry_sdk_provider_load (FOUNDRY_SDK_PROVIDER (addin)));
 }
 
 static void
@@ -96,7 +96,7 @@ foundry_sdk_manager_provider_removed (PeasExtensionSet *set,
 
   g_debug ("Removing FoundrySdkProvider of type %s", G_OBJECT_TYPE_NAME (addin));
 
-  dex_future_disown (foundry_sdk_provider_unload (FOUNDRY_SDK_PROVIDER (addin)));
+  dex_future_disown (_foundry_sdk_provider_unload (FOUNDRY_SDK_PROVIDER (addin)));
 }
 
 static DexFuture *
@@ -129,7 +129,7 @@ foundry_sdk_manager_start (FoundryService *service)
       g_autoptr(FoundrySdkProvider) provider = g_list_model_get_item (G_LIST_MODEL (self->addins), i);
 
       g_ptr_array_add (futures,
-                       foundry_sdk_provider_load (provider));
+                       _foundry_sdk_provider_load (provider));
     }
 
   if (futures->len > 0)
@@ -167,7 +167,7 @@ foundry_sdk_manager_stop (FoundryService *service)
       g_autoptr(FoundrySdkProvider) provider = g_list_model_get_item (G_LIST_MODEL (self->addins), i);
 
       g_ptr_array_add (futures,
-                       foundry_sdk_provider_unload (provider));
+                       _foundry_sdk_provider_unload (provider));
     }
 
   g_clear_object (&self->addins);
@@ -403,4 +403,32 @@ foundry_sdk_manager_find_by_id (FoundrySdkManager *self,
                                   "Not found");
 
   return dex_future_anyv ((DexFuture **)futures->pdata, futures->len);
+}
+
+/**
+ * foundry_sdk_manager_find_by_module_name:
+ * @self: a [class@Foundry.SdkManager]
+ * @module_name: the plugin module name
+ *
+ * Returns: (transfer full) (nullable): the matching SDK provider
+ *
+ * Since: 1.3
+ */
+FoundrySdkProvider *
+foundry_sdk_manager_find_by_module_name (FoundrySdkManager *self,
+                                         const char        *module_name)
+{
+  PeasPluginInfo *plugin_info;
+  FoundrySdkProvider *provider;
+
+  g_return_val_if_fail (FOUNDRY_IS_SDK_MANAGER (self), NULL);
+  g_return_val_if_fail (module_name != NULL, NULL);
+
+  if (self->addins == NULL ||
+      !(plugin_info = peas_engine_get_plugin_info (peas_engine_get_default (), module_name)))
+    return NULL;
+
+  provider = FOUNDRY_SDK_PROVIDER (peas_extension_set_get_extension (self->addins, plugin_info));
+
+  return provider ? g_object_ref (provider) : NULL;
 }

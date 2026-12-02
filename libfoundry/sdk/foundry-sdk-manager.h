@@ -32,12 +32,15 @@ FOUNDRY_AVAILABLE_IN_ALL
 FOUNDRY_DECLARE_INTERNAL_TYPE (FoundrySdkManager, foundry_sdk_manager, FOUNDRY, SDK_MANAGER, FoundryService)
 
 FOUNDRY_AVAILABLE_IN_ALL
-FoundrySdk *foundry_sdk_manager_dup_sdk    (FoundrySdkManager *self);
+FoundrySdk         *foundry_sdk_manager_dup_sdk             (FoundrySdkManager *self);
 FOUNDRY_AVAILABLE_IN_ALL
-void        foundry_sdk_manager_set_sdk    (FoundrySdkManager *self,
-                                            FoundrySdk        *sdk);
+void                foundry_sdk_manager_set_sdk             (FoundrySdkManager *self,
+                                                             FoundrySdk        *sdk);
 FOUNDRY_AVAILABLE_IN_ALL
-DexFuture  *foundry_sdk_manager_find_by_id (FoundrySdkManager *self,
-                                            const char        *sdk_id) G_GNUC_WARN_UNUSED_RESULT;
+DexFuture          *foundry_sdk_manager_find_by_id          (FoundrySdkManager *self,
+                                                             const char        *sdk_id) G_GNUC_WARN_UNUSED_RESULT;
+FOUNDRY_AVAILABLE_IN_1_3
+FoundrySdkProvider *foundry_sdk_manager_find_by_module_name (FoundrySdkManager *self,
+                                                             const char        *module_name);
 
 G_END_DECLS
