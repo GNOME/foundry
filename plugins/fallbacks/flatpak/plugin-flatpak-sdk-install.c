@@ -136,14 +136,13 @@ plugin_flatpak_sdk_install_thread (gpointer user_data)
 }
 
 static DexFuture *
-plugin_flatpak_sdk_install_fiber (gpointer user_data)
+plugin_flatpak_sdk_prepare_thread (gpointer user_data)
 {
   Install *install = user_data;
   g_autoptr(FlatpakTransaction) transaction = NULL;
   g_autoptr(FlatpakRemote) remote = NULL;
   g_autoptr(GError) error = NULL;
   g_autofree char *ref_str = NULL;
-  g_autofree char *title = NULL;
 
   g_assert (install != NULL);
   g_assert (FOUNDRY_IS_OPERATION (install->operation));
@@ -155,9 +154,6 @@ plugin_flatpak_sdk_install_fiber (gpointer user_data)
   FOUNDRY_TRACE_SCOPE ("flatpak.transaction.prepare", NULL);
 
   ref_str = flatpak_ref_format_ref (install->ref);
-  title = g_strdup_printf ("%s %s", _("Installing"), ref_str);
-
-  foundry_operation_set_title (install->operation, title);
 
   if (!(transaction = flatpak_transaction_new_for_installation (install->installation, NULL, &error)))
     return dex_future_new_for_error (g_steal_pointer (&error));
@@ -176,6 +172,32 @@ plugin_flatpak_sdk_install_fiber (gpointer user_data)
     return dex_future_new_for_error (g_steal_pointer (&error));
 
   flatpak_transaction_set_no_interaction (transaction, TRUE);
+
+  return dex_future_new_take_object (g_steal_pointer (&transaction));
+}
+
+static DexFuture *
+plugin_flatpak_sdk_install_fiber (gpointer user_data)
+{
+  Install *install = user_data;
+  g_autoptr(FlatpakTransaction) transaction = NULL;
+  g_autoptr(GError) error = NULL;
+  g_autofree char *ref_str = NULL;
+  g_autofree char *title = NULL;
+
+  g_assert (install != NULL);
+  g_assert (FOUNDRY_IS_OPERATION (install->operation));
+
+  ref_str = flatpak_ref_format_ref (install->ref);
+  title = g_strdup_printf ("%s %s", _("Installing"), ref_str);
+  foundry_operation_set_title (install->operation, title);
+
+  if (!(transaction = dex_await_object (dex_thread_spawn ("[flatpak-prepare-install]",
+                                                          plugin_flatpak_sdk_prepare_thread,
+                                                          install_ref (install),
+                                                          (GDestroyNotify) install_unref),
+                                        &error)))
+    return dex_future_new_for_error (g_steal_pointer (&error));
 
   if (flatpak_transaction_is_empty (transaction))
     {

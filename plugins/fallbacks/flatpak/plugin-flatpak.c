@@ -90,7 +90,7 @@ plugin_flatpak_load_installations (void)
 }
 
 static DexFuture *
-plugin_flatpak_installation_new_system_fiber (gpointer user_data)
+plugin_flatpak_installation_new_system_thread (gpointer user_data)
 {
   FlatpakInstallation *installation;
   GError *error = NULL;
@@ -106,13 +106,13 @@ plugin_flatpak_installation_new_system_fiber (gpointer user_data)
 DexFuture *
 plugin_flatpak_installation_new_system (void)
 {
-  return dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
-                              plugin_flatpak_installation_new_system_fiber,
-                              NULL, NULL);
+  return dex_thread_spawn ("[flatpak-new-system]",
+                           plugin_flatpak_installation_new_system_thread,
+                           NULL, NULL);
 }
 
 static DexFuture *
-plugin_flatpak_installation_new_user_fiber (gpointer user_data)
+plugin_flatpak_installation_new_user_thread (gpointer user_data)
 {
   FlatpakInstallation *installation;
   GError *error = NULL;
@@ -128,7 +128,12 @@ plugin_flatpak_installation_new_user_fiber (gpointer user_data)
     }
   else
     {
-      g_autoptr(GFile) file = g_file_new_build_filename (g_get_home_dir (), ".local", "share", "flatpak", NULL);
+      g_autoptr(GFile) file = g_file_new_build_filename (g_get_home_dir (),
+                                                         ".local",
+                                                         "share",
+                                                         "flatpak",
+                                                         NULL);
+
       installation = flatpak_installation_new_for_path (file, TRUE, NULL, &error);
     }
 
@@ -141,23 +146,41 @@ plugin_flatpak_installation_new_user_fiber (gpointer user_data)
 DexFuture *
 plugin_flatpak_installation_new_user (void)
 {
-  return dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
-                              plugin_flatpak_installation_new_user_fiber,
-                              NULL, NULL);
+  return dex_thread_spawn ("[flatpak-new-user]",
+                           plugin_flatpak_installation_new_user_thread,
+                           NULL, NULL);
+}
+
+typedef struct _NewForPath
+{
+  GFile    *file;
+  gboolean  is_user;
+} NewForPath;
+
+static void
+new_for_path_free (gpointer data)
+{
+  NewForPath *state = data;
+
+  g_clear_object (&state->file);
+  g_free (state);
 }
 
 static DexFuture *
-plugin_flatpak_installation_new_for_path_fiber (GFile    *file,
-                                                gboolean  is_user)
+plugin_flatpak_installation_new_for_path_thread (gpointer user_data)
 {
+  NewForPath *state = user_data;
   FlatpakInstallation *installation;
   GError *error = NULL;
 
   FOUNDRY_TRACE_SCOPE ("flatpak.installation.new-for-path",
                        "%s",
-                       file != NULL ? g_file_peek_path (file) : "");
+                       g_file_peek_path (state->file) != NULL ? g_file_peek_path (state->file) : "");
 
-  if (!(installation = flatpak_installation_new_for_path (file, is_user, NULL, &error)))
+  if (!(installation = flatpak_installation_new_for_path (state->file,
+                                                          state->is_user,
+                                                          NULL,
+                                                          &error)))
     return dex_future_new_for_error (g_steal_pointer (&error));
   else
     return dex_future_new_take_object (g_steal_pointer (&installation));
@@ -167,13 +190,18 @@ DexFuture *
 plugin_flatpak_installation_new_for_path (GFile    *path,
                                           gboolean  user)
 {
+  NewForPath *state;
+
   dex_return_error_if_fail (G_IS_FILE (path));
 
-  return FOUNDRY_SCHEDULER_SPAWN (dex_thread_pool_scheduler_get_default (), 0,
-                                  plugin_flatpak_installation_new_for_path_fiber,
-                                  2,
-                                  G_TYPE_FILE, path,
-                                  G_TYPE_BOOLEAN, !!user);
+  state = g_new0 (NewForPath, 1);
+  state->file = g_object_ref (path);
+  state->is_user = !!user;
+
+  return dex_thread_spawn ("[flatpak-new-for-path]",
+                           plugin_flatpak_installation_new_for_path_thread,
+                           state,
+                           new_for_path_free);
 }
 
 DexFuture *
@@ -299,10 +327,10 @@ plugin_flatpak_installation_list_refs (FoundryContext      *context,
   state->installation = g_object_ref (installation);
   state->flags = adjust_flags (context, flags);
 
-  return dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
-                              plugin_flatpak_installation_list_refs_cb,
-                              list_refs_ref (state),
-                              (GDestroyNotify) list_refs_unref);
+  return dex_thread_spawn ("[flatpak-list-refs]",
+                           plugin_flatpak_installation_list_refs_cb,
+                           list_refs_ref (state),
+                           (GDestroyNotify) list_refs_unref);
 }
 
 static DexFuture *
@@ -345,14 +373,14 @@ plugin_flatpak_installation_list_refs_for_remote (FoundryContext      *context,
   state->remote = g_object_ref (remote);
   state->flags = adjust_flags (context, flags);
 
-  return dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
-                              plugin_flatpak_installation_list_refs_for_remote_cb,
-                              list_refs_ref (state),
-                              (GDestroyNotify) list_refs_unref);
+  return dex_thread_spawn ("[flatpak-list-remote-refs]",
+                           plugin_flatpak_installation_list_refs_for_remote_cb,
+                           list_refs_ref (state),
+                           (GDestroyNotify) list_refs_unref);
 }
 
 static DexFuture *
-plugin_flatpak_installation_list_installed_refs_fiber (gpointer user_data)
+plugin_flatpak_installation_list_installed_refs_thread (gpointer user_data)
 {
   ListRefs *state = user_data;
   g_autoptr(GPtrArray) refs = NULL;
@@ -382,10 +410,10 @@ plugin_flatpak_installation_list_installed_refs (FoundryContext      *context,
   state->installation = g_object_ref (installation);
   state->flags = adjust_flags (context, flags);
 
-  return dex_scheduler_spawn (dex_thread_pool_scheduler_get_default (), 0,
-                              plugin_flatpak_installation_list_installed_refs_fiber,
-                              list_refs_ref (state),
-                              (GDestroyNotify) list_refs_unref);
+  return dex_thread_spawn ("[flatpak-list-installed-refs]",
+                           plugin_flatpak_installation_list_installed_refs_thread,
+                           list_refs_ref (state),
+                           (GDestroyNotify) list_refs_unref);
 }
 
 gboolean
@@ -493,14 +521,12 @@ plugin_flatpak_find_ref (FoundryContext      *context,
                           g_free);
 }
 
-/* Must be called by fiber */
 FlatpakRemote *
 plugin_flatpak_find_remote (FoundryContext      *context,
                             FlatpakInstallation *installation,
                             FlatpakRef          *ref)
 {
   g_autoptr(GPtrArray) remotes = NULL;
-  g_autoptr(GError) error = NULL;
 
   g_return_val_if_fail (FOUNDRY_IS_CONTEXT (context), NULL);
   g_return_val_if_fail (FLATPAK_IS_INSTALLATION (installation), NULL);
@@ -520,7 +546,10 @@ plugin_flatpak_find_remote (FoundryContext      *context,
       FlatpakRemote *remote = g_ptr_array_index (remotes, i);
       g_autoptr(GPtrArray) refs = NULL;
 
-      if ((refs = dex_await_boxed (plugin_flatpak_installation_list_refs_for_remote (context, installation, remote, 0), NULL)))
+      if ((refs = flatpak_installation_list_remote_refs_sync_full (installation,
+                                                                   flatpak_remote_get_name (remote),
+                                                                   adjust_flags (context, 0),
+                                                                   NULL, NULL)))
         {
           for (guint j = 0; j < refs->len; j++)
             {
@@ -546,7 +575,10 @@ plugin_flatpak_ref_matches (FlatpakRef *ref,
                             const char *arch,
                             const char *branch)
 {
-  if (ref == NULL || name == NULL || arch == NULL || branch == NULL)
+  if (ref == NULL ||
+      name == NULL ||
+      arch == NULL ||
+      branch == NULL)
     return FALSE;
 
   return g_strcmp0 (name, flatpak_ref_get_name (ref)) == 0 &&
