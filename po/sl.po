@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: foundry main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/foundry/issues\n"
-"POT-Creation-Date: 2026-11-25 15:45+0000\n"
-"PO-Revision-Date: 2026-11-25 20:32+0100\n"
+"POT-Creation-Date: 2026-12-02 09:54+0000\n"
+"PO-Revision-Date: 2026-12-03 23:42+0100\n"
 "Last-Translator: Martin Srebotnjak <miles@filmsi.net>\n"
 "Language-Team: Slovenian <Slovenian>\n"
 "Language: sl\n"
@@ -37,25 +37,21 @@ msgid "Files"
 msgstr "Datoteke"
 
 #: libfoundry-adw/foundry-search-dialog.ui:123
-msgid "Symbols"
-msgstr "Simboli"
-
-#: libfoundry-adw/foundry-search-dialog.ui:144
 #: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:78
 msgid "Documentation"
 msgstr "Dokumentacija"
 
-#: libfoundry-adw/foundry-search-dialog.ui:165
+#: libfoundry-adw/foundry-search-dialog.ui:144
 msgid "Actions"
 msgstr "Dejanja"
 
-#: libfoundry-adw/foundry-search-dialog.ui:307
+#: libfoundry-adw/foundry-search-dialog.ui:285
 msgid "No Results Found"
 msgstr "Ni najdenih zadetkov."
 
-#: libfoundry-adw/foundry-search-dialog.ui:308
-msgid "Try a difference search"
-msgstr "Poskusite z iskanjem razlik"
+#: libfoundry-adw/foundry-search-dialog.ui:286
+msgid "Try a different search"
+msgstr "Poskusite z drugačnim iskalnim nizom"
 
 #: libfoundry-adw/foundry-workspace.ui:51
 msgid "Show Panels"
