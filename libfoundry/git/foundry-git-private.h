@@ -26,6 +26,19 @@
 
 G_BEGIN_DECLS
 
+typedef struct _FoundryGitDirectory
+{
+  char *project;
+  char *foundry;
+  char *state;
+} FoundryGitDirectory;
+
+GType      _foundry_git_directory_get_type (void);
+void       _foundry_git_directory_free     (FoundryGitDirectory *directory);
+DexFuture *_foundry_git_discover_directory (const char          *path) G_GNUC_WARN_UNUSED_RESULT;
+
+G_DEFINE_AUTOPTR_CLEANUP_FUNC (FoundryGitDirectory, _foundry_git_directory_free)
+
 static inline char *
 _foundry_git_oid_dup_string (const git_oid *oid)
 {
