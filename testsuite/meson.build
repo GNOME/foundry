@@ -20,6 +20,7 @@ lib_testsuite = {
   'test-file' : {},
   'test-future-item' : {},
   'test-json' : {},
+  'test-process-launcher' : {},
   'test-read-all-bytes' : {},
   'test-redacted-input-stream' : {},
   'test-settings' : {},
