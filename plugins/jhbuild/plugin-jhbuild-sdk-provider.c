@@ -91,10 +91,10 @@ plugin_jhbuild_sdk_provider_load_fiber (gpointer data)
       foundry_process_launcher_take_fd (launcher, -1, STDERR_FILENO);
 
       if (!(subprocess = foundry_process_launcher_spawn (launcher, &error)))
-        return dex_future_new_for_error (g_steal_pointer (&error));
+        return dex_future_new_true ();
 
       if (!dex_await (dex_subprocess_wait_check (subprocess), &error))
-        return dex_future_new_for_error (g_steal_pointer (&error));
+        return dex_future_new_true ();
 
       g_set_str (&jhbuild_path, "jhbuild");
     }
