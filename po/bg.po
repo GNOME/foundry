@@ -62,7 +62,7 @@ msgstr "Няма намерени резултати"
 
 #: libfoundry-adw/foundry-search-dialog.ui:308
 msgid "Try a difference search"
-msgstr "Oпитайте различно търсене"
+msgstr "Опитайте различно търсене"
 
 #: libfoundry-adw/foundry-workspace.ui:51
 msgid "Show Panels"
@@ -135,7 +135,7 @@ msgstr "Отстъп"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:165
 msgid "Auto Indent"
-msgstr "Автоматичeн отстъп"
+msgstr "Автоматичен отстъп"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:166
 msgid "Automatically indent while you type"
@@ -260,7 +260,7 @@ msgstr "Скоби"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:366
 msgid "Insert Matching Brace"
-msgstr "Вмъкване на съответстващa скоба"
+msgstr "Вмъкване на съответстваща скоба"
 
 #: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:367
 msgid "Insert matching braces when typing an opening brace"
@@ -1373,7 +1373,7 @@ msgstr "Изброяване и инсталиране на наличните �
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:290
 msgid "Inspect and configure forge integrations"
-msgstr "Преглед и настройки на интеграциита на кодачница"
+msgstr "Преглед и настройки на интеграцията на кодачница"
 
 #: libfoundry/cli/foundry-cli-builtin-private.h:294
 msgid "Inspect forge issues"
@@ -1497,7 +1497,7 @@ msgstr "СХЕМА КЛЮЧ"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-set.c:283
 msgid "Set a setting"
-msgstr "Задаване на настройкаИзчистване на настройките на Foundry"
+msgstr "Задаване на настройка"
 
 #: libfoundry/cli/foundry-cli-builtin-settings-set.c:284
 msgid "SCHEMA KEY VALUE"
@@ -1755,7 +1755,7 @@ msgstr "Сървърът за езика „%s“ завърши работа"
 #: libfoundry/lsp/foundry-lsp-manager.c:377
 #, c-format
 msgid "Spawned LSP server “%s” as process %s"
-msgstr "Зареден е сървър за LSP „%s” като процес %s"
+msgstr "Зареден е сървър за LSP „%s“ като процес %s"
 
 #: libfoundry/run/foundry-run-tool.c:253
 msgid "Forcing exit of tool"
@@ -1846,7 +1846,7 @@ msgstr "Брой секунди за изчакване на устройств�
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:97
 msgid "Running flatpak build-init"
-msgstr "Изпълнeние на build-init на flatpak"
+msgstr "Изпълнение на build-init на flatpak"
 
 #: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:167
 msgid "Removing stale flatpak staging directory"
