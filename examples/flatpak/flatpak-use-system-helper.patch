@@ -1,13 +1,18 @@
 diff --git a/common/flatpak-dir.c b/common/flatpak-dir.c
-index 2041b5ae..e382689f 100644
+index 71688dd..7c75d72 100644
 --- a/common/flatpak-dir.c
 +++ b/common/flatpak-dir.c
-@@ -2590,7 +2590,7 @@ flatpak_dir_use_system_helper (FlatpakDir *self,
+@@ -2193,5 +2193,4 @@ flatpak_dir_use_system_helper (FlatpakDir *self,
+                                const char *installing_from_remote)
+ {
+-#ifdef USE_SYSTEM_HELPER
+   if (self->no_system_helper || self->user || getuid () == 0)
+     return FALSE;
+@@ -2202,7 +2201,4 @@ flatpak_dir_use_system_helper (FlatpakDir *self,
  
    return TRUE;
- #else
+-#else
 -  return FALSE;
-+  return TRUE;
- #endif
+-#endif
  }
  
