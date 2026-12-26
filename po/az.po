@@ -1,0 +1,1682 @@
+# Azerbaijani translation for foundry.
+# Copyright (C) 2026 foundry's COPYRIGHT HOLDER
+# This file is distributed under the same license as the foundry package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: foundry foundry-1-1\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/foundry/issues\n"
+"POT-Creation-Date: 2026-03-16 21:07+0000\n"
+"PO-Revision-Date: 2026-12-26 05:20+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: libfoundry-adw/foundry-search-dialog.ui:34
+msgid "Search for anything"
+msgstr "İstədiyinizi axtarın"
+
+#: libfoundry-adw/foundry-search-dialog.ui:87
+msgid "Type to Search"
+msgstr "Axtarmaq üçün yazın"
+
+#: libfoundry-adw/foundry-search-dialog.ui:88
+msgid "Prefix your query with one of the following to filter results"
+msgstr "Nəticələri süzmək üçün sorğunuzun əvvəlinə aşağıdakılardan birini yazın"
+
+#: libfoundry-adw/foundry-search-dialog.ui:102
+msgid "Files"
+msgstr "Fayllar"
+
+#: libfoundry-adw/foundry-search-dialog.ui:123
+msgid "Symbols"
+msgstr "Simvollar"
+
+#: libfoundry-adw/foundry-search-dialog.ui:144 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:72
+msgid "Documentation"
+msgstr "Sənədləşdirmə"
+
+#: libfoundry-adw/foundry-search-dialog.ui:165
+msgid "Actions"
+msgstr "Gedişatlar"
+
+#: libfoundry-adw/foundry-search-dialog.ui:307
+msgid "No Results Found"
+msgstr "Nəticə tapılmadı"
+
+#: libfoundry-adw/foundry-search-dialog.ui:308
+msgid "Try a difference search"
+msgstr "Başqa axtarış sınayın"
+
+#: libfoundry-adw/foundry-workspace.ui:51
+msgid "Show Panels"
+msgstr "Panelləri göstər"
+
+#: libfoundry-adw/foundry-workspace.ui:79
+msgid "Information"
+msgstr "Məlumat"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:44
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura qısayolları"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:52
+msgid "Text Editor"
+msgstr "Mətn redaktoru"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:61
+msgid "Terminal"
+msgstr "Terminal"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:69
+msgid "Programming Languages"
+msgstr "Proqramlaşdırma dilləri"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:93 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:568
+msgid "Fonts & Styling"
+msgstr "Şriftlər və üslub"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:107 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:574
+msgid "Use Custom Font"
+msgstr "Fərdi şriftdən istifadə et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:118 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:584
+msgid "Custom Font"
+msgstr "Fərdi şrift"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:131
+msgid "Indentation & Formatting"
+msgstr "Abzaslama və formatlama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:140
+msgid "Formatting"
+msgstr "Formatlama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:145
+msgid "Trailing Newline"
+msgstr "Sondakı yeni sətir"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:146
+msgid "Ensure files end with a new line"
+msgstr "Faylların yeni sətirlə bitməsini təmin et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:159
+msgid "Indentation"
+msgstr "Abzaslama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:164
+msgid "Auto Indent"
+msgstr "Avtomatik abzaslama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:165
+msgid "Automatically indent while you type"
+msgstr "Yazarkən avtomatik abzasla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:176
+msgid "Indent Selections on Tab"
+msgstr "Tab ilə seçimi abzasla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:177
+msgid "Indent selections when tab is pressed"
+msgstr "Tab basıldıqda seçimi abzasla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:194
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Tab əvəzinə boşluq daxil et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:195
+msgid "Insert spaces instead of tabs when tab is pressed"
+msgstr "Tab basıldıqda tab əvəzinə boşluq daxil et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:206
+msgid "Tab Width"
+msgstr "Tab eni"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:207
+msgid "The width of a tab in characters"
+msgstr "Tabın simvollarla eni"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:218
+msgid "Override Indent Width"
+msgstr "Abzas enini ayrıca təyin et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:219
+msgid "Specify an indentation width separate from the tab width"
+msgstr "Tab enindən ayrı abzas eni təyin edin"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:230
+msgid "Indent Width"
+msgstr "Abzas eni"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:231
+msgid "The width to indent in characters"
+msgstr "Abzasın simvollarla eni"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:243
+msgid "Margin"
+msgstr "Kənar boşluq"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:249
+msgid "Show Right Margin"
+msgstr "Sağ kənar boşluğu göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:250
+msgid "Draw an indicator showing the right margin position"
+msgstr "Sağ kənar boşluğun mövqeyini göstərən xətt çək"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:261
+msgid "Right Margin Position"
+msgstr "Sağ kənar boşluğun mövqeyi"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:262
+msgid "The offset in characters where the right margin should be drawn"
+msgstr "Sağ kənar boşluğun çəkiləcəyi mövqe (simvolla)"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:274 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:84
+msgid "Completion"
+msgstr "Tamamlama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:286
+msgid "Complete while Typing"
+msgstr "Yazarkən tamamla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:287
+msgid "Automatically complete words and syntax while typing"
+msgstr "Yazarkən sözləri və sintaksisi avtomatik tamamla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:303
+msgid "Select First Proposal"
+msgstr "İlk təklifi seç"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:304
+msgid "Automatically select the first completion proposal"
+msgstr "İlk tamamlama təklifini avtomatik seç"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:315
+msgid "Maximum Completion Proposals"
+msgstr "Tamamlama təkliflərinin maksimum sayı"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:316
+msgid "The maximum number of completion rows that will be displayed at once"
+msgstr "Eyni vaxtda göstəriləcək tamamlama sətirlərinin maksimum sayı"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:328
+msgid "Smart Keybindings"
+msgstr "Ağıllı düymələr"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:334
+msgid "Smart Backspace"
+msgstr "Ağıllı Backspace"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:335
+msgid "Remove additional spaces when using backspace to align with tabs"
+msgstr "Backspace istifadə edərkən tablarla düzləndirmək üçün əlavə boşluqları sil"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:346
+msgid "Smart Home End"
+msgstr "Ağıllı Home/End"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:347
+msgid "Move to content instead of line ends when pressing Home/End"
+msgstr "Home/End basıldıqda sətrin uclarına deyil, məzmuna keç"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:359
+msgid "Braces"
+msgstr "Fiqurlu mötərizələr"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:365
+msgid "Insert Matching Brace"
+msgstr "Uyğun mötərizəni daxil et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:366
+msgid "Insert matching braces when typing an opening brace"
+msgstr "Açan mötərizə yazarkən uyğun bağlayan mötərizəni daxil et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:377
+msgid "Overwrite Matching Brace"
+msgstr "Uyğun mötərizənin üzərinə yaz"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:378
+msgid "Overwrite matching braces when typing"
+msgstr "Yazarkən uyğun mötərizələrin üzərinə yaz"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:395
+msgid "Wrap Text"
+msgstr "Mətni növbəti sətrə keçir"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:408
+msgid "Lines"
+msgstr "Sətirlər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:413
+msgid "Line Height"
+msgstr "Sətir hündürlüyü"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:430
+msgid "Show Line Numbers"
+msgstr "Sətir nömrələrini göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:431
+msgid "Show line numbers next to each line"
+msgstr "Hər sətrin yanında nömrəsini göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:448
+msgid "Show Line Changes"
+msgstr "Sətir dəyişikliklərini göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:449
+msgid "Describe how a line was changed next to each line"
+msgstr "Hər sətrin yanında onun necə dəyişdiyini göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:460
+msgid "Show Change Overview"
+msgstr "Dəyişikliklərin ümumi görünüşünü göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:461
+msgid "Show an overview of changes to the entire document"
+msgstr "Bütün sənəddəki dəyişikliklərin ümumi görünüşünü göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:473
+msgid "Highlighting"
+msgstr "Vurğulama"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:479
+msgid "Highlight Current Line"
+msgstr "Cari sətri vurğula"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:480
+msgid "Make the current line stand out with highlights"
+msgstr "Cari sətri vurğulayaraq fərqləndir"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:491
+msgid "Highlight Matching Brackets"
+msgstr "Uyğun mötərizələri vurğula"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:492
+msgid "Use cursor position to highlight matching brackets, braces, parenthesis, and more"
+msgstr "Uyğun mötərizələri vurğulamaq üçün kursorun mövqeyindən istifadə et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:509
+msgid "Highlight Diagnostics"
+msgstr "Diaqnostikanı vurğula"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:510
+msgid "Show diagnostics in the text editor"
+msgstr "Mətn redaktorunda diaqnostikanı göstər"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:522
+msgid "Behavior"
+msgstr "Davranış"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:535
+msgid "Check Spelling"
+msgstr "Orfoqrafiyanı yoxla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:536
+msgid "Automatically check spelling as you type"
+msgstr "Yazarkən orfoqrafiyanı avtomatik yoxla"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:553
+msgid "Use Snippets"
+msgstr "Kod parçalarından istifadə et"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:554
+msgid "Automatically expand snippets when pressing tab"
+msgstr "Tab basıldıqda kod parçalarını avtomatik aç"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:601
+msgid "Allow Bold"
+msgstr "Qalın yazıya icazə ver"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:602
+msgid "Allow the use of bold escape sequences"
+msgstr "Qalın yazı üçün qaçış ardıcıllıqlarına icazə ver"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:612
+msgid "Allow Hyperlinks"
+msgstr "Hiperkeçidlərə icazə ver"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:613
+msgid "Allow the use of hyperlinks escape sequences"
+msgstr "Hiperkeçid qaçış ardıcıllıqlarına icazə ver"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:624
+msgid "Scrolling"
+msgstr "Sürüşdürmə"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:630
+msgid "Scroll On Output"
+msgstr "Çıxış zamanı sürüşdür"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:631
+msgid "Automatically scroll when applications within the terminal output text"
+msgstr "Terminaldakı tətbiqlər mətn çıxardıqda avtomatik sürüşdür"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:641
+msgid "Scroll On Keyboard Input"
+msgstr "Klaviatura girişi zamanı sürüşdür"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:642
+msgid "Automatically scroll when typing to insert text"
+msgstr "Mətn daxil etmək üçün yazarkən avtomatik sürüşdür"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:653
+msgid "History"
+msgstr "Tarixçə"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:659
+msgid "Limit Scrollback"
+msgstr "Geri sürüşdürməni məhdudlaşdır"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:660
+msgid "Limit the number of lines that are stored in memory for terminal scrollback"
+msgstr "Terminalda geri sürüşdürmək üçün yaddaşda saxlanılan sətirlərin sayını məhdudlaşdır"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:670
+msgid "Maximum Lines in Scrollback"
+msgstr "Geri sürüşdürmədə maksimum sətir sayı"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:671
+msgid "The maximum number of lines stored in history when limiting scrollback"
+msgstr "Geri sürüşdürmə məhdudlaşdırıldıqda tarixçədə saxlanılan sətirlərin maksimum sayı"
+
+#: libfoundry/build/foundry-build-manager.c:594
+msgid "Project does not contain an active build configuration"
+msgstr "Layihədə aktiv yığma konfiqurasiyası yoxdur"
+
+#: libfoundry/build/foundry-build-manager.c:599
+msgid "Project does not contain an active build device"
+msgstr "Layihədə aktiv yığma cihazı yoxdur"
+
+#: libfoundry/build/foundry-build-manager.c:604
+msgid "Project does not contain an active SDK"
+msgstr "Layihədə aktiv SDK yoxdur"
+
+#. translators: %s is replaced with the filename that is being removed
+#: libfoundry/build/foundry-build-progress.c:351
+#, c-format
+msgid "Removing %s\n"
+msgstr "%s silinir\n"
+
+#. translators: %s is replaced with the name of the linked project, such as "GTK" or "GLib"
+#: libfoundry/build/foundry-linked-pipeline-stage.c:348
+#, c-format
+msgid "Build %s"
+msgstr "%s layihəsini yığ"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:142
+#, c-format
+msgid "Failed to acquire suspend inhibitor: %s\n"
+msgstr "Gözləmə rejimini əngəlləmək mümkün olmadı: %s\n"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:379
+msgid "Show help"
+msgstr "Köməyi göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:380
+msgid "Inhibit system suspend while building"
+msgstr "Yığma zamanı sistemin gözləmə rejiminə keçməsini əngəllə"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:387
+msgid "Build the project"
+msgstr "Layihəni yığ"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:113 libfoundry/cli/foundry-cli-builtin-init.c:96
+msgid "The directory to initialize, default is current"
+msgstr "Hazırlanacaq kataloq, standart olaraq cari kataloq"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:113 libfoundry/cli/foundry-cli-builtin-init.c:96 libfoundry/cli/foundry-command-line.c:84
+msgid "DIR"
+msgstr "KATALOQ"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:114
+msgid "Specify a branch name to clone"
+msgstr "Klonlanacaq budağın adını göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:114
+msgid "Branch"
+msgstr "Budaq"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:123
+msgid "URI - Clone a Git repository"
+msgstr "URI - Git anbarını klonla"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:61 libfoundry/cli/foundry-cli-builtin-device-list.c:66 libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:51 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:54 libfoundry/cli/foundry-cli-builtin-forge-list.c:46 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:55 libfoundry/cli/foundry-cli-builtin-forge-user.c:51 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:50 libfoundry/cli/foundry-cli-builtin-sdk-list.c:59 libfoundry/cli/foundry-cli-builtin-template-list.c:49 libfoundry/cli/foundry-cli-builtin-test-list.c:47 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list.c:47 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:51 libfoundry/cli/foundry-cli-builtin-vcs-log.c:54
+msgid "ID"
+msgstr "ID"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:62 libfoundry/cli/foundry-cli-builtin-device-list.c:67 libfoundry/cli/foundry-cli-builtin-sdk-list.c:63 libfoundry/cli/foundry-cli-builtin-vcs-list.c:48
+msgid "Active"
+msgstr "Aktiv"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:63
+msgid "Can Default"
+msgstr "Standart ola bilər"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:64 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:49 libfoundry/cli/foundry-cli-builtin-vcs-list.c:49
+msgid "Priority"
+msgstr "Prioritet"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:65
+msgid "Build System"
+msgstr "Yığma sistemi"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:66 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:54 libfoundry/cli/foundry-cli-builtin-device-list.c:68 libfoundry/cli/foundry-cli-builtin-forge-user.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:49 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:51 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:50 libfoundry/cli/foundry-cli-builtin-lsp-list.c:47 libfoundry/cli/foundry-cli-builtin-sdk-list.c:60 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:52 libfoundry/cli/foundry-cli-builtin-vcs-list.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:52
+msgid "Name"
+msgstr "Ad"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:108 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:109 libfoundry/cli/foundry-cli-builtin-device-list.c:133 libfoundry/cli/foundry-cli-builtin-diagnose.c:131 libfoundry/cli/foundry-cli-builtin-doc-query.c:126 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:124 libfoundry/cli/foundry-cli-builtin-forge-list.c:81 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:128 libfoundry/cli/foundry-cli-builtin-forge-project.c:97 libfoundry/cli/foundry-cli-builtin-forge-user.c:100 libfoundry/cli/foundry-cli-builtin-grep.c:220 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:87 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:92 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:90 libfoundry/cli/foundry-cli-builtin-lsp-list.c:84 libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:110 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:88 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:92 libfoundry/cli/foundry-cli-builtin-sdk-list.c:107 libfoundry/cli/foundry-cli-builtin-search.c:108 libfoundry/cli/foundry-cli-builtin-template-list.c:89 libfoundry/cli/foundry-cli-builtin-test-list.c:89 libfoundry/cli/foundry-cli-builtin-test-run.c:120 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list.c:87 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:109 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:92 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:94 libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
+msgid "Output format (text, json)"
+msgstr "Çıxış formatı (text, json)"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:108 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:109 libfoundry/cli/foundry-cli-builtin-device-list.c:133 libfoundry/cli/foundry-cli-builtin-diagnose.c:131 libfoundry/cli/foundry-cli-builtin-doc-query.c:126 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:124 libfoundry/cli/foundry-cli-builtin-forge-list.c:81 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:128 libfoundry/cli/foundry-cli-builtin-forge-project.c:97 libfoundry/cli/foundry-cli-builtin-forge-user.c:100 libfoundry/cli/foundry-cli-builtin-grep.c:220 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:87 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:92 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:90 libfoundry/cli/foundry-cli-builtin-lsp-list.c:84 libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:110 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:88 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:92 libfoundry/cli/foundry-cli-builtin-sdk-list.c:107 libfoundry/cli/foundry-cli-builtin-search.c:108 libfoundry/cli/foundry-cli-builtin-template-list.c:89 libfoundry/cli/foundry-cli-builtin-test-list.c:89 libfoundry/cli/foundry-cli-builtin-test-run.c:120 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list.c:87 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:109 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:92 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:94 libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
+msgid "FORMAT"
+msgstr "FORMAT"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:115
+msgid "List available configs"
+msgstr "Əlçatan konfiqurasiyaları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-config-switch.c:133
+msgid "Set config as default for all project contributors"
+msgstr "Konfiqurasiyanı layihənin bütün iştirakçıları üçün standart et"
+
+#: libfoundry/cli/foundry-cli-builtin-config-switch.c:140
+msgid "CONFIG - Switch current config"
+msgstr "CONFIG - Cari konfiqurasiyanı dəyiş"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:86
+msgid "ctags service not available"
+msgstr "ctags xidməti əlçatan deyil"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:102
+msgid "no ctags data available"
+msgstr "ctags verilənləri yoxdur"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:112
+msgid "failed to write ctags data"
+msgstr "ctags verilənlərini yazmaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:137
+msgid "Index a file and output ctags data"
+msgstr "Faylı indekslə və ctags verilənlərini çıxar"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:55 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:50 libfoundry/cli/foundry-cli-builtin-sdk-list.c:62
+msgid "Kind"
+msgstr "Növ"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:56 libfoundry/cli/foundry-cli-builtin-doc-query.c:58 libfoundry/cli/foundry-cli-builtin-forge-user.c:55 libfoundry/templates/foundry-internal-template.c:665
+msgid "Location"
+msgstr "Yer"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:116
+msgid "List available dependencies"
+msgstr "Əlçatan asılılıqları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-update.c:100
+msgid "Update dependencies"
+msgstr "Asılılıqları yenilə"
+
+#: libfoundry/cli/foundry-cli-builtin-deploy.c:93
+msgid "Deploy the application to active device"
+msgstr "Tətbiqi aktiv cihaza yerləşdir"
+
+#: libfoundry/cli/foundry-cli-builtin-devenv.c:130
+msgid "[-- COMMAND] - Start shell in build environment"
+msgstr "[-- ƏMR] - Yığma mühitində qabığı başlat"
+
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:69
+msgid "Chassis"
+msgstr "Korpus"
+
+#. translators: System means the system flatpak installation
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:70 plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:71
+msgid "System"
+msgstr "Sistem"
+
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:140 libfoundry/cli/foundry-command-line.c:267
+msgid "List available devices"
+msgstr "Əlçatan cihazları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-device-switch.c:133
+msgid "Set device as default for all project contributors"
+msgstr "Cihazı layihənin bütün iştirakçıları üçün standart et"
+
+#: libfoundry/cli/foundry-cli-builtin-device-switch.c:140
+msgid "DEVICE - Switch current device"
+msgstr "DEVICE - Cari cihazı dəyiş"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:63 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:51
+msgid "Path"
+msgstr "Yol"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:64 libfoundry/cli/foundry-cli-builtin-grep.c:65
+msgid "Line"
+msgstr "Sətir"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:65
+msgid "Line Offset"
+msgstr "Sətirdəki mövqe"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:66
+msgid "Severity"
+msgstr "Ciddilik"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:67
+msgid "Rule"
+msgstr "Qayda"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:68
+msgid "Message"
+msgstr "Mesaj"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:138
+msgid "FILE [FILE...] - Diagnose a file"
+msgstr "FAYL [FAYL...] - Faylın diaqnostikasını apar"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:154
+msgid "Installing Documentation"
+msgstr "Sənədləşdirmə quraşdırılır"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:194
+msgid "Install a documentation bundle"
+msgstr "Sənədləşdirmə paketi quraşdır"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:52 libfoundry/cli/foundry-cli-builtin-doc-query.c:57 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:57 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:58 libfoundry/cli/foundry-cli-builtin-forge-project.c:49 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:52 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:51 libfoundry/cli/foundry-cli-builtin-search.c:52 libfoundry/cli/foundry-cli-builtin-test-list.c:48 libfoundry/cli/foundry-cli-builtin-vcs-log.c:55
+msgid "Title"
+msgstr "Başlıq"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:53 libfoundry/cli/foundry-cli-builtin-sdk-list.c:65
+msgid "Installed"
+msgstr "Quraşdırılıb"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:54 libfoundry/cli/foundry-cli-builtin-forge-project.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:51 libfoundry/cli/foundry-cli-builtin-search.c:53 libfoundry/cli/foundry-cli-builtin-template-list.c:50
+msgid "Description"
+msgstr "Təsvir"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:55 libfoundry/cli/foundry-cli-builtin-sdk-list.c:64
+msgid "End of Life"
+msgstr "Dəstəyi bitib"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:100
+msgid "List documentation bundles"
+msgstr "Sənədləşdirmə paketlərini sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
+msgid "Function to search for"
+msgstr "Axtarılacaq funksiya"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
+msgid "FUNCTION"
+msgstr "FUNKSİYA"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
+msgid "Property to search for"
+msgstr "Axtarılacaq xüsusiyyət"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
+msgid "PROPERTY"
+msgstr "XÜSUSİYYƏT"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
+msgid "Type to search for"
+msgstr "Axtarılacaq növ"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
+msgid "TYPE"
+msgstr "NÖV"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:136
+msgid "Query documentation"
+msgstr "Sənədləşdirməni sorğula"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:57 libfoundry/cli/foundry-cli-builtin-enter.c:67 libfoundry/cli/foundry-cli-builtin-enter.c:75 libfoundry/cli/foundry-cli-builtin-enter.c:101 libfoundry/cli/foundry-cli-builtin-enter.c:113 libfoundry/cli/foundry-cli-builtin-init.c:66 libfoundry/cli/foundry-cli-builtin-init.c:80 libfoundry/cli/foundry-command-line.c:110 libfoundry/cli/foundry-command-line.c:135
+msgid "error"
+msgstr "xəta"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:76
+msgid "Failed to setup D-Bus service"
+msgstr "D-Bus xidmətini qurmaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:102
+msgid "Failed to spawn shell"
+msgstr "Qabığı işə salmaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:114
+msgid "Child shell exited"
+msgstr "Alt qabıq sonlandı"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:139
+msgid "Start a shell within a foundry project"
+msgstr "foundry layihəsi daxilində qabıq başlat"
+
+#: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:160
+msgid "Print parent symbols as a tree"
+msgstr "Ana simvolları ağac şəklində çıxar"
+
+#: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:167
+msgid "Find symbol at a specific position in a file"
+msgstr "Faylın göstərilən yerindəki simvolları tap"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:55 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:56
+msgid "State"
+msgstr "Vəziyyət"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:56 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:57
+msgid "Created At"
+msgstr "Yaradılma vaxtı"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:125
+msgid "List only closed issues"
+msgstr "Yalnız bağlanmış məsələləri sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:126
+msgid "List all issues (open and closed)"
+msgstr "Bütün məsələləri sadala (açıq və bağlanmış)"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
+msgid "Keywords to search for"
+msgstr "Axtarılacaq açar sözlər"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
+msgid "KEYWORDS"
+msgstr "AÇAR_SÖZLƏR"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:134
+msgid "List issues found on forge"
+msgstr "Forge-da tapılan məsələləri sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-list.c:88
+msgid "List available forges"
+msgstr "Əlçatan kod hostinqlərini sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:129
+msgid "List only closed merge requests"
+msgstr "Yalnız bağlanmış birləşdirmə sorğularını sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:130
+msgid "List all merge requests (open and closed)"
+msgstr "Bütün birləşdirmə sorğularını sadala (açıq və bağlanmış)"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:131
+msgid "List only merged merge requests"
+msgstr "Yalnız birləşdirilmiş sorğuları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:139
+msgid "List merge requests found on forge"
+msgstr "Forge-da tapılan birləşdirmə sorğularını sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:50 libfoundry/cli/foundry-cli-builtin-forge-user.c:53
+msgid "URL"
+msgstr "URL"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:51
+msgid "Issues URL"
+msgstr "Məsələlərin URL-i"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:53 libfoundry/cli/foundry-cli-builtin-forge-user.c:56
+msgid "Avatar URL"
+msgstr "Avatarın URL-i"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:104
+msgid "Get info on current forge project"
+msgstr "Cari forge layihəsi haqqında məlumat al"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-switch.c:106
+msgid "Clear the forge setting"
+msgstr "Hostinq tənzimləməsini təmizlə"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-switch.c:113
+msgid "FORGE - Switch forge to FORGE"
+msgstr "FORGE - Forge-u FORGE olaraq dəyiş"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-user.c:54
+msgid "Bio"
+msgstr "Haqqında"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-user.c:107
+msgid "Get info on current forge user"
+msgstr "Cari forge istifadəçisi haqqında məlumat al"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:64
+msgid "Uri"
+msgstr "Uri"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:66
+msgid "Offset"
+msgstr "Sürüşmə"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:67
+msgid "Length"
+msgstr "Uzunluq"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:68
+msgid "Text"
+msgstr "Mətn"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:69
+msgid "Before Context"
+msgstr "Əvvəlki kontekst"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:70
+msgid "After Context"
+msgstr "Sonrakı kontekst"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:221
+msgid "Search recursively"
+msgstr "Rekursiv axtar"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:222
+msgid "Case insensitive search"
+msgstr "Registrə həssas olmayan axtarış"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:223
+msgid "Use regular expressions"
+msgstr "Müntəzəm ifadələrdən istifadə et"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:224
+msgid "Match whole words"
+msgstr "Tam sözləri uyğunlaşdır"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:225
+msgid "Maximum number of matches"
+msgstr "Uyğunluqların maksimum sayı"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:225
+msgid "COUNT"
+msgstr "SAY"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:226
+msgid "Number of context lines"
+msgstr "Kontekst sətirlərinin sayı"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:226
+msgid "LINES"
+msgstr "SƏTİRLƏR"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:227
+msgid "Required file patterns (shell globs)"
+msgstr "Tələb olunan fayl şablonları (qabıq glob-ları)"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:227 libfoundry/cli/foundry-cli-builtin-grep.c:228
+msgid "PATTERN"
+msgstr "ŞABLON"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:228
+msgid "Excluded file patterns (shell globs)"
+msgstr "İstisna edilən fayl şablonları (qabıq glob-ları)"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:229
+msgid "Replace matches with the given text"
+msgstr "Uyğunluqları verilən mətnlə əvəz et"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:229
+msgid "TEXT"
+msgstr "MƏTN"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:236
+msgid "Search for text patterns in files"
+msgstr "Fayllarda mətn şablonlarını axtar"
+
+#: libfoundry/cli/foundry-cli-builtin-guess-language.c:113
+msgid "FILE - Guess a files language"
+msgstr "FAYL - Faylın dilini təxmin et"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:54
+#, c-format
+msgid "'%s' is already within a foundry project at '%s'"
+msgstr "'%s' artıq '%s' ünvanındakı foundry layihəsinin daxilindədir"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:67
+msgid "Failed to initialize foundry"
+msgstr "foundry-ni hazırlamaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:73
+#, c-format
+msgid "Initialized empty Foundry project at %s\n"
+msgstr "%s ünvanında boş Foundry layihəsi hazırlandı\n"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:81
+msgid "Failed to shutdown foundry"
+msgstr "foundry-ni söndürmək mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:104
+msgid "Initialize a foundry project"
+msgstr "foundry layihəsi hazırla"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-complete.c:118
+msgid "MODEL - Complete using a LLM"
+msgstr "MODEL - LLM ilə tamamla"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:50
+msgid "Digest"
+msgstr "Həş"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:94
+msgid "List available language models"
+msgstr "Əlçatan dil modellərini sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:50
+msgid "URI"
+msgstr "URI"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:53
+msgid "Content Type"
+msgstr "Məzmunun növü"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:99
+msgid "List available resources"
+msgstr "Əlçatan resursları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:97
+msgid "List available tool integrations"
+msgstr "Əlçatan alət inteqrasiyalarını sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-list.c:48
+msgid "Languages"
+msgstr "Dillər"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-list.c:91
+msgid "List available lsps"
+msgstr "Əlçatan lsp-ləri sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-prefer.c:131
+msgid "PLUGIN LANGUAGE"
+msgstr "PLAGİN DİL"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-run.c:195
+msgid "LANGUAGE - Run a language server"
+msgstr "DİL - Dil serverini işə sal"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:61
+msgid "Failed to get stdin/stdout file descriptors"
+msgstr "stdin/stdout fayl deskriptorlarını almaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:83
+msgid "Failed to create MCP server"
+msgstr "MCP serveri yaratmaq mümkün olmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:122
+msgid "Run MCP server"
+msgstr "MCP serverini işə sal"
+
+#: libfoundry/cli/foundry-cli-builtin-mdoc.c:112
+msgid "KEYWORD - find gir doc in markdown"
+msgstr "AÇAR_SÖZ - markdown formatında gir sənədi tap"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:62
+msgid "Directory"
+msgstr "Kataloq"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:63
+msgid "Flags"
+msgstr "Bayraqlar"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:116
+msgid "FILE - List command to compile file"
+msgstr "FAYL - Faylı kompilyasiya edən əmri göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-link.c:218
+msgid "PHASE PROJECT_DIRECTORY LINKED_PHASE - Link a workspace to the build pipeline"
+msgstr "MƏRHƏLƏ LAYİHƏ_KATALOQU BAĞLI_MƏRHƏLƏ - İş sahəsini yığma emal zəncirinə bağla"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:48
+msgid "Phase"
+msgstr "Faza"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:51
+msgid "Completed"
+msgstr "Tamamlandı"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:93
+msgid "List information about pipeline"
+msgstr "Emal zənciri haqqında məlumatı göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-invalidate.c:73
+msgid "Invalidate the build pipeline"
+msgstr "Yığma emal zəncirini etibarsız et"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:97
+msgid "List known build targets"
+msgstr "Tanınan yığma hədəflərini sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-unlink.c:241
+msgid "PHASE PROJECT_DIRECTORY - Unlink a workspace from the build pipeline"
+msgstr "MƏRHƏLƏ LAYİHƏ_KATALOQU - İş sahəsinin yığma emal zənciri ilə bağını sil"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-which.c:96
+msgid "PROGRAM - Look for PROGRAM in build pipeline"
+msgstr "PROQRAM - PROQRAMI yığma emal zəncirində axtar"
+
+#: libfoundry/cli/foundry-cli-builtin-run.c:89
+msgid "No default run command specified in configuration"
+msgstr "Konfiqurasiyada standart işə salma əmri göstərilməyib"
+
+#: libfoundry/cli/foundry-cli-builtin-run.c:136
+msgid "[-- COMMAND...] - Run the application"
+msgstr "[-- ƏMR...] - Tətbiqi işə sal"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-install.c:113
+msgid "Installing SDK"
+msgstr "SDK quraşdırılır"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-install.c:154
+msgid "SDK_ID - Install a SDK"
+msgstr "SDK_ID - SDK quraşdır"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:61
+msgid "Arch"
+msgstr "Arxitektura"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:66
+msgid "Extension"
+msgstr "Genişləndirmə"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:114 libfoundry/cli/foundry-command-line.c:254
+msgid "List available SDKs"
+msgstr "Əlçatan SDK-ları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-shell.c:174
+msgid "SDK - Start a shell in SDK"
+msgstr "SDK - SDK-da qabıq başlat"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-switch.c:133
+msgid "SDK_ID - Switch current SDK"
+msgstr "SDK_ID - Cari SDK-nı dəyiş"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-which.c:143
+msgid "SDK PROGRAM - Look for PROGRAM in SDK"
+msgstr "SDK PROQRAM - PROQRAMI SDK-da axtar"
+
+#: libfoundry/cli/foundry-cli-builtin-search.c:115
+msgid "Query search providers"
+msgstr "Axtarış təminatçılarını sorğula"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-check-expires-at.c:120
+msgid "HOSTNAME SERVICE - Check when API key expires"
+msgstr "HOST XİDMƏT - API açarının vaxtının nə zaman bitdiyini yoxla"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-get-api-key.c:142
+msgid "HOSTNAME SERVICE - Retrieve API key for service"
+msgstr "HOST XİDMƏT - Xidmətin API açarını al"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:141
+msgid "Set expiration date in YYYY-MM-DD format"
+msgstr "Bitmə tarixini İİİİ-AA-GG formatında təyin et"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:141
+msgid "DATE"
+msgstr "TARİX"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:149
+msgid "[OPTIONS] HOSTNAME SERVICE - Rotate API key for service"
+msgstr "[SEÇİMLƏR] HOST XİDMƏT - Xidmətin API açarını yenilə"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-set-api-key.c:143
+msgid "HOSTNAME SERVICE API_KEY - Store API key for service"
+msgstr "HOST XİDMƏT API_AÇARI - Xidmətin API açarını saxla"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-get.c:241
+msgid "SCHEMA KEY - Get setting"
+msgstr "SXEM AÇAR - Tənzimləməni al"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-set.c:282
+msgid "SCHEMA KEY - Set setting"
+msgstr "SXEM AÇAR - Tənzimləməni təyin et"
+
+#: libfoundry/cli/foundry-cli-builtin-shell.c:150
+msgid "Enter environment for running applications"
+msgstr "Tətbiqləri işə salma mühitinə daxil ol"
+
+#: libfoundry/cli/foundry-cli-builtin-shell.c:157
+msgid "- Start shell in build environment"
+msgstr "- Yığma mühitində qabığı başlat"
+
+#: libfoundry/cli/foundry-cli-builtin-show.c:109
+msgid "Reveal a file in the file manager"
+msgstr "Faylı fayl idarəçisində göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:155
+msgid "No symbols found"
+msgstr "Simvol tapılmadı"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:182
+msgid "Print object type names next to symbol names"
+msgstr "Simvol adlarının yanında obyekt növlərinin adlarını çıxar"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:189
+msgid "List symbols in a file as a tree"
+msgstr "Fayldakı simvolları ağac şəklində sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-template-create.c:160
+msgid "TEMPLATE_ID|TEMPLATE_FILE - Expand a template"
+msgstr "ŞABLON_ID|ŞABLON_FAYLI - Şablonu aç"
+
+#: libfoundry/cli/foundry-cli-builtin-template-list.c:51
+msgid "Tags"
+msgstr "Etiketlər"
+
+#: libfoundry/cli/foundry-cli-builtin-template-list.c:96
+msgid "List available project templates"
+msgstr "Əlçatan layihə şablonlarını sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-test-list.c:49
+msgid "Suites"
+msgstr "Dəstlər"
+
+#: libfoundry/cli/foundry-cli-builtin-test-list.c:96
+msgid "List available tests"
+msgstr "Əlçatan sınaqları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-test-run.c:127
+msgid "TEST - Run a test"
+msgstr "TEST - Testi işə sal"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-blame.c:165
+msgid "FILE - Print commit blame information"
+msgstr "FAYL - Kommitin müəlliflik məlumatını göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-fetch.c:153
+msgid "FILE - Print commit fetch information"
+msgstr "FAYL - Kommitin alınma məlumatını göstər"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-ignored.c:111
+msgid "FILE - Check if FILE is ignored"
+msgstr "FAYL - FAYLIN nəzərə alınmadığını yoxla"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:53 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:53
+msgid "Local"
+msgstr "Yerli"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:101 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:116 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:101
+msgid "List files known to the VCS"
+msgstr "VCS-ə məlum olan faylları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list.c:50
+msgid "Branch Name"
+msgstr "Budağın adı"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list.c:94
+msgid "List available version control systems"
+msgstr "Əlçatan versiya idarəetmə sistemlərini sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:99
+msgid "List remotes known to the VCS"
+msgstr "VCS-ə məlum olan uzaq depoları sadala"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-log.c:124
+msgid "Get history for a file"
+msgstr "Faylın tarixçəsini al"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:133
+msgid "Set VCS as default for all project contributors"
+msgstr "VCS-i layihənin bütün iştirakçıları üçün standart et"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:140
+msgid "VCS - Switch current version control system"
+msgstr "VCS - Cari versiya idarəetmə sistemini dəyiş"
+
+#: libfoundry/cli/foundry-cli-command.c:558
+msgid "Usage"
+msgstr "İstifadə"
+
+#: libfoundry/cli/foundry-cli-command.c:558
+msgid "OPTIONS"
+msgstr "SEÇİMLƏR"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:590
+#, c-format
+msgid "No such command"
+msgstr "Belə əmr yoxdur"
+
+#: libfoundry/cli/foundry-command-line.c:84
+msgid "Set the path to the .foundry dir"
+msgstr ".foundry kataloqunun yolunu təyin et"
+
+#: libfoundry/cli/foundry-command-line.c:219
+msgid "Usage:"
+msgstr "İstifadə:"
+
+#: libfoundry/cli/foundry-command-line.c:222
+msgid "Commands"
+msgstr "Əmrlər"
+
+#: libfoundry/cli/foundry-command-line.c:223
+msgid "Initialize a new project in current directory"
+msgstr "Cari kataloqda yeni layihə yarat"
+
+#: libfoundry/cli/foundry-command-line.c:225
+msgid "Environment Commands"
+msgstr "Mühit əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:226
+msgid "Enter environment of project in current directory"
+msgstr "Cari kataloqdakı layihənin mühitinə gir"
+
+#: libfoundry/cli/foundry-command-line.c:227
+msgid "Enter build environment for project"
+msgstr "Layihənin yığma mühitinə gir"
+
+#: libfoundry/cli/foundry-command-line.c:229
+msgid "Build Commands"
+msgstr "Yığma əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:230
+msgid "Build the current build pipeline"
+msgstr "Cari yığma emal zəncirini yığ"
+
+#: libfoundry/cli/foundry-command-line.c:231
+msgid "Wipe and rebuild the current build pipeline"
+msgstr "Cari yığma emal zəncirini sil və yenidən yığ"
+
+#: libfoundry/cli/foundry-command-line.c:232
+msgid "Clean the current build pipeline"
+msgstr "Cari yığma emal zəncirini təmizlə"
+
+#: libfoundry/cli/foundry-command-line.c:233
+msgid "Run the install target for the project"
+msgstr "Layihənin install hədəfini işə sal"
+
+#: libfoundry/cli/foundry-command-line.c:234
+msgid "Deploy the project to the active device"
+msgstr "Layihəni aktiv cihaza yerləşdir"
+
+#: libfoundry/cli/foundry-command-line.c:235
+msgid "Export project artifacts"
+msgstr "Layihənin artefaktlarını ixrac et"
+
+#: libfoundry/cli/foundry-command-line.c:237
+msgid "Run Commands"
+msgstr "İşə salma əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:238
+msgid "Run a project command"
+msgstr "Layihə əmrini işə sal"
+
+#: libfoundry/cli/foundry-command-line.c:240
+msgid "File/Directory Commands"
+msgstr "Fayl/kataloq əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:241
+msgid "List diagnostics within a file or files"
+msgstr "Fayl və ya faylların diaqnostikasını sadala"
+
+#: libfoundry/cli/foundry-command-line.c:242
+msgid "Open a file or files in file browser"
+msgstr "Fayl və ya faylları fayl səyyahında aç"
+
+#: libfoundry/cli/foundry-command-line.c:244
+msgid "Documentation Commands"
+msgstr "Sənədləşdirmə əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:245
+msgid "List available documentation bundles"
+msgstr "Əlçatan sənədləşdirmə paketlərini sadala"
+
+#: libfoundry/cli/foundry-command-line.c:246
+msgid "Install a specific documentation bundle"
+msgstr "Göstərilən sənədləşdirmə paketini quraşdır"
+
+#: libfoundry/cli/foundry-command-line.c:247
+msgid "Search for documentation"
+msgstr "Sənədləşdirmədə axtar"
+
+#: libfoundry/cli/foundry-command-line.c:249
+msgid "Configuration Commands"
+msgstr "Konfiqurasiya əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:250
+msgid "List available configurations"
+msgstr "Əlçatan konfiqurasiyaları sadala"
+
+#: libfoundry/cli/foundry-command-line.c:251
+msgid "Change the active configuration"
+msgstr "Aktiv konfiqurasiyanı dəyiş"
+
+#: libfoundry/cli/foundry-command-line.c:253
+msgid "SDK Commands"
+msgstr "SDK əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:255
+msgid "Install a specific SDK"
+msgstr "Göstərilən SDK-nı quraşdır"
+
+#: libfoundry/cli/foundry-command-line.c:256
+msgid "Change the active SDK for the build pipeline"
+msgstr "Yığma emal zəncirinin aktiv SDK-sını dəyiş"
+
+#: libfoundry/cli/foundry-command-line.c:258
+msgid "Pipeline Commands"
+msgstr "Emal zənciri əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:259
+msgid "Show information about the pipeline"
+msgstr "Emal zənciri haqqında məlumatı göstər"
+
+#: libfoundry/cli/foundry-command-line.c:260
+msgid "Build the current pipeline"
+msgstr "Cari emal zəncirini yığ"
+
+#: libfoundry/cli/foundry-command-line.c:261
+msgid "Rebuild the current pipeline"
+msgstr "Cari emal zəncirini yenidən yığ"
+
+#: libfoundry/cli/foundry-command-line.c:262
+msgid "Clean the current pipeline"
+msgstr "Cari emal zəncirini təmizlə"
+
+#: libfoundry/cli/foundry-command-line.c:263
+msgid "Delete contents related to build"
+msgstr "Yığma ilə bağlı məzmunu sil"
+
+#: libfoundry/cli/foundry-command-line.c:264
+msgid "Run pipeline through configure phase"
+msgstr "Emal zəncirini konfiqurasiya mərhələsinədək icra et"
+
+#: libfoundry/cli/foundry-command-line.c:266
+msgid "Device Commands"
+msgstr "Cihaz əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:268
+msgid "Switch the current target device"
+msgstr "Cari hədəf cihazı dəyiş"
+
+#: libfoundry/cli/foundry-command-line.c:270
+msgid "LSP Commands"
+msgstr "LSP əmrləri"
+
+#: libfoundry/cli/foundry-command-line.c:271
+msgid "List available language server plugins"
+msgstr "Əlçatan dil serveri plaginlərini sadala"
+
+#: libfoundry/cli/foundry-command-line.c:272
+msgid "Run a language server for specific language"
+msgstr "Göstərilən dil üçün dil serverini işə sal"
+
+#: libfoundry/cli/foundry-command-line.c:273
+msgid "Set preferred LSP for language"
+msgstr "Dil üçün üstünlük verilən LSP-ni təyin et"
+
+#: libfoundry/cli/foundry-command-line.c:549
+msgid "Yes"
+msgstr "Bəli"
+
+#: libfoundry/cli/foundry-command-line.c:551
+msgid "No"
+msgstr "Xeyr"
+
+#: libfoundry/device/foundry-local-device.c:100 plugins/fallbacks/host-sdk/plugin-host-sdk.c:256
+msgid "My Computer"
+msgstr "Kompüterim"
+
+#. translators: %s is replaced with project title
+#: libfoundry/foundry-context.c:1009
+#, c-format
+msgid "Project “%s” loaded"
+msgstr "“%s” layihəsi yükləndi"
+
+#: libfoundry/foundry-util.c:636 plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:42 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:87
+msgid "Projects"
+msgstr "Layihələr"
+
+#: libfoundry/foundry-util.c:1389
+msgid "Building project"
+msgstr "Layihə yığılır"
+
+#: libfoundry/git/foundry-git-callbacks.c:140 libfoundry/git/foundry-git-callbacks.c:162
+msgid "Username"
+msgstr "İstifadəçi adı"
+
+#: libfoundry/git/foundry-git-callbacks.c:164
+msgid "Password"
+msgstr "Şifrə"
+
+#: libfoundry/git/foundry-git-callbacks.c:166
+msgid "Credentials"
+msgstr "Giriş məlumatları"
+
+#: libfoundry/git/foundry-git-callbacks.c:194
+#, c-format
+msgid "Received %u/%u objects (%s bytes)"
+msgstr "%u/%u obyekt alındı (%s bayt)"
+
+#: libfoundry/git/foundry-git-cloner.c:322
+msgid "Invalid branch name"
+msgstr "Etibarsız budaq adı"
+
+#: libfoundry/git/foundry-git-cloner.c:328
+msgid "Directory must be set"
+msgstr "Kataloq təyin edilməlidir"
+
+#: libfoundry/git/foundry-git-cloner.c:333
+msgid "Directory already exists"
+msgstr "Kataloq artıq mövcuddur"
+
+#: libfoundry/git/foundry-git-vcs.c:75
+msgid "Git"
+msgstr "Git"
+
+#: libfoundry-gtk/markup/foundry-markup-view.c:460
+msgid "Cannot load HTML. Missing WebKit support."
+msgstr "HTML yükləmək olmur. WebKit dəstəyi çatışmır."
+
+#: libfoundry-gtk/shortcuts/foundry-shortcut-info.c:256 libfoundry-gtk/shortcuts/foundry-shortcut-info.c:282 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:90
+msgid "Other"
+msgstr "Digər"
+
+#: libfoundry/licenses/foundry-license.c:260
+msgid "No License"
+msgstr "Lisenziya yoxdur"
+
+#: libfoundry/licenses/foundry-license.c:264
+msgid "GPL 2.0 or later"
+msgstr "GPL 2.0 və ya daha yeni"
+
+#: libfoundry/licenses/foundry-license.c:265
+msgid "GPL 3.0 or later"
+msgstr "GPL 3.0 və ya daha yeni"
+
+#: libfoundry/licenses/foundry-license.c:266
+msgid "LGPL 2.1 or later"
+msgstr "LGPL 2.1 və ya daha yeni"
+
+#: libfoundry/licenses/foundry-license.c:267
+msgid "LGPL 3.0 or later"
+msgstr "LGPL 3.0 və ya daha yeni"
+
+#. translators: %s is replaced with the language server name
+#: libfoundry/lsp/foundry-lsp-client.c:402
+#, c-format
+msgid "Language server “%s” exited"
+msgstr "“%s” dil serveri sonlandı"
+
+#. translators: first %s is replaced with server name and second with PID
+#: libfoundry/lsp/foundry-lsp-manager.c:377
+#, c-format
+msgid "Spawned LSP server “%s” as process %s"
+msgstr "“%s” LSP serveri %s prosesi kimi işə salındı"
+
+#: libfoundry/run/foundry-run-tool.c:253
+msgid "Forcing exit of tool"
+msgstr "Alətin çıxışı məcburi edilir"
+
+#: libfoundry/run/foundry-run-tool.c:277
+#, c-format
+msgid "Sending signal %d to tool"
+msgstr "Alətə %d siqnalı göndərilir"
+
+#: libfoundry/search/foundry-menu-search-provider.c:40
+msgid "Menu Actions"
+msgstr "Menyu gedişatları"
+
+#: libfoundry/templates/foundry-internal-template.c:432
+msgid "License"
+msgstr "Lisenziya"
+
+#: libfoundry/vcs/foundry-no-vcs.c:49
+msgid "No Version Control"
+msgstr "Versiya idarəetməsi yoxdur"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:152
+msgid "Configure CMake Project"
+msgstr "CMake layihəsini tənzimlə"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:167
+msgid "Build CMake Project"
+msgstr "CMake layihəsini yığ"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:181
+msgid "Install CMake Project"
+msgstr "CMake layihəsini quraşdır"
+
+#: plugins/cmake/plugin-cmake-prepare-stage.c:104
+msgid "Prepare Build Environment"
+msgstr "Yığma mühitini hazırla"
+
+#: plugins/codespell/plugin-codespell-diagnostic-tool.c:141
+#, c-format
+msgid "Possible typo in “%s”. Did you mean “%s”?"
+msgstr "“%s” sözündə yazı səhvi ola bilər. “%s” demək istəyirdiniz?"
+
+#: plugins/devhelp/plugin-devhelp-book.c:522 plugins/devhelp/plugin-devhelp-heading.c:611 plugins/devhelp/plugin-devhelp-keyword.c:526
+#, c-format
+msgid "View in %s"
+msgstr "%s daxilində bax"
+
+#. Note to the user we're importing this book
+#: plugins/devhelp/plugin-devhelp-importer.c:700
+#, c-format
+msgid "Importing %s…"
+msgstr "%s idxal edilir…"
+
+#: plugins/devhelp/plugin-devhelp-navigatable.c:655
+msgid "Library"
+msgstr "Kitabxana"
+
+#: plugins/devhelp/plugin-devhelp-sdk.c:282
+msgid "GNOME Nightly"
+msgstr "GNOME Nightly"
+
+#: plugins/deviced/foundry-deviced.c:52
+msgid "The device address"
+msgstr "Cihazın ünvanı"
+
+#: plugins/deviced/foundry-deviced.c:53
+msgid "The device port number"
+msgstr "Cihazın port nömrəsi"
+
+#: plugins/deviced/foundry-deviced.c:54
+msgid "The application to run"
+msgstr "İşə salınacaq tətbiq"
+
+#: plugins/deviced/foundry-deviced.c:55
+msgid "A PTY to bidirectionally proxy to the device"
+msgstr "Cihaza ikitərəfli ötürüləcək PTY"
+
+#: plugins/deviced/foundry-deviced.c:56
+msgid "Number of seconds to wait for the deviced peer to appear"
+msgstr "deviced tərəfinin görünməsini gözləmə müddəti (saniyə)"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:97
+msgid "Running flatpak build-init"
+msgstr "flatpak build-init icra olunur"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:167
+msgid "Removing stale flatpak staging directory"
+msgstr "Köhnəlmiş flatpak hazırlıq kataloqu silinir"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:305
+msgid "Initialize from Flatpak Manifest"
+msgstr "Flatpak manifestindən hazırla"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-bundle-stage.c:271
+msgid "Create Flatpak Bundle"
+msgstr "Flatpak paketi yarat"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-commit-stage.c:234
+msgid "Apply Finishing Details"
+msgstr "Son təfərrüatları tətbiq et"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-dependencies-stage.c:273
+msgid "Build Project Dependencies"
+msgstr "Layihənin asılılıqlarını yığ"
+
+#. translators: User means the users personal flatpak installation
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:68
+msgid "User"
+msgstr "İstifadəçi"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:100 plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:113
+msgid "Nightly"
+msgstr "Gecə yığması"
+
+#. translators: %s is replaced with the version of the SDK
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:117
+#, c-format
+msgid "Documentation for the GNOME %s SDK"
+msgstr "GNOME %s SDK-sının sənədləşdirməsi"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-download-stage.c:273
+msgid "Download Flatpak Dependencies"
+msgstr "Flatpak asılılıqlarını endir"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-export-stage.c:257
+msgid "Export to Flatpak Repository"
+msgstr "Flatpak deposuna ixrac et"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-post-install-stage.c:225
+msgid "Post-Install Commands"
+msgstr "Quraşdırmadan sonrakı əmrlər"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:72
+msgid "Creating Flatpak staging directories"
+msgstr "Flatpak hazırlıq kataloqları yaradılır"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:193
+msgid "Prepare Staging Directories"
+msgstr "Hazırlıq kataloqlarını qur"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-sdk-install.c:145
+msgid "Installing"
+msgstr "Quraşdırılır"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-simple-stage.c:210
+msgid "Build Project"
+msgstr "Layihəni yığ"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:51
+msgid "Application"
+msgstr "Tətbiq"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:61
+msgid "Starting & Stopping"
+msgstr "Başlatma və dayandırma"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:67
+msgid "Install Before Running"
+msgstr "İşə salmazdan əvvəl quraşdır"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:68
+msgid "Installs the application before running. This is necessary for most projects unless custom run commands are used."
+msgstr "İşə salmazdan əvvəl tətbiqi quraşdırır. Fərdi işə salma əmrlərindən istifadə edilmirsə, əksər layihələr üçün bu zəruridir."
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:85
+msgid "Stop Signal"
+msgstr "Dayandırma siqnalı"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:86
+msgid "Send the signal to the target application when requesting the application stop."
+msgstr "Tətbiqin dayandırılması tələb edildikdə hədəf tətbiqə siqnal göndər."
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:99
+msgid "Logging"
+msgstr "Jurnal"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:104
+msgid "Verbose Logging"
+msgstr "Təfərrüatlı jurnal"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:105
+msgid "Request verbose logging in the application environment"
+msgstr "Tətbiqin mühitində təfərrüatlı jurnal tələb et"
+
+#: plugins/fallbacks/no-sdk/plugin-no-sdk.c:180
+msgid "No SDK"
+msgstr "SDK yoxdur"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:40
+msgid "Plugins"
+msgstr "Plaginlər"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:54
+msgid "Diagnostics"
+msgstr "Diaqnostika"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:57
+msgid "Language Servers"
+msgstr "Dil serverləri"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:60
+msgid "Search"
+msgstr "Axtar"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:63
+msgid "Build Systems"
+msgstr "Yığma sistemləri"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:66
+msgid "SDKs"
+msgstr "SDK-lar"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:69
+msgid "Templates"
+msgstr "Şablonlar"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:75
+msgid "Language Models"
+msgstr "Dil modelləri"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:78
+msgid "Version Control"
+msgstr "Versiya idarəetməsi"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:81
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: plugins/file-search/plugin-file-search-result.c:54
+msgid "Open file or folder"
+msgstr "Faylı və ya qovluğu aç"
+
+#: plugins/just/plugin-just-build-addin.c:59
+msgid "Build Just Project"
+msgstr "Just layihəsini yığ"
+
+#: plugins/meson/plugin-meson-build-addin.c:68
+msgid "Configure Meson Project"
+msgstr "Meson layihəsini tənzimlə"
+
+#: plugins/meson/plugin-meson-build-addin.c:78
+msgid "Build Meson Project"
+msgstr "Meson layihəsini yığ"
+
+#: plugins/meson/plugin-meson-build-addin.c:88
+msgid "Install Meson Project"
+msgstr "Meson layihəsini quraşdır"
+
+#: plugins/meson/plugin-meson-build-addin.c:98
+msgid "Extract Project Information"
+msgstr "Layihə məlumatını çıxar"
+
+#. translators: format is "CPU emulation". Only translate "emulation"
+#: plugins/qemu/plugin-qemu-device-provider.c:42
+msgid "Aarch64 Emulation"
+msgstr "Aarch64 təqlidi"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:43
+msgid "Arm Emulation"
+msgstr "Arm təqlidi"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:44
+msgid "riscv64 Emulation"
+msgstr "riscv64 təqlidi"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:45
+msgid "x64_64 Emulation"
+msgstr "x64_64 təqlidi"
+
+#. translators: %s is replaced with hostname
+#: plugins/qemu/plugin-qemu-device-provider.c:136
+#, c-format
+msgid "My Computer (%s)"
+msgstr "Kompüterim (%s)"
+
+#: plugins/sarif/plugin-sarif-build-addin.c:106
+msgid "Clear existing diagnostics"
+msgstr "Mövcud diaqnostikanı təmizlə"
