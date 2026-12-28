@@ -1,0 +1,1853 @@
+# Latvian translation for foundry.
+# Copyright (C) 2026 foundry's COPYRIGHT HOLDER
+# This file is distributed under the same license as the foundry package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: foundry main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/foundry/issues\n"
+"POT-Creation-Date: 2026-12-03 23:50+0000\n"
+"PO-Revision-Date: 2026-12-28 17:30+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: libfoundry-adw/foundry-search-dialog.ui:34
+msgid "Search for anything"
+msgstr "Meklēt jebko"
+
+#: libfoundry-adw/foundry-search-dialog.ui:87
+msgid "Type to Search"
+msgstr "Rakstiet, lai meklētu"
+
+#: libfoundry-adw/foundry-search-dialog.ui:88
+msgid "Prefix your query with one of the following to filter results"
+msgstr "Lai filtrētu rezultātus, vaicājuma priekšā pievienojiet kādu no šiem"
+
+#: libfoundry-adw/foundry-search-dialog.ui:102
+msgid "Files"
+msgstr "Datnes"
+
+#: libfoundry-adw/foundry-search-dialog.ui:123 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:78
+msgid "Documentation"
+msgstr "Dokumentācija"
+
+#: libfoundry-adw/foundry-search-dialog.ui:144
+msgid "Actions"
+msgstr "Darbības"
+
+#: libfoundry-adw/foundry-search-dialog.ui:285
+msgid "No Results Found"
+msgstr "Nav atrastu rezultātu"
+
+#: libfoundry-adw/foundry-search-dialog.ui:286
+msgid "Try a different search"
+msgstr "Mēģiniet citu meklējumu"
+
+#: libfoundry-adw/foundry-workspace.ui:51
+msgid "Show Panels"
+msgstr "Rādīt paneļus"
+
+#: libfoundry-adw/foundry-workspace.ui:79
+msgid "Information"
+msgstr "Informācija"
+
+#: libfoundry-gtk/markup/foundry-markup-view.c:460
+msgid "Cannot load HTML. Missing WebKit support."
+msgstr "Nevar ielādēt HTML. Trūkst WebKit atbalsta."
+
+#: libfoundry-gtk/shortcuts/foundry-shortcut-info.c:256 libfoundry-gtk/shortcuts/foundry-shortcut-info.c:282 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:96
+msgid "Other"
+msgstr "Cits"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:44
+msgid "Keyboard Shortcuts"
+msgstr "Tastatūras saīsnes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:52
+msgid "Text Editor"
+msgstr "Teksta redaktors"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:61
+msgid "Terminal"
+msgstr "Terminālis"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:69
+msgid "Programming Languages"
+msgstr "Programmēšanas valodas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:94 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:569
+msgid "Fonts & Styling"
+msgstr "Fonti un stils"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:108 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:575
+msgid "Use Custom Font"
+msgstr "Lietot pielāgotu fontu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:119 libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:585
+msgid "Custom Font"
+msgstr "Pielāgots fonts"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:132
+msgid "Indentation & Formatting"
+msgstr "Atkāpes un formatēšana"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:141
+msgid "Formatting"
+msgstr "Formatēšana"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:146
+msgid "Trailing Newline"
+msgstr "Beigu jaunā rinda"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:147
+msgid "Ensure files end with a new line"
+msgstr "Nodrošināt, ka datnes beidzas ar jaunu rindu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:160
+msgid "Indentation"
+msgstr "Atkāpes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:165
+msgid "Auto Indent"
+msgstr "Automātiskas atkāpes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:166
+msgid "Automatically indent while you type"
+msgstr "Rakstīšanas laikā automātiski veidot atkāpes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:177
+msgid "Indent Selections on Tab"
+msgstr "Ar Tab veidot atkāpes atlasei"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:178
+msgid "Indent selections when tab is pressed"
+msgstr "Nospiežot Tab, veidot atkāpes atlasītajam"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:195
+msgid "Insert Spaces Instead of Tabs"
+msgstr "Tabulāciju vietā ievietot atstarpes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:196
+msgid "Insert spaces instead of tabs when tab is pressed"
+msgstr "Nospiežot Tab, tabulāciju vietā ievietot atstarpes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:207
+msgid "Tab Width"
+msgstr "Tabulācijas platums"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:208
+msgid "The width of a tab in characters"
+msgstr "Tabulācijas platums rakstzīmēs"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:219
+msgid "Override Indent Width"
+msgstr "Pārdefinēt atkāpes platumu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:220
+msgid "Specify an indentation width separate from the tab width"
+msgstr "Norādīt atkāpes platumu atsevišķi no tabulācijas platuma"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:231
+msgid "Indent Width"
+msgstr "Atkāpes platums"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:232
+msgid "The width to indent in characters"
+msgstr "Atkāpes platums rakstzīmēs"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:244
+msgid "Margin"
+msgstr "Mala"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:250
+msgid "Show Right Margin"
+msgstr "Rādīt labo malu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:251
+msgid "Draw an indicator showing the right margin position"
+msgstr "Zīmēt indikatoru, kas rāda labās malas pozīciju"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:262
+msgid "Right Margin Position"
+msgstr "Labās malas pozīcija"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:263
+msgid "The offset in characters where the right margin should be drawn"
+msgstr "Nobīde rakstzīmēs, kur zīmēt labo malu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:275 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:90
+msgid "Completion"
+msgstr "Pabeigšana"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:287
+msgid "Complete while Typing"
+msgstr "Pabeigt rakstīšanas laikā"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:288
+msgid "Automatically complete words and syntax while typing"
+msgstr "Rakstīšanas laikā automātiski pabeigt vārdus un sintaksi"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:304
+msgid "Select First Proposal"
+msgstr "Atlasīt pirmo ieteikumu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:305
+msgid "Automatically select the first completion proposal"
+msgstr "Automātiski atlasīt pirmo pabeigšanas ieteikumu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:316
+msgid "Maximum Completion Proposals"
+msgstr "Maksimālais pabeigšanas ieteikumu skaits"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:317
+msgid "The maximum number of completion rows that will be displayed at once"
+msgstr "Maksimālais vienlaikus rādīto pabeigšanas rindu skaits"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:329
+msgid "Smart Keybindings"
+msgstr "Viedās taustiņu sasaistes"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:335
+msgid "Smart Backspace"
+msgstr "Viedais Backspace"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:336
+msgid "Remove additional spaces when using backspace to align with tabs"
+msgstr "Lietojot Backspace, noņemt liekās atstarpes, lai izlīdzinātu ar tabulācijām"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:347
+msgid "Smart Home End"
+msgstr "Viedie Home un End"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:348
+msgid "Move to content instead of line ends when pressing Home/End"
+msgstr "Nospiežot Home/End, pārvietoties uz saturu, nevis rindas galiem"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:360
+msgid "Braces"
+msgstr "Figūriekavas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:366
+msgid "Insert Matching Brace"
+msgstr "Ievietot atbilstošo iekavu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:367
+msgid "Insert matching braces when typing an opening brace"
+msgstr "Ierakstot atverošo iekavu, ievietot atbilstošo aizverošo"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:378
+msgid "Overwrite Matching Brace"
+msgstr "Pārrakstīt atbilstošo iekavu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:379
+msgid "Overwrite matching braces when typing"
+msgstr "Rakstot pārrakstīt atbilstošās iekavas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:396
+msgid "Wrap Text"
+msgstr "Aplauzt tekstu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:409
+msgid "Lines"
+msgstr "Rindas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:414
+msgid "Line Height"
+msgstr "Rindas augstums"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:431
+msgid "Show Line Numbers"
+msgstr "Rādīt rindu numurus"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:432
+msgid "Show line numbers next to each line"
+msgstr "Rādīt rindu numurus blakus katrai rindai"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:449
+msgid "Show Line Changes"
+msgstr "Rādīt rindu izmaiņas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:450
+msgid "Describe how a line was changed next to each line"
+msgstr "Blakus katrai rindai parādīt, kā rinda mainīta"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:461
+msgid "Show Change Overview"
+msgstr "Rādīt izmaiņu pārskatu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:462
+msgid "Show an overview of changes to the entire document"
+msgstr "Rādīt visa dokumenta izmaiņu pārskatu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:474
+msgid "Highlighting"
+msgstr "Izcelšana"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:480
+msgid "Highlight Current Line"
+msgstr "Izcelt pašreizējo rindu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:481
+msgid "Make the current line stand out with highlights"
+msgstr "Izcelt pašreizējo rindu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:492
+msgid "Highlight Matching Brackets"
+msgstr "Izcelt atbilstošās iekavas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:493
+msgid "Use cursor position to highlight matching brackets, braces, parenthesis, and more"
+msgstr "Pēc kursora pozīcijas izcelt atbilstošās iekavas, figūriekavas, apaļās iekavas un citas"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:510
+msgid "Highlight Diagnostics"
+msgstr "Izcelt diagnostiku"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:511
+msgid "Show diagnostics in the text editor"
+msgstr "Rādīt diagnostiku teksta redaktorā"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:523
+msgid "Behavior"
+msgstr "Uzvedība"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:536
+msgid "Check Spelling"
+msgstr "Pārbaudīt pareizrakstību"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:537
+msgid "Automatically check spelling as you type"
+msgstr "Rakstīšanas laikā automātiski pārbaudīt pareizrakstību"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:554
+msgid "Use Snippets"
+msgstr "Lietot fragmentus"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:555
+msgid "Automatically expand snippets when pressing tab"
+msgstr "Nospiežot Tab, automātiski izvērst fragmentus"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:602
+msgid "Allow Bold"
+msgstr "Atļaut treknrakstu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:603
+msgid "Allow the use of bold escape sequences"
+msgstr "Atļaut treknraksta atsoļa secības"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:613
+msgid "Allow Hyperlinks"
+msgstr "Atļaut hipersaites"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:614
+msgid "Allow the use of hyperlinks escape sequences"
+msgstr "Atļaut hipersaišu atsoļa secības"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:625
+msgid "Scrolling"
+msgstr "Ritināšana"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:631
+msgid "Scroll On Output"
+msgstr "Ritināt, kad ir izvade"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:632
+msgid "Automatically scroll when applications within the terminal output text"
+msgstr "Automātiski ritināt, kad lietotnes terminālī izvada tekstu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:642
+msgid "Scroll On Keyboard Input"
+msgstr "Ritināt, ievadot no tastatūras"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:643
+msgid "Automatically scroll when typing to insert text"
+msgstr "Automātiski ritināt, rakstot tekstu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:654
+msgid "History"
+msgstr "Vēsture"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:660
+msgid "Limit Scrollback"
+msgstr "Ierobežot ritināšanas atmiņu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:661
+msgid "Limit the number of lines that are stored in memory for terminal scrollback"
+msgstr "Ierobežot termināļa ritināšanas atmiņā glabāto rindu skaitu"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:671
+msgid "Maximum Lines in Scrollback"
+msgstr "Maksimālais rindu skaits ritināšanas atmiņā"
+
+#: libfoundry-gtk/tweaks/foundry-gtk-tweak-provider.c:672
+msgid "The maximum number of lines stored in history when limiting scrollback"
+msgstr "Maksimālais vēsturē glabāto rindu skaits, ja ritināšanas atmiņa ir ierobežota"
+
+#: libfoundry/build/foundry-build-manager.c:594
+msgid "Project does not contain an active build configuration"
+msgstr "Projektam nav aktīvas būvēšanas konfigurācijas"
+
+#: libfoundry/build/foundry-build-manager.c:599
+msgid "Project does not contain an active build device"
+msgstr "Projektam nav aktīvas būvēšanas ierīces"
+
+#: libfoundry/build/foundry-build-manager.c:604
+msgid "Project does not contain an active SDK"
+msgstr "Projektam nav aktīva SDK"
+
+#. translators: %s is replaced with the filename that is being removed
+#: libfoundry/build/foundry-build-progress.c:351
+#, c-format
+msgid "Removing %s\n"
+msgstr "Noņem %s\n"
+
+#. translators: %s is replaced with the name of the linked project, such as
+#. "GTK" or "GLib"
+#: libfoundry/build/foundry-linked-pipeline-stage.c:348
+#, c-format
+msgid "Build %s"
+msgstr "Būvēt %s"
+
+#: libfoundry/ci/foundry-ci-provider.c:297
+msgid "Run CI jobs"
+msgstr "Palaist CI darbus"
+
+#: libfoundry/ci/foundry-ci-provider.c:298
+msgid "Run CI pipeline"
+msgstr "Palaist CI konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:142
+#, c-format
+msgid "Failed to acquire suspend inhibitor: %s\n"
+msgstr "Neizdevās iegūt iesnaudināšanas kavētāju: %s\n"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:355
+msgid "Build the project"
+msgstr "Būvēt projektu"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:357
+msgid "Build the pipeline"
+msgstr "Būvēt konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:360
+msgid "Rebuild the project"
+msgstr "Pārbūvēt projektu"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:362
+msgid "Rebuild the pipeline"
+msgstr "Pārbūvēt konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:365
+msgid "Clean build outputs"
+msgstr "Notīrīt būvēšanas rezultātus"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:367
+msgid "Clean pipeline outputs"
+msgstr "Notīrīt konveijera rezultātus"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:370
+msgid "Purge pipeline state"
+msgstr "Iztīrīt konveijera stāvokli"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:373 libfoundry/cli/foundry-cli-builtin-build.c:375
+msgid "Install the project"
+msgstr "Instalēt projektu"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:378 libfoundry/cli/foundry-cli-builtin-build.c:380
+msgid "Export project artifacts"
+msgstr "Eksportēt projekta artefaktus"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:383
+msgid "Configure the build pipeline"
+msgstr "Konfigurēt būvēšanas konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:392 libfoundry/cli/foundry-cli-command-tree.c:787
+msgid "Show help"
+msgstr "Rādīt palīdzību"
+
+#: libfoundry/cli/foundry-cli-builtin-build.c:393
+msgid "Inhibit system suspend while building"
+msgstr "Būvēšanas laikā kavēt sistēmas iesnaudināšanu"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:190 libfoundry/cli/foundry-cli-builtin-config-list.c:61 libfoundry/cli/foundry-cli-builtin-device-list.c:66 libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:51 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:54 libfoundry/cli/foundry-cli-builtin-forge-list.c:46 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:55 libfoundry/cli/foundry-cli-builtin-forge-user.c:51 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:50 libfoundry/cli/foundry-cli-builtin-sdk-list.c:59 libfoundry/cli/foundry-cli-builtin-template-list.c:49 libfoundry/cli/foundry-cli-builtin-test-list.c:47 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list.c:47 libfoundry/cli/foundry-cli-builtin-vcs-log.c:54
+msgid "ID"
+msgstr "ID"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:191
+msgid "Stage"
+msgstr "Posms"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:192
+msgid "Disposition"
+msgstr "Iznākums"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:193
+msgid "Reason"
+msgstr "Iemesls"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:194
+msgid "Image"
+msgstr "Tēls"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:354
+msgid "Bound concurrent jobs"
+msgstr "Ierobežot vienlaicīgos darbus"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:354
+msgid "N"
+msgstr "N"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:355
+msgid "Use only cached includes"
+msgstr "Lietot tikai kešotos iekļāvumus"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:356
+msgid "Stop after the first failure"
+msgstr "Apturēt pēc pirmās kļūmes"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:357
+msgid "Store outputs below DIR"
+msgstr "Glabāt rezultātus direktorijā DIREKTORIJA"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:357 libfoundry/cli/foundry-cli-builtin-clone.c:113 libfoundry/cli/foundry-cli-builtin-init.c:96 libfoundry/cli/foundry-cli-builtin-private.h:135
+msgid "DIR"
+msgstr "DIREKTORIJA"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:358
+msgid "Preserve diagnostic state"
+msgstr "Saglabāt diagnostikas stāvokli"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:359
+msgid "Preserve job workspaces"
+msgstr "Saglabāt darbu darba vietas"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:372
+msgid "Remove cached CI outputs"
+msgstr "Noņemt kešotos CI rezultātus"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:379 libfoundry/cli/foundry-cli-builtin-config-list.c:108 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:109 libfoundry/cli/foundry-cli-builtin-device-list.c:133 libfoundry/cli/foundry-cli-builtin-diagnose.c:131 libfoundry/cli/foundry-cli-builtin-doc-query.c:126 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:124 libfoundry/cli/foundry-cli-builtin-forge-list.c:81 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:128 libfoundry/cli/foundry-cli-builtin-forge-project.c:97 libfoundry/cli/foundry-cli-builtin-forge-user.c:100 libfoundry/cli/foundry-cli-builtin-grep.c:220 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:87 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:92 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:90 libfoundry/cli/foundry-cli-builtin-lsp-list.c:84 libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:110 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:88 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:92 libfoundry/cli/foundry-cli-builtin-sdk-list.c:107 libfoundry/cli/foundry-cli-builtin-search.c:108 libfoundry/cli/foundry-cli-builtin-template-list.c:89 libfoundry/cli/foundry-cli-builtin-test-list.c:89 libfoundry/cli/foundry-cli-builtin-test-run.c:120 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:109 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:92 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list.c:87 libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
+msgid "Output format (text, json)"
+msgstr "Izvades formāts (text, json)"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:379 libfoundry/cli/foundry-cli-builtin-config-list.c:108 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:109 libfoundry/cli/foundry-cli-builtin-device-list.c:133 libfoundry/cli/foundry-cli-builtin-diagnose.c:131 libfoundry/cli/foundry-cli-builtin-doc-query.c:126 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:124 libfoundry/cli/foundry-cli-builtin-forge-list.c:81 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:128 libfoundry/cli/foundry-cli-builtin-forge-project.c:97 libfoundry/cli/foundry-cli-builtin-forge-user.c:100 libfoundry/cli/foundry-cli-builtin-grep.c:220 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:87 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:92 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:90 libfoundry/cli/foundry-cli-builtin-lsp-list.c:84 libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:110 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:88 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:92 libfoundry/cli/foundry-cli-builtin-sdk-list.c:107 libfoundry/cli/foundry-cli-builtin-search.c:108 libfoundry/cli/foundry-cli-builtin-template-list.c:89 libfoundry/cli/foundry-cli-builtin-test-list.c:89 libfoundry/cli/foundry-cli-builtin-test-run.c:120 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:109 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:92 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:94 libfoundry/cli/foundry-cli-builtin-vcs-list.c:87 libfoundry/cli/foundry-cli-builtin-vcs-log.c:117
+msgid "FORMAT"
+msgstr "FORMĀTS"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:384
+msgid "List local CI jobs"
+msgstr "Uzskaitīt lokālos CI darbus"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:393
+msgid "Run local CI jobs"
+msgstr "Palaist lokālos CI darbus"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:394
+msgid "[JOB…]"
+msgstr "[DARBS…]"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:402
+msgid "Open a shell for a CI job"
+msgstr "Atvērt CI darba čaulu"
+
+#: libfoundry/cli/foundry-cli-builtin-ci.c:403
+msgid "JOB"
+msgstr "DARBS"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:113 libfoundry/cli/foundry-cli-builtin-init.c:96
+msgid "The directory to initialize, default is current"
+msgstr "Inicializējamā direktorija; noklusējums ir pašreizējā"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:114
+msgid "Specify a branch name to clone"
+msgstr "Norādīt klonējamā zara nosaukumu"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:114
+msgid "Branch"
+msgstr "Zars"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:124
+msgid "Clone a Git repository"
+msgstr "Klonēt Git repozitoriju"
+
+#: libfoundry/cli/foundry-cli-builtin-clone.c:125 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:50
+msgid "URI"
+msgstr "URI"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:62 libfoundry/cli/foundry-cli-builtin-device-list.c:67 libfoundry/cli/foundry-cli-builtin-sdk-list.c:63 libfoundry/cli/foundry-cli-builtin-vcs-list.c:48
+msgid "Active"
+msgstr "Aktīvs"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:63
+msgid "Can Default"
+msgstr "Var būt noklusējums"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:64 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:49 libfoundry/cli/foundry-cli-builtin-vcs-list.c:49
+msgid "Priority"
+msgstr "Prioritāte"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:65
+msgid "Build System"
+msgstr "Būvēšanas sistēma"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:66 libfoundry/cli/foundry-cli-builtin-dependencies-list.c:54 libfoundry/cli/foundry-cli-builtin-device-list.c:68 libfoundry/cli/foundry-cli-builtin-forge-user.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-models.c:49 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:51 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:50 libfoundry/cli/foundry-cli-builtin-lsp-list.c:47 libfoundry/cli/foundry-cli-builtin-sdk-list.c:60 libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:52 libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:51 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:52 libfoundry/cli/foundry-cli-builtin-vcs-list.c:51
+msgid "Name"
+msgstr "Nosaukums"
+
+#: libfoundry/cli/foundry-cli-builtin-config-list.c:115
+msgid "List available build configurations"
+msgstr "Uzskaitīt pieejamās būvēšanas konfigurācijas"
+
+#: libfoundry/cli/foundry-cli-builtin-config-switch.c:133
+msgid "Set config as default for all project contributors"
+msgstr "Iestatīt konfigurāciju kā noklusējumu visiem projekta dalībniekiem"
+
+#: libfoundry/cli/foundry-cli-builtin-config-switch.c:141
+msgid "Switch the current build configuration"
+msgstr "Pārslēgt pašreizējo būvēšanas konfigurāciju"
+
+#: libfoundry/cli/foundry-cli-builtin-config-switch.c:142
+msgid "CONFIG_ID"
+msgstr "KONFIGURĀCIJAS_ID"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:86
+msgid "ctags service not available"
+msgstr "ctags pakalpojums nav pieejams"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:102
+msgid "no ctags data available"
+msgstr "nav pieejamu ctags datu"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:112
+msgid "failed to write ctags data"
+msgstr "neizdevās ierakstīt ctags datus"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:138
+msgid "Index a file and output ctags data"
+msgstr "Indeksēt datni un izvadīt ctags datus"
+
+#: libfoundry/cli/foundry-cli-builtin-ctags.c:139 libfoundry/cli/foundry-cli-builtin-guess-language.c:115 libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:118 libfoundry/cli/foundry-cli-builtin-show.c:111 libfoundry/cli/foundry-cli-builtin-symbol-tree.c:191 libfoundry/cli/foundry-cli-builtin-vcs-blame.c:167 libfoundry/cli/foundry-cli-builtin-vcs-ignored.c:113 libfoundry/cli/foundry-cli-builtin-vcs-log.c:126
+msgid "FILE"
+msgstr "DATNE"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:55 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:50 libfoundry/cli/foundry-cli-builtin-sdk-list.c:62
+msgid "Kind"
+msgstr "Veids"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:56 libfoundry/cli/foundry-cli-builtin-doc-query.c:58 libfoundry/cli/foundry-cli-builtin-forge-user.c:55 libfoundry/templates/foundry-internal-template.c:665
+msgid "Location"
+msgstr "Atrašanās vieta"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-list.c:116
+msgid "List available dependencies"
+msgstr "Uzskaitīt pieejamās atkarības"
+
+#: libfoundry/cli/foundry-cli-builtin-dependencies-update.c:100
+msgid "Update dependencies"
+msgstr "Atjaunināt atkarības"
+
+#: libfoundry/cli/foundry-cli-builtin-deploy.c:93
+msgid "Deploy the application to the active device"
+msgstr "Izvietot lietotni aktīvajā ierīcē"
+
+#: libfoundry/cli/foundry-cli-builtin-devenv.c:131 libfoundry/cli/foundry-cli-builtin-shell.c:157
+msgid "Start a shell in the build environment"
+msgstr "Sākt čaulu būvēšanas vidē"
+
+#: libfoundry/cli/foundry-cli-builtin-devenv.c:132 libfoundry/cli/foundry-cli-builtin-run.c:138
+msgid "[-- COMMAND…]"
+msgstr "[-- KOMANDA…]"
+
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:69
+msgid "Chassis"
+msgstr "Šasija"
+
+#. translators: System means the system flatpak installation
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:70 plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:71
+msgid "System"
+msgstr "Sistēma"
+
+#: libfoundry/cli/foundry-cli-builtin-device-list.c:140
+msgid "List available devices"
+msgstr "Uzskaitīt pieejamās ierīces"
+
+#: libfoundry/cli/foundry-cli-builtin-device-switch.c:133
+msgid "Set device as default for all project contributors"
+msgstr "Iestatīt ierīci kā noklusējumu visiem projekta dalībniekiem"
+
+#: libfoundry/cli/foundry-cli-builtin-device-switch.c:141
+msgid "Switch the current device"
+msgstr "Pārslēgt pašreizējo ierīci"
+
+#: libfoundry/cli/foundry-cli-builtin-device-switch.c:142
+msgid "DEVICE_ID"
+msgstr "IERĪCES_ID"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:63 libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:51
+msgid "Path"
+msgstr "Ceļš"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:64 libfoundry/cli/foundry-cli-builtin-grep.c:65
+msgid "Line"
+msgstr "Rinda"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:65
+msgid "Line Offset"
+msgstr "Nobīde rindā"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:66
+msgid "Severity"
+msgstr "Svarīgums"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:67
+msgid "Rule"
+msgstr "Kārtula"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:68
+msgid "Message"
+msgstr "Ziņojums"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:139
+msgid "Diagnose files"
+msgstr "Diagnosticēt datnes"
+
+#: libfoundry/cli/foundry-cli-builtin-diagnose.c:140
+msgid "FILE…"
+msgstr "DATNE…"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:154
+msgid "Installing Documentation"
+msgstr "Instalē dokumentāciju"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-install.c:194
+msgid "Install a documentation bundle"
+msgstr "Instalēt dokumentācijas komplektu"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:52 libfoundry/cli/foundry-cli-builtin-doc-query.c:57 libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:57 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:58 libfoundry/cli/foundry-cli-builtin-forge-project.c:49 libfoundry/cli/foundry-cli-builtin-pipeline-info.c:52 libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:51 libfoundry/cli/foundry-cli-builtin-search.c:52 libfoundry/cli/foundry-cli-builtin-test-list.c:48 libfoundry/cli/foundry-cli-builtin-vcs-log.c:55
+msgid "Title"
+msgstr "Virsraksts"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:53 libfoundry/cli/foundry-cli-builtin-sdk-list.c:65
+msgid "Installed"
+msgstr "Instalēts"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:54 libfoundry/cli/foundry-cli-builtin-forge-project.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:52 libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:51 libfoundry/cli/foundry-cli-builtin-search.c:53 libfoundry/cli/foundry-cli-builtin-template-list.c:50
+msgid "Description"
+msgstr "Apraksts"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:55 libfoundry/cli/foundry-cli-builtin-sdk-list.c:64
+msgid "End of Life"
+msgstr "Atbalsts beidzies"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-bundle-list.c:100
+msgid "List documentation bundles"
+msgstr "Uzskaitīt dokumentācijas komplektus"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
+msgid "Function to search for"
+msgstr "Meklējamā funkcija"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:127
+msgid "FUNCTION"
+msgstr "FUNKCIJA"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
+msgid "Property to search for"
+msgstr "Meklējamā īpašība"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:128
+msgid "PROPERTY"
+msgstr "ĪPAŠĪBA"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
+msgid "Type to search for"
+msgstr "Meklējamais tips"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:129
+msgid "TYPE"
+msgstr "TIPS"
+
+#: libfoundry/cli/foundry-cli-builtin-doc-query.c:136
+msgid "Query documentation"
+msgstr "Vaicāt dokumentāciju"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:57 libfoundry/cli/foundry-cli-builtin-enter.c:67 libfoundry/cli/foundry-cli-builtin-enter.c:75 libfoundry/cli/foundry-cli-builtin-enter.c:101 libfoundry/cli/foundry-cli-builtin-enter.c:113 libfoundry/cli/foundry-cli-builtin-init.c:66 libfoundry/cli/foundry-cli-builtin-init.c:80 libfoundry/cli/foundry-command-line.c:158 libfoundry/cli/foundry-command-line.c:194 libfoundry/cli/foundry-command-line.c:207 libfoundry/cli/foundry-command-line.c:304
+msgid "error"
+msgstr "kļūda"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:76
+msgid "Failed to setup D-Bus service"
+msgstr "Neizdevās iestatīt D-Bus pakalpojumu"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:102
+msgid "Failed to spawn shell"
+msgstr "Neizdevās palaist čaulu"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:114
+msgid "Child shell exited"
+msgstr "Bērnprocesa čaula beidza darbu"
+
+#: libfoundry/cli/foundry-cli-builtin-enter.c:139
+msgid "Start a shell within a foundry project"
+msgstr "Sākt čaulu foundry projektā"
+
+#: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:160
+msgid "Print parent symbols as a tree"
+msgstr "Drukāt vecāksimbolus kā koku"
+
+#: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:168
+msgid "Find a symbol at a position in a file"
+msgstr "Atrast simbolu norādītajā vietā datnē"
+
+#: libfoundry/cli/foundry-cli-builtin-find-symbol-at.c:169
+msgid "FILE LINE LINE_OFFSET"
+msgstr "DATNE RINDA NOBĪDE_RINDĀ"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:55 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:56
+msgid "State"
+msgstr "Stāvoklis"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:56 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:57
+msgid "Created At"
+msgstr "Izveidots"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:125
+msgid "List only closed issues"
+msgstr "Uzskaitīt tikai slēgtos pieteikumus"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:126
+msgid "List all issues (open and closed)"
+msgstr "Uzskaitīt visus pieteikumus (atvērtos un slēgtos)"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
+msgid "Keywords to search for"
+msgstr "Meklējamie atslēgvārdi"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:127 libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:132
+msgid "KEYWORDS"
+msgstr "ATSLĒGVĀRDI"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-issues-list.c:134
+msgid "List issues from the current forge"
+msgstr "Uzskaitīt pašreizējās kalves pieteikumus"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-list.c:88
+msgid "List available forges"
+msgstr "Uzskaitīt pieejamās kalves"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:129
+msgid "List only closed merge requests"
+msgstr "Uzskaitīt tikai slēgtos sapludināšanas pieprasījumus"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:130
+msgid "List all merge requests (open and closed)"
+msgstr "Uzskaitīt visus sapludināšanas pieprasījumus (atvērtos un slēgtos)"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:131
+msgid "List only merged merge requests"
+msgstr "Uzskaitīt tikai sapludinātos sapludināšanas pieprasījumus"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-merge-requests-list.c:139
+msgid "List merge requests from the current forge"
+msgstr "Uzskaitīt pašreizējās kalves sapludināšanas pieprasījumus"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:50 libfoundry/cli/foundry-cli-builtin-forge-user.c:53
+msgid "URL"
+msgstr "URL"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:51
+msgid "Issues URL"
+msgstr "Pieteikumu URL"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:53 libfoundry/cli/foundry-cli-builtin-forge-user.c:56
+msgid "Avatar URL"
+msgstr "Avatāra URL"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-project.c:104
+msgid "Show the current forge project"
+msgstr "Rādīt pašreizējās kalves projektu"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-switch.c:106
+msgid "Clear the forge setting"
+msgstr "Notīrīt kalves iestatījumu"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-switch.c:114
+msgid "Switch the current forge"
+msgstr "Pārslēgt pašreizējo kalvi"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-switch.c:115
+msgid "[FORGE]"
+msgstr "[KALVE]"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-user.c:54
+msgid "Bio"
+msgstr "Biogrāfija"
+
+#: libfoundry/cli/foundry-cli-builtin-forge-user.c:107
+msgid "Show the current forge user"
+msgstr "Rādīt pašreizējās kalves lietotāju"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:64
+msgid "Uri"
+msgstr "URI"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:66
+msgid "Offset"
+msgstr "Nobīde"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:67
+msgid "Length"
+msgstr "Garums"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:68
+msgid "Text"
+msgstr "Teksts"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:69
+msgid "Before Context"
+msgstr "Konteksts pirms"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:70
+msgid "After Context"
+msgstr "Konteksts pēc"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:221
+msgid "Search recursively"
+msgstr "Meklēt rekursīvi"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:222
+msgid "Case insensitive search"
+msgstr "Reģistrnejutīga meklēšana"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:223
+msgid "Use regular expressions"
+msgstr "Lietot regulārās izteiksmes"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:224
+msgid "Match whole words"
+msgstr "Tikai veseli vārdi"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:225
+msgid "Maximum number of matches"
+msgstr "Maksimālais atbilsmju skaits"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:225
+msgid "COUNT"
+msgstr "SKAITS"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:226
+msgid "Number of context lines"
+msgstr "Konteksta rindu skaits"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:226
+msgid "LINES"
+msgstr "RINDAS"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:227
+msgid "Required file patterns (shell globs)"
+msgstr "Obligātie datņu šabloni (čaulas aizstājējzīmes)"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:227 libfoundry/cli/foundry-cli-builtin-grep.c:228
+msgid "PATTERN"
+msgstr "ŠABLONS"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:228
+msgid "Excluded file patterns (shell globs)"
+msgstr "Izslēgtie datņu šabloni (čaulas aizstājējzīmes)"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:229
+msgid "Replace matches with the given text"
+msgstr "Aizstāt atbilsmes ar norādīto tekstu"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:229
+msgid "TEXT"
+msgstr "TEKSTS"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:237
+msgid "Search for text patterns in files"
+msgstr "Meklēt teksta šablonus datnēs"
+
+#: libfoundry/cli/foundry-cli-builtin-grep.c:238
+msgid "PATTERN [TARGET…]"
+msgstr "ŠABLONS [MĒRĶIS…]"
+
+#: libfoundry/cli/foundry-cli-builtin-guess-language.c:114
+msgid "Guess a file's language"
+msgstr "Uzminēt datnes valodu"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:54
+#, c-format
+msgid "'%s' is already within a foundry project at '%s'"
+msgstr "„%s” jau atrodas foundry projektā „%s”"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:67
+msgid "Failed to initialize foundry"
+msgstr "Neizdevās inicializēt foundry"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:73
+#, c-format
+msgid "Initialized empty Foundry project at %s\n"
+msgstr "Direktorijā %s inicializēts tukšs Foundry projekts\n"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:81
+msgid "Failed to shutdown foundry"
+msgstr "Neizdevās izslēgt foundry"
+
+#: libfoundry/cli/foundry-cli-builtin-init.c:104
+msgid "Initialize a foundry project"
+msgstr "Inicializēt foundry projektu"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-complete.c:119
+msgid "Complete a prompt using a language model"
+msgstr "Pabeigt uzvedni, izmantojot valodas modeli"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-complete.c:120
+msgid "MODEL PROMPT"
+msgstr "MODELIS UZVEDNE"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:50
+msgid "Digest"
+msgstr "Jaucējvērtība"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-models.c:94
+msgid "List available language models"
+msgstr "Uzskaitīt pieejamos valodas modeļus"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:53
+msgid "Content Type"
+msgstr "Satura tips"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-resources.c:99
+msgid "List available resources"
+msgstr "Uzskaitīt pieejamos resursus"
+
+#: libfoundry/cli/foundry-cli-builtin-llm-list-tools.c:97
+msgid "List available tool integrations"
+msgstr "Uzskaitīt pieejamās rīku integrācijas"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-list.c:48
+msgid "Languages"
+msgstr "Valodas"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-list.c:91
+msgid "List available language servers"
+msgstr "Uzskaitīt pieejamos valodas serverus"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-prefer.c:132
+msgid "Prefer a language server plugin"
+msgstr "Dot priekšroku valodas servera spraudnim"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-prefer.c:133
+msgid "PLUGIN LANGUAGE"
+msgstr "SPRAUDNIS VALODA"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-run.c:196
+msgid "Run a language server"
+msgstr "Palaist valodas serveri"
+
+#: libfoundry/cli/foundry-cli-builtin-lsp-run.c:197
+msgid "LANGUAGE"
+msgstr "VALODA"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:61
+msgid "Failed to get stdin/stdout file descriptors"
+msgstr "Neizdevās iegūt stdin/stdout datņu deskriptorus"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:83
+msgid "Failed to create MCP server"
+msgstr "Neizdevās izveidot MCP serveri"
+
+#: libfoundry/cli/foundry-cli-builtin-mcp.c:122
+msgid "Run MCP server"
+msgstr "Palaist MCP serveri"
+
+#: libfoundry/cli/foundry-cli-builtin-mdoc.c:113
+msgid "Find GIR documentation in Markdown"
+msgstr "Atrast GIR dokumentāciju Markdown formātā"
+
+#: libfoundry/cli/foundry-cli-builtin-mdoc.c:114
+msgid "KEYWORD"
+msgstr "ATSLĒGVĀRDS"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:62
+msgid "Directory"
+msgstr "Direktorija"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:63
+msgid "Flags"
+msgstr "Karogi"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-flags.c:117
+msgid "Show the command used to compile a file"
+msgstr "Rādīt komandu, ar ko kompilēta datne"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:48
+msgid "Phase"
+msgstr "Fāze"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:51
+msgid "Completed"
+msgstr "Pabeigts"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-info.c:93
+msgid "Show information about the build pipeline"
+msgstr "Rādīt informāciju par būvēšanas konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-invalidate.c:73
+msgid "Invalidate the build pipeline"
+msgstr "Padarīt būvēšanas konveijeru nederīgu"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-link.c:219
+msgid "Link a workspace to the build pipeline"
+msgstr "Piesaistīt darba vietu būvēšanas konveijeram"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-link.c:220
+msgid "PHASE PROJECT_DIRECTORY LINKED_PHASE"
+msgstr "FĀZE PROJEKTA_DIREKTORIJA PIESAISTĪTĀ_FĀZE"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-targets.c:97
+msgid "List known build targets"
+msgstr "Uzskaitīt zināmos būvēšanas mērķus"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-unlink.c:242
+msgid "Unlink a workspace from the build pipeline"
+msgstr "Atsaistīt darba vietu no būvēšanas konveijera"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-unlink.c:243
+msgid "PHASE PROJECT_DIRECTORY"
+msgstr "FĀZE PROJEKTA_DIREKTORIJA"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-which.c:97
+msgid "Find a program in the build pipeline"
+msgstr "Atrast programmu būvēšanas konveijerā"
+
+#: libfoundry/cli/foundry-cli-builtin-pipeline-which.c:98
+msgid "PROGRAM"
+msgstr "PROGRAMMA"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:135
+msgid "Set the path to the .foundry dir"
+msgstr "Iestatīt ceļu uz .foundry direktoriju"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:137
+msgid "Use the shared user context"
+msgstr "Lietot koplietoto lietotāja kontekstu"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:139
+msgid "Show version information"
+msgstr "Rādīt versijas informāciju"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:243
+msgid "Inspect and manage the build pipeline"
+msgstr "Pārbaudīt un pārvaldīt būvēšanas konveijeru"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:247
+msgid "List and run continuous integration jobs"
+msgstr "Uzskaitīt un palaist nepārtrauktās integrācijas darbus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:251
+msgid "List and select build configurations"
+msgstr "Uzskaitīt un atlasīt būvēšanas konfigurācijas"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:255
+msgid "List and update project dependencies"
+msgstr "Uzskaitīt un atjaunināt projekta atkarības"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:259
+msgid "List and select target devices"
+msgstr "Uzskaitīt un atlasīt mērķa ierīces"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:263
+msgid "List, install, and inspect SDKs"
+msgstr "Uzskaitīt, instalēt un pārbaudīt SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:267
+msgid "Manage stored service credentials"
+msgstr "Pārvaldīt saglabātos pakalpojumu akreditācijas datus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:271
+msgid "Read and update Foundry settings"
+msgstr "Lasīt un atjaunināt Foundry iestatījumus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:275
+msgid "List and run project tests"
+msgstr "Uzskaitīt un palaist projekta testus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:280
+msgid "Search and manage documentation"
+msgstr "Meklēt un pārvaldīt dokumentāciju"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:284
+msgid "List and install documentation bundles"
+msgstr "Uzskaitīt un instalēt dokumentācijas komplektus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:290
+msgid "Inspect and configure forge integrations"
+msgstr "Pārbaudīt un konfigurēt kalvju integrācijas"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:294
+msgid "Inspect forge issues"
+msgstr "Pārbaudīt kalves pieteikumus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:298
+msgid "Inspect forge merge requests"
+msgstr "Pārbaudīt kalves sapludināšanas pieprasījumus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:304
+msgid "Inspect and use language models"
+msgstr "Pārbaudīt un lietot valodas modeļus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:310
+msgid "List, configure, and run language servers"
+msgstr "Uzskaitīt, konfigurēt un palaist valodas serverus"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:316
+msgid "List and expand project templates"
+msgstr "Uzskaitīt un izvērst projektu veidnes"
+
+#: libfoundry/cli/foundry-cli-builtin-private.h:322
+msgid "Inspect and configure version control"
+msgstr "Pārbaudīt un konfigurēt versiju kontroli"
+
+#: libfoundry/cli/foundry-cli-builtin-run.c:89
+msgid "No default run command specified in configuration"
+msgstr "Konfigurācijā nav norādīta noklusējuma palaišanas komanda"
+
+#: libfoundry/cli/foundry-cli-builtin-run.c:137
+msgid "Run the application"
+msgstr "Palaist lietotni"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-install.c:113
+msgid "Installing SDK"
+msgstr "Instalē SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-install.c:155
+msgid "Install an SDK"
+msgstr "Instalēt SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-install.c:156 libfoundry/cli/foundry-cli-builtin-sdk-shell.c:176 libfoundry/cli/foundry-cli-builtin-sdk-switch.c:135
+msgid "SDK_ID"
+msgstr "SDK_ID"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:61
+msgid "Arch"
+msgstr "Arhitektūra"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:66
+msgid "Extension"
+msgstr "Paplašinājums"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-list.c:114
+msgid "List available SDKs"
+msgstr "Uzskaitīt pieejamos SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-shell.c:175
+msgid "Start a shell in an SDK"
+msgstr "Sākt čaulu SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-switch.c:134
+msgid "Switch the current SDK"
+msgstr "Pārslēgt pašreizējo SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-which.c:144
+msgid "Find a program in an SDK"
+msgstr "Atrast programmu SDK"
+
+#: libfoundry/cli/foundry-cli-builtin-sdk-which.c:145
+msgid "SDK_ID PROGRAM"
+msgstr "SDK_ID PROGRAMMA"
+
+#: libfoundry/cli/foundry-cli-builtin-search.c:115
+msgid "Query search providers"
+msgstr "Vaicāt meklēšanas nodrošinātājus"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-check-expires-at.c:121
+msgid "Show when an API key expires"
+msgstr "Rādīt, kad beidzas API atslēgas derīgums"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-check-expires-at.c:122 libfoundry/cli/foundry-cli-builtin-secret-get-api-key.c:146 libfoundry/cli/foundry-cli-builtin-secret-rotate.c:153
+msgid "HOSTNAME SERVICE"
+msgstr "RESURSDATORS PAKALPOJUMS"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-get-api-key.c:145
+msgid "Retrieve an API key for a service"
+msgstr "Iegūt pakalpojuma API atslēgu"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:143
+msgid "Set expiration date in YYYY-MM-DD format"
+msgstr "Iestatīt derīguma beigu datumu formātā GGGG-MM-DD"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:143
+msgid "DATE"
+msgstr "DATUMS"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-rotate.c:152
+msgid "Rotate an API key for a service"
+msgstr "Rotēt pakalpojuma API atslēgu"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-set-api-key.c:179
+msgid "Store an API key for a service"
+msgstr "Saglabāt pakalpojuma API atslēgu"
+
+#: libfoundry/cli/foundry-cli-builtin-secret-set-api-key.c:180
+msgid "HOSTNAME SERVICE [API_KEY]"
+msgstr "RESURSDATORS PAKALPOJUMS [API_ATSLĒGA]"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-get.c:242
+msgid "Get a setting"
+msgstr "Iegūt iestatījumu"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-get.c:243
+msgid "SCHEMA KEY"
+msgstr "SHĒMA ATSLĒGA"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-set.c:283
+msgid "Set a setting"
+msgstr "Iestatīt iestatījumu"
+
+#: libfoundry/cli/foundry-cli-builtin-settings-set.c:284
+msgid "SCHEMA KEY VALUE"
+msgstr "SHĒMA ATSLĒGA VĒRTĪBA"
+
+#: libfoundry/cli/foundry-cli-builtin-shell.c:150
+msgid "Enter environment for running applications"
+msgstr "Ieiet lietotņu darbināšanas vidē"
+
+#: libfoundry/cli/foundry-cli-builtin-show.c:110
+msgid "Reveal a file in the file manager"
+msgstr "Parādīt datni datņu pārvaldniekā"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:155
+msgid "No symbols found"
+msgstr "Nav atrastu simbolu"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:182
+msgid "Print object type names next to symbol names"
+msgstr "Drukāt objektu tipu nosaukumus blakus simbolu nosaukumiem"
+
+#: libfoundry/cli/foundry-cli-builtin-symbol-tree.c:190
+msgid "List symbols in a file as a tree"
+msgstr "Uzskaitīt datnes simbolus kā koku"
+
+#: libfoundry/cli/foundry-cli-builtin-template-create.c:161
+msgid "Expand a project template"
+msgstr "Izvērst projekta veidni"
+
+#: libfoundry/cli/foundry-cli-builtin-template-create.c:162
+msgid "TEMPLATE_ID|TEMPLATE_FILE"
+msgstr "VEIDNES_ID|VEIDNES_DATNE"
+
+#: libfoundry/cli/foundry-cli-builtin-template-list.c:51
+msgid "Tags"
+msgstr "Birkas"
+
+#: libfoundry/cli/foundry-cli-builtin-template-list.c:96
+msgid "List available project templates"
+msgstr "Uzskaitīt pieejamās projektu veidnes"
+
+#: libfoundry/cli/foundry-cli-builtin-test-list.c:49
+msgid "Suites"
+msgstr "Komplekti"
+
+#: libfoundry/cli/foundry-cli-builtin-test-list.c:96
+msgid "List available tests"
+msgstr "Uzskaitīt pieejamos testus"
+
+#: libfoundry/cli/foundry-cli-builtin-test-run.c:128
+msgid "Run a project test"
+msgstr "Palaist projekta testu"
+
+#: libfoundry/cli/foundry-cli-builtin-test-run.c:129
+msgid "TEST_NAME"
+msgstr "TESTA_NOSAUKUMS"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-blame.c:166
+msgid "Show commit attribution for a file"
+msgstr "Rādīt datnes iesniegumu autorību"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-fetch.c:154
+msgid "Fetch changes from a remote"
+msgstr "Ienest izmaiņas no attālā repozitorija"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-fetch.c:155
+msgid "REMOTE"
+msgstr "ATTĀLAIS"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-ignored.c:112
+msgid "Check whether a file is ignored"
+msgstr "Pārbaudīt, vai datne tiek ignorēta"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:53 libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:53
+msgid "Local"
+msgstr "Lokāls"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-branches.c:101
+msgid "List branches known to the VCS"
+msgstr "Uzskaitīt VCS zināmos zarus"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-files.c:116
+msgid "List files known to the VCS"
+msgstr "Uzskaitīt VCS zināmās datnes"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-remotes.c:99
+msgid "List remotes known to the VCS"
+msgstr "Uzskaitīt VCS zināmos attālos repozitorijus"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list-tags.c:101
+msgid "List tags known to the VCS"
+msgstr "Uzskaitīt VCS zināmās birkas"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list.c:50
+msgid "Branch Name"
+msgstr "Zara nosaukums"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-list.c:94
+msgid "List available version control systems"
+msgstr "Uzskaitīt pieejamās versiju kontroles sistēmas"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-log.c:125
+msgid "Show history for a file"
+msgstr "Rādīt datnes vēsturi"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:133
+msgid "Set VCS as default for all project contributors"
+msgstr "Iestatīt VCS kā noklusējumu visiem projekta dalībniekiem"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:141
+msgid "Switch the current version control system"
+msgstr "Pārslēgt pašreizējo versiju kontroles sistēmu"
+
+#: libfoundry/cli/foundry-cli-builtin-vcs-switch.c:142
+msgid "VCS_ID"
+msgstr "VCS_ID"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:740
+msgid "VALUE"
+msgstr "VĒRTĪBA"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:782
+msgid "Options"
+msgstr "Opcijas"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:835
+msgid "Commands"
+msgstr "Komandas"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:889 libfoundry/cli/foundry-cli-command-tree.c:992
+#, c-format
+msgid "No such command"
+msgstr "Šādas komandas nav"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:903
+#, c-format
+msgid "Unknown option %s for “%s”"
+msgstr "Nezināma opcija %s komandai „%s”"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:910
+#, c-format
+msgid "Unknown command “%s” for “%s”"
+msgstr "Nezināma komanda „%s” komandai „%s”"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:918 libfoundry/cli/foundry-cli-command.c:588
+msgid "Usage"
+msgstr "Lietošana"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:921 libfoundry/cli/foundry-cli-command.c:588
+msgid "OPTIONS"
+msgstr "OPCIJAS"
+
+#: libfoundry/cli/foundry-cli-command-tree.c:924
+msgid "COMMAND"
+msgstr "KOMANDA"
+
+#: libfoundry/cli/foundry-command-line.c:554
+msgid "Yes"
+msgstr "Jā"
+
+#: libfoundry/cli/foundry-command-line.c:556
+msgid "No"
+msgstr "Nē"
+
+#: libfoundry/device/foundry-local-device.c:100 plugins/fallbacks/host-sdk/plugin-host-sdk.c:256
+msgid "My Computer"
+msgstr "Mans dators"
+
+#. translators: %s is replaced with project title
+#: libfoundry/foundry-context.c:1272
+#, c-format
+msgid "Project “%s” loaded"
+msgstr "Projekts „%s” ielādēts"
+
+#: libfoundry/foundry-util.c:636 plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:42 plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:93
+msgid "Projects"
+msgstr "Projekti"
+
+#: libfoundry/foundry-util.c:1395
+msgid "Building project"
+msgstr "Būvē projektu"
+
+#: libfoundry/git/foundry-git-callbacks.c:140 libfoundry/git/foundry-git-callbacks.c:162
+msgid "Username"
+msgstr "Lietotājvārds"
+
+#: libfoundry/git/foundry-git-callbacks.c:164
+msgid "Password"
+msgstr "Parole"
+
+#: libfoundry/git/foundry-git-callbacks.c:166
+msgid "Credentials"
+msgstr "Akreditācijas dati"
+
+#: libfoundry/git/foundry-git-callbacks.c:194
+#, c-format
+msgid "Received %u/%u objects (%s bytes)"
+msgstr "Saņemti %u/%u objekti (%s baiti)"
+
+#: libfoundry/git/foundry-git-cloner.c:326
+msgid "Invalid branch name"
+msgstr "Nederīgs zara nosaukums"
+
+#: libfoundry/git/foundry-git-cloner.c:332
+msgid "Directory must be set"
+msgstr "Jāiestata mape"
+
+#: libfoundry/git/foundry-git-cloner.c:337
+msgid "Directory already exists"
+msgstr "Mape jau eksistē"
+
+#: libfoundry/git/foundry-git-vcs.c:78
+msgid "Git"
+msgstr "Git"
+
+#: libfoundry/licenses/foundry-license.c:260
+msgid "No License"
+msgstr "Bez licences"
+
+#: libfoundry/licenses/foundry-license.c:264
+msgid "GPL 2.0 or later"
+msgstr "GPL 2.0 vai jaunāka"
+
+#: libfoundry/licenses/foundry-license.c:265
+msgid "GPL 3.0 or later"
+msgstr "GPL 3.0 vai jaunāka"
+
+#: libfoundry/licenses/foundry-license.c:266
+msgid "LGPL 2.1 or later"
+msgstr "LGPL 2.1 vai jaunāka"
+
+#: libfoundry/licenses/foundry-license.c:267
+msgid "LGPL 3.0 or later"
+msgstr "LGPL 3.0 vai jaunāka"
+
+#. translators: %s is replaced with the language server name
+#: libfoundry/lsp/foundry-lsp-client.c:402
+#, c-format
+msgid "Language server “%s” exited"
+msgstr "Valodas serveris „%s” beidza darbu"
+
+#. translators: first %s is replaced with server name and second with PID
+#: libfoundry/lsp/foundry-lsp-manager.c:377
+#, c-format
+msgid "Spawned LSP server “%s” as process %s"
+msgstr "LSP serveris „%s” palaists kā process %s"
+
+#: libfoundry/run/foundry-run-tool.c:253
+msgid "Forcing exit of tool"
+msgstr "Piespiedu kārtā aptur rīku"
+
+#: libfoundry/run/foundry-run-tool.c:277
+#, c-format
+msgid "Sending signal %d to tool"
+msgstr "Sūta rīkam signālu %d"
+
+#: libfoundry/search/foundry-menu-search-provider.c:40
+msgid "Menu Actions"
+msgstr "Izvēlnes darbības"
+
+#: libfoundry/templates/foundry-internal-template.c:432
+msgid "License"
+msgstr "Licence"
+
+#: libfoundry/vcs/foundry-no-vcs.c:49
+msgid "No Version Control"
+msgstr "Bez versiju kontroles"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:152
+msgid "Configure CMake Project"
+msgstr "Konfigurēt CMake projektu"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:167
+msgid "Build CMake Project"
+msgstr "Būvēt CMake projektu"
+
+#: plugins/cmake/plugin-cmake-build-addin.c:181
+msgid "Install CMake Project"
+msgstr "Instalēt CMake projektu"
+
+#: plugins/cmake/plugin-cmake-prepare-stage.c:104
+msgid "Prepare Build Environment"
+msgstr "Sagatavot būvēšanas vidi"
+
+#: plugins/codespell/plugin-codespell-diagnostic-tool.c:141
+#, c-format
+msgid "Possible typo in “%s”. Did you mean “%s”?"
+msgstr "Iespējama drukas kļūda „%s”. Vai domājāt „%s”?"
+
+#: plugins/codex-acp/plugin-codex-acp-agent.c:481
+msgid "Codex"
+msgstr "Codex"
+
+#: plugins/devhelp/plugin-devhelp-book.c:522 plugins/devhelp/plugin-devhelp-heading.c:611 plugins/devhelp/plugin-devhelp-keyword.c:526
+#, c-format
+msgid "View in %s"
+msgstr "Skatīt lietotnē %s"
+
+#. Note to the user we're importing this book
+#: plugins/devhelp/plugin-devhelp-importer.c:669
+#, c-format
+msgid "Importing %s…"
+msgstr "Importē %s…"
+
+#: plugins/devhelp/plugin-devhelp-navigatable.c:655
+msgid "Library"
+msgstr "Bibliotēka"
+
+#: plugins/devhelp/plugin-devhelp-sdk.c:282
+msgid "GNOME Nightly"
+msgstr "GNOME Nightly"
+
+#: plugins/deviced/foundry-deviced.c:52
+msgid "The device address"
+msgstr "Ierīces adrese"
+
+#: plugins/deviced/foundry-deviced.c:53
+msgid "The device port number"
+msgstr "Ierīces porta numurs"
+
+#: plugins/deviced/foundry-deviced.c:54
+msgid "The application to run"
+msgstr "Palaižamā lietotne"
+
+#: plugins/deviced/foundry-deviced.c:55
+msgid "A PTY to bidirectionally proxy to the device"
+msgstr "PTY divvirzienu starpniecībai ar ierīci"
+
+#: plugins/deviced/foundry-deviced.c:56
+msgid "Number of seconds to wait for the deviced peer to appear"
+msgstr "Cik sekundes gaidīt, līdz parādās deviced partneris"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:97
+msgid "Running flatpak build-init"
+msgstr "Izpilda flatpak build-init"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:167
+msgid "Removing stale flatpak staging directory"
+msgstr "Noņem novecojušu flatpak pagaidu mapi"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-autogen-stage.c:305
+msgid "Initialize from Flatpak Manifest"
+msgstr "Inicializēt no Flatpak manifesta"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-bundle-stage.c:271
+msgid "Create Flatpak Bundle"
+msgstr "Izveidot Flatpak komplektu"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-commit-stage.c:234
+msgid "Apply Finishing Details"
+msgstr "Lietot noslēguma detaļas"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-dependencies-stage.c:273
+msgid "Build Project Dependencies"
+msgstr "Būvēt projekta atkarības"
+
+#. translators: User means the users personal flatpak installation
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:68
+msgid "User"
+msgstr "Lietotājs"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:100 plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:113
+msgid "Nightly"
+msgstr "Nightly"
+
+#. translators: %s is replaced with the version of the SDK
+#: plugins/fallbacks/flatpak/plugin-flatpak-documentation-bundle.c:117
+#, c-format
+msgid "Documentation for the GNOME %s SDK"
+msgstr "GNOME %s SDK dokumentācija"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-download-stage.c:119
+msgid "Skipping Flatpak source downloads on a metered connection."
+msgstr "Izlaiž Flatpak avotu lejupielādes, jo tiek lietots mērīts savienojums."
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-download-stage.c:279
+msgid "Download Flatpak Dependencies"
+msgstr "Lejupielādēt Flatpak atkarības"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-export-stage.c:257
+msgid "Export to Flatpak Repository"
+msgstr "Eksportēt uz Flatpak repozitoriju"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-post-install-stage.c:225
+msgid "Post-Install Commands"
+msgstr "Pēcinstalēšanas komandas"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:72
+msgid "Creating Flatpak staging directories"
+msgstr "Izveido Flatpak pagaidu mapes"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-prepare-stage.c:193
+msgid "Prepare Staging Directories"
+msgstr "Sagatavot pagaidu mapes"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-sdk-install.c:192
+msgid "Installing"
+msgstr "Instalē"
+
+#: plugins/fallbacks/flatpak/plugin-flatpak-simple-stage.c:210
+msgid "Build Project"
+msgstr "Būvēt projektu"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:51
+msgid "Application"
+msgstr "Lietotne"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:61
+msgid "Starting & Stopping"
+msgstr "Startēšana un apturēšana"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:67
+msgid "Install Before Running"
+msgstr "Instalēt pirms palaišanas"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:68
+msgid "Installs the application before running. This is necessary for most projects unless custom run commands are used."
+msgstr "Pirms palaišanas instalē lietotni. Tas vajadzīgs lielākajai daļai projektu, ja vien netiek lietotas pielāgotas palaišanas komandas."
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:85
+msgid "Stop Signal"
+msgstr "Apturēšanas signāls"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:86
+msgid "Send the signal to the target application when requesting the application stop."
+msgstr "Sūtīt signālu mērķa lietotnei, pieprasot lietotnes apturēšanu."
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:99
+msgid "Logging"
+msgstr "Žurnalēšana"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:104
+msgid "Verbose Logging"
+msgstr "Izvērsta žurnalēšana"
+
+#: plugins/fallbacks/internal-tweaks/plugin-internal-tweak-provider.c:105
+msgid "Request verbose logging in the application environment"
+msgstr "Pieprasīt izvērstu žurnalēšanu lietotnes vidē"
+
+#: plugins/fallbacks/no-sdk/plugin-no-sdk.c:180
+msgid "No SDK"
+msgstr "Bez SDK"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:40
+msgid "Plugins"
+msgstr "Spraudņi"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:54
+msgid "Agents"
+msgstr "Aģenti"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:57
+msgid "Continuous Integration"
+msgstr "Nepārtrauktā integrācija"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:60
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:63
+msgid "Language Servers"
+msgstr "Valodas serveri"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:66
+msgid "Search"
+msgstr "Meklēšana"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:69
+msgid "Build Systems"
+msgstr "Būvēšanas sistēmas"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:72
+msgid "SDKs"
+msgstr "SDK"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:75
+msgid "Templates"
+msgstr "Veidnes"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:81
+msgid "Language Models"
+msgstr "Valodas modeļi"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:84
+msgid "Version Control"
+msgstr "Versiju kontrole"
+
+#: plugins/fallbacks/plugin-tweaks/plugin-tweak-provider.c:87
+msgid "Devices"
+msgstr "Ierīces"
+
+#: plugins/file-search/plugin-file-search-result.c:54
+msgid "Open file or folder"
+msgstr "Atvērt datni vai mapi"
+
+#: plugins/just/plugin-just-build-addin.c:59
+msgid "Build Just Project"
+msgstr "Būvēt Just projektu"
+
+#: plugins/meson/plugin-meson-build-addin.c:68
+msgid "Configure Meson Project"
+msgstr "Konfigurēt Meson projektu"
+
+#: plugins/meson/plugin-meson-build-addin.c:78
+msgid "Build Meson Project"
+msgstr "Būvēt Meson projektu"
+
+#: plugins/meson/plugin-meson-build-addin.c:88
+msgid "Install Meson Project"
+msgstr "Instalēt Meson projektu"
+
+#: plugins/meson/plugin-meson-build-addin.c:98
+msgid "Extract Project Information"
+msgstr "Izgūt projekta informāciju"
+
+#. translators: format is "CPU emulation". Only translate "emulation"
+#: plugins/qemu/plugin-qemu-device-provider.c:42
+msgid "Aarch64 Emulation"
+msgstr "Aarch64 emulācija"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:43
+msgid "Arm Emulation"
+msgstr "Arm emulācija"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:44
+msgid "riscv64 Emulation"
+msgstr "riscv64 emulācija"
+
+#: plugins/qemu/plugin-qemu-device-provider.c:45
+msgid "x64_64 Emulation"
+msgstr "x64_64 emulācija"
+
+#. translators: %s is replaced with hostname
+#: plugins/qemu/plugin-qemu-device-provider.c:136
+#, c-format
+msgid "My Computer (%s)"
+msgstr "Mans dators (%s)"
+
+#: plugins/sarif/plugin-sarif-build-addin.c:106
+msgid "Clear existing diagnostics"
+msgstr "Notīrīt esošo diagnostiku"
